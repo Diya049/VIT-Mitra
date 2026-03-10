@@ -1,0 +1,1092 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - thank
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - ask_about_university
+  - ask_about_programs
+  - ask_about_admission_process
+  - ask_about_fees
+  - ask_about_scholarships
+  - ask_about_stars_program
+  - ask_about_eligibility
+  - ask_about_age_limit
+  - ask_about_documents_required
+  - ask_about_application_deadline
+  - ask_about_viteee
+  - ask_about_scope_undergraduate
+  - ask_about_sense_undergraduate
+  - ask_about_smec_undergraduate
+  - ask_about_vsb_undergraduate
+  - ask_about_minors
+  - ask_about_double_majors
+  - ask_about_dyod
+  - ask_about_program_outcomes
+  - ask_about_career_prospects
+  - ask_about_contact_info
+  - ask_about_schools
+  - ask_faculty_info
+  - ask_dean_info
+  - inform
+  - ask_about_library
+  - ask_about_international_relations
+  - ask_about_coe
+  - ask_about_ffcs
+  - ask_about_vac
+  - ask_about_academic_calendar
+  - ask_about_sporic
+  - ask_about_ipr_cell
+  - ask_about_incubatees
+  - ask_about_vtbif
+  - ask_about_clubs_chapters
+  - ask_about_celebrations
+  - ask_about_cafeteria
+  - ask_about_sports
+  - ask_about_infrastructure
+  - ask_about_hostels
+  - ask_about_specific_school
+  - ask_about_specific_program
+  - ask_about_campus_life
+  - ask_about_placements
+  - ask_out_of_scope
+  - ask_about_engineering_clinics
+  - ask_ecs_facilities
+  - ask_office_info
+  - ask_about_sanctioned_projects
+  - ask_about_national_agencies
+  - ask_about_rgems
+  - ask_mh1_info
+  - ask_mh2_info
+  - ask_mh3_info
+  - ask_mh4_info
+  - ask_mh5_info
+  - ask_mh6_info
+  - ask_lh1_info
+  - ask_lh2_info
+  - ask_lh3_info
+  - get_directions_to_cb
+  - get_directions_to_ab1
+  - get_directions_to_ab2
+  - get_directions_to_sac
+  - get_directions_to_guest_rooms
+  - get_directions_to_sports_triangle
+  - get_directions_to_rock_plaza
+  - get_directions_to_food_street
+  - get_directions_to_lh1
+  - get_directions_to_lh2
+  - get_directions_to_lh3
+  - get_directions_to_mh1
+  - get_directions_to_mh2
+  - get_directions_to_mh3
+  - get_directions_to_mh4
+  - get_directions_to_mh5
+  - get_directions_to_mh6
+  - ask_about_chancellor
+  - ask_about_vice_chancellor
+  - ask_about_registrar
+
+entities:
+  - faculty_name
+  - school_name
+  - program_name
+  - office_name
+
+slots:
+  faculty_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: faculty_name
+
+  school_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: school_name
+
+  program_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: program_name
+
+  office_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: office_name
+
+responses:
+  utter_greet:
+    - text: >-
+        Hello! I'm VIT Mitra. I'm here to help you with
+        information about VIT AP University on our programs, admissions,
+        facilities, and more. How can I assist you today?
+    - text: >-
+        Hi there! I'm VIT Mitra. I can provide information
+        about admissions, academic programs, campus facilities, and much more
+        on VIT AP University. What would you like to know?
+    - text: >-
+        Hey! My name is VIT Mitra. Ask me about faculty,
+        departments, courses, any university information and many more. How
+        can I assist you today?
+
+  utter_goodbye:
+    - text: >-
+        Thank you for contacting VIT-AP University! If you need more
+        information, feel free to reach out anytime. Have a great day!
+    - text: >-
+        Goodbye! Best of luck with your academic journey. Contact anytime for
+        more information about VIT-AP University.
+    - text: >-
+        Goodbye! If you need information, feel free to reach out anytime.
+        Have a great day!
+
+  utter_thank:
+    - text: >-
+        You're welcome! Is there anything else you'd like to know about VIT-AP
+        University?
+    - text: >-
+        Happy to help! Feel free to ask if you have any other questions about
+        our university.
+
+  utter_affirm:
+    - text: >-
+        Okay, ask me the next question or ask complete question.
+
+  utter_deny:
+    - text: >-
+        Sorry to here that! Could you be more specific. Ask me about VIT-AP
+        University, I will help you with that.
+
+  utter_mood_great:
+    - text: "That's wonderful to hear! I'm glad you're having a great day!"
+    - text: "Fantastic! Your positive energy is amazing! Keep it up!"
+    - text: "Amazing! I hope your day continues to be perfect!"
+
+  utter_mood_unhappy:
+    - text: "I'm sorry you're feeling down. Is there anything I can help you with?"
+    - text: "Sorry to hear that. Would you like to ask about courses, faculty, or anything else?"
+    - text: "That sounds tough. Can I help you with anything university-related questions?"
+
+  utter_bot_challenge:
+    - text: "I'm a chatbot built to help you with VIT-AP university information!"
+
+  utter_university_info:
+    - text: >-
+        VIT-AP University is located beside AP Secretariat, Amaravati, Andhra
+        Pradesh. We offer quality education through six schools: SCOPE (Computer
+        Science), SENSE (Electronics), SMEC (Mechanical), SAS (Advanced
+        Sciences), VSB (Business), VISH (Social Sciences & Humanities), and VSL
+        (Law).
+
+  utter_programs_info:
+    - text: >-
+        VIT-AP offers various undergraduate and postgraduate programs across six
+        schools. Our flagship programs include B.Tech in Computer Science and
+        Engineering, various engineering disciplines, BBA, BA LLB, M.Tech
+        programs, M.Sc programs, and Ph.D programs. Each school offers
+        specialized programs with industry-relevant curriculum.
+
+  utter_admission_process:
+    - text: |-
+        For B.Tech admissions, you need to appear for VITEEE (VIT Engineering
+        Entrance Examination). The process involves:
+        1) Online application with e-payment
+        2) Appear for VITEEE
+        3) Online counselling based on rank
+        4) Fee payment and document verification.
+        Now apply at https://vitap.ac.in/application-process/btech
+        Email: admission@vitap.ac.in, Ph: 0863-2370444
+
+  utter_scholarships_info:
+    - text: |-
+        VIT-AP offers several scholarships:
+        - GV Merit Scholarship: 100% for board toppers
+        - Tmt. Rajeswari Ammal Merit Scholarship: 50% for district toppers (75%
+          for girls)
+        - G.V. PG Merit Scholarship: 100% for M.Sc with 90%+ CGPA
+        - M.Sc Data Science Scholarship: 50% for 90%+ in graduation
+        - STARS Program: 100% scholarship for rural government school students
+
+  utter_program_outcomes:
+    - text: "The program outcomes describe the skills and knowledge you will gain after completing this program. For example, problem-solving, critical thinking, and domain expertise."
+
+  utter_stars_program:
+    - text: >-
+        STARS (Support the Advancement of Rural Students) is a philanthropic
+        program offering 100% fee waiver, hostel and mess exemption, basic
+        medical expenses, and skill development training to students from rural
+        government schools with family income below 12,00,000. Top students from
+        each district are selected.
+
+  utter_eligibility:
+    - text: |-
+        For B.Tech admission:
+        - Indian nationals/NRI/OCI/PIO holders
+        - Born on or after July 1, 2003
+        - 60% aggregate in Physics, Chemistry, Mathematics (PCM) or Biology
+          (PCB) in 12th
+        - 50% for SC/ST and J&K/NE states candidates
+        - Must appear for VITEEE 2025
+
+  utter_documents_required:
+    - text: >-
+        Required documents include:
+        Original: Mark sheets, Transfer Certificate, Migration Certificate,
+        Student Profile, Affidavits (Student, Parent, Hostel), Physical Fitness
+        Certificate, Undertaking form, Passport photos
+        Copies: Aadhar card, X & XII mark sheets, certificates
+        Additional for NRI/Foreign: Passport copies, Employer certificate,
+        Sponsorship letter
+
+  utter_scope_undergraduate:
+    - text: >-
+        SCOPE (School of Computer Science and Engineering) offers B.Tech in
+        Computer Science with specializations in AI & Machine Learning, Data
+        Analytics, Cyber Security, Edge Computing, Software Engineering, Geo
+        Informatics, and Blockchain. The program combines hardware and software
+        knowledge with industry-relevant curriculum.
+
+  utter_sense_undergraduate:
+    - text: >-
+        SENSE (School of Electronics Engineering) offers a B.Tech in
+        Electronics & Communication Engineering with specialisations such as
+        Embedded Systems, VLSI, and other cutting-edge areas. The curriculum
+        emphasises real-world problem solving, hands-on labs, and emerging
+        electronics and communication technologies.
+
+  utter_smec_undergraduate:
+    - text: >-
+        SMEC (School of Mechanical Engineering) offers a 4-year B.Tech in
+        Mechanical Engineering with options for specialisations in Automotive
+        Engineering, Energy Engineering and Manufacturing/Smart Manufacturing.
+        The programme provides a strong foundation in design, thermal and
+        manufacturing systems, multi-disciplinary learning, and prepares
+        students for careers in automotive, aerospace, heavy machinery, energy
+        and manufacturing industries.
+
+  utter_vsb_undergraduate:
+    - text: >-
+        VSB (VIT-AP School of Business) offers undergraduate programmes
+        including BBA (Honours) across 8 semesters and B.Com (Finance Honours).
+        The BBA programme offers specialisations such as Business Analytics,
+        Digital Marketing, FinTech and General Management, while the B.Com is
+        focused on Finance. It integrates industry-relevant practice and
+        placements to support career opportunities in business and finance.
+
+  utter_specializations:
+    - text: >-
+        Available specializations:
+        - Artificial Intelligence and Machine Learning
+        - Data Analytics
+        - Cyber Security
+        - Edge Computing
+        - Software Engineering
+        - Geo Informatics
+        - Blockchain
+
+  utter_minors:
+    - text: |-
+        Minor options include:
+        - VLSI, Image & Video Processing, Embedded Systems, IoT
+        - Electronics & Communication Engineering
+        - Electric Vehicle Technology, Digital Manufacturing
+        - Automotive Design, Robotics, Mechanical Engineering
+        - FinTech, Digital Marketing, Econometrics
+        - Performing Arts, Computational Mathematics, Corporate Law
+
+  utter_double_majors:
+    - text: |-
+        Double Major options:
+        - Mechanical Engineering
+        - Applied Science
+        - Business Management
+        - Economics
+        - Digital Humanities
+        - Media and Communication
+
+  utter_dyod:
+    - text: >-
+        Design Your Own Degree (DYOD) allows students to select specializations,
+        minors, or double majors. You can change your choice after first year
+        based on evolving interests. This flexibility helps customize your
+        academic journey according to your career goals.
+
+  utter_career_prospects:
+    - text: >-
+        Computer Science graduates can work as programmers, software developers,
+        data analysts, system engineers, web designers, mobile app developers in
+        IT industry, public/private sectors. Areas include database management,
+        data analytics, embedded systems, IoT, gaming, web designing with
+        lucrative and challenging career opportunities.
+
+  utter_schools_info:
+    - text: |-
+        VIT-AP has 6 schools:
+        - SCOPE: Computer Science & Engineering
+        - SENSE: Electronics Engineering
+        - SMEC: Mechanical Engineering
+        - SAS: Advanced Sciences (Math, Physics, Chemistry)
+        - VSB: Business
+        - VISH: Social Sciences & Humanities
+        - VSL: Law
+        Each offers specialized undergraduate, postgraduate, and doctoral
+        programs.
+
+  utter_library_info:
+    - text: >-
+        Our central library is a hub of learning and research with a vast collection of books, journals, and digital resources.
+        - Working hours: Monday to Saturday - 9AM to 5:45PM, Sunday - 9AM to 4:45PM
+        - Modern digital library with high-speed internet and spacious reading halls.
+        - OPAC system for easy search and research support.
+
+  utter_international_relations:
+    - text: >-
+        VIT-AP has partnerships with universities in USA (Purdue, Michigan, ASU,
+        SUNY Binghamton, RIT), UK (City University London, Plymouth), Australia
+        (ANU, UTS, UNSW, Curtin, Deakin). Offers Semester Abroad Programme,
+        International Transfer Programme (2+2), faculty exchange, and joint
+        research opportunities.
+
+  utter_ffcs:
+    - text: >-
+        Fully Flexible Credit System (FFCS) allows students to customize their
+        academic experience by choosing courses, timings, professors, and
+        workload per semester. Benefits include: personalized timetable,
+        interdisciplinary learning, research opportunities, double
+        major/minor/honours options, and branch change after first year.
+
+  utter_vac:
+    - text: >-
+        Value Added Courses (VAC) for first-year students include: 3D Printing,
+        Arduino, ANSYS, AutoCAD, C Programming, Database Migration, DevOps using
+        AWS, Wireless Network Security, Data Analytics, Environmental Chemistry,
+        Professional Spring Framework, Spoken English, and many more technical
+        and soft skill courses.
+
+  utter_clubs_info:
+    - text: >-
+        VIT-AP has 70+ clubs including:
+        - Technical: CSI, ACM, Machine Learning Club, IEEE, Open Source Community
+        - Non-Technical: Rotaract, Music Clubs, Dance, Photography, Book Buzz
+        - Regional: Telugu, Tamil, Kannada, Bengali associations
+        - Professional: IETE Student Forum
+        These clubs offer recreational space and develop teamwork, leadership
+        skills. For more info visit vitap.ac.in
+
+  utter_sports_info:
+    - text: >-
+        Sports facilities include:
+        - Outdoor: Basketball (2 courts), Volleyball, Tennis, Football field,
+          Cricket field
+        - Indoor: Badminton (6 courts), Squash court, Table Tennis, Chess,
+          Carroms, Rock climbing wall, Yoga hall, well-equipped gym
+        Team led by Physical Education Director Dr. N. Ramachandra Rao.
+
+  utter_hostels_info:
+    - text: >-
+        Hostels offer AC/non-AC rooms with 2,4,5,6,8,10,12 bed sharing options.
+        Facilities include: furnished rooms, Wi-Fi, mess with monthly menu,
+        night canteens, laundry service, 24/7 security, provision stores,
+        indoor games. Admission fee: INR 15,000, Caution
+        deposit: INR 15,000 (refundable).
+
+  utter_infrastructure_info:
+    - text: >-
+        Our campus have three academic blocks AB1, AB2 and CB which are equipped
+        with well equipped labs, modern classrooms,
+        libraries, and sports facilities to support holistic learning. For more
+        info visit vitap.ac.in.
+
+  utter_placements_info:
+    - text: >-
+        We have a dedicated placement cell that connects students with top
+        recruiters and provides training for interviews, aptitude tests, and
+        career guidance. For more info visit vitap.ac.in
+
+  utter_campus_life_info:
+    - text: >-
+        Campus life is vibrant with clubs, student organizations, and events
+        that encourage learning beyond the classroom.
+
+  utter_celebrations_info:
+    - text: >-
+        We celebrate cultural festivals, annual fests (like VITopia, VTAPP), and
+        national events to foster a sense of community and engagement. For
+        more info visit vitap.ac.in
+
+  utter_cafeteria_info:
+    - text: >-
+        Our cafeterias offer a variety of food options, including healthy meals
+        and snacks, across multiple locations on campus. There are places like
+        food street, rock plaza for student hangout.
+
+  utter_age_limit_info:
+    - text: >-
+        The age limit for admissions varies by program. Please check the
+        eligibility criteria for your specific course in vitap.ac.in
+
+  utter_application_deadline_info:
+    - text: >-
+        Application deadlines are announced on the official website
+        vitap.ac.in. Make sure to submit your application before the last date.
+
+  utter_sporic_info:
+    - text: >-
+        SPORIC (Sponsored Research and Industrial Consultancy) encourages students
+        to work on innovative projects and research initiatives. Like Academic
+        Research, Sponsored Research, Industrial Consultancy, Entrepreneurial
+        Culture.
+
+        Do you want to know about it in more specific?
+
+  utter_ipr_info:
+    - text: >-
+        Our IPR Cell helps students and faculty with patents, copyrights, and
+        intellectual property rights awareness programs. Visit vitap.ac.in for
+        more info.
+
+  utter_vtbif:
+    - text: >-
+        VTBIF (VIT Technology Business Incubator Foundation) supports startups
+        with mentoring, funding guidance, and incubation facilities.
+        Visit vitap.ac.in for more info.
+
+  utter_incubatees_info:
+    - text: >-
+        Incubatees at our center get access to office space, mentoring, seed
+        funding opportunities, and networking events. Visit vitap.ac.in for
+        more info.
+
+  utter_coe_info:
+    - text: >-
+        The Controller of Examinations office manages examinations, results, and
+        academic records efficiently for all programs. Controller Of Examinations:
+        Dr. Venkatrajam Marka, Email: coe@vitap.ac.in.
+
+  utter_academic_calendar_info:
+    - text: >-
+        The academic calendar outlines semester dates, holidays, exam schedules,
+        and other important academic events. Visit vtop or vitap websites for
+        more info.
+
+  utter_ask_school_name:
+    - text: "Which schools dean information do you want? (SCOPE, SENSE, SMEC, SAS, VISH, VSL, VSB)"
+
+  utter_out_of_scope:
+    - text: >-
+        I can only help you with information about VIT-AP University including
+        admissions, programs, fees, facilities, faculty, and campus life. For
+        specific queries outside my knowledge, please contact our admissions
+        office at admission@vitap.ac.in.
+
+  utter_viteee_info:
+    - text: >-
+       VITEEE is an entrance test used to admit students to undergraduate
+       engineering programmes at VIT University.Computer-based test (CBT) with
+       multiple-choice questions covering Physics, Chemistry,
+       Mathematics and English/aptitude. Admit cards are released online before the
+       test, results and rank lists are published on the admissions portal.
+       Shortlisted students are called for counselling/admission as per
+       university schedule. You can apply online through the university’s
+       admissions portal(visit vitap.ac.in).
+
+  utter_engineering_clinics:
+    - text: >-
+        Engineering Clinics, or ECS, is a project-based learning course that
+        provides students with valuable hands-on experience. In this course,
+        students form interdisciplinary teams to work on a chosen topic,
+        developing a prototype to solve a specific problem.
+
+        At the end of each semester, students present their prototypes at the
+        Engineering Clinics Expo. During this event, their projects are
+        evaluated by industry experts. The top three projects receive
+        reimbursement for their expenses.
+
+        Key Benefits for Students:
+
+        - Increased Engagement: Active participation in real-world projects
+        - Deeper Learning: Hands-on experience enhances understanding
+        - Skill Development: Technical and problem-solving abilities
+        - Communication Skills: Presenting and defending project ideas
+        - Networking: Interaction with industry experts
+        - Innovation: Encourages creative thinking and solutions
+
+        Contact: Dr. Hari Kishan Kondaveeti, Deputy Director, Engineering Clinics
+        Email: deputydir.enggclinic@vitap.ac.in
+
+  utter_ecs_facilities:
+    - text: >-
+        The Engineering Clinics (ECS) program is supported by comprehensive
+        facilities to help you bring your innovative ideas to life:
+
+        Lab Facilities:
+        - Electronics Workstation: Fully equipped for circuit design and testing
+        - Computer Lab: High-performance systems for design and simulation
+        - Lab Area: Spacious workspace for project development
+        - Meeting Room: Collaborative space for team discussions
+
+        Equipment & Tools:
+        - PCB Prototype Machine: For creating printed circuit boards
+        - Soldering Table: Professional soldering equipment
+        - TOMLOV Digital Microscope: For detailed component inspection
+        - Locker Room: Secure storage for your project materials
+
+        All facilities are accessible to ECS students for their project work.
+        Industry-standard equipment ensures you gain practical experience with
+        tools used in professional settings.
+
+        For facility access: Contact Engineering Clinics, CB 210
+
+  utter_sanctioned_projects:
+    - text: >-
+        Here are some of the **sanctioned projects and research initiatives** at VIT-AP University:
+
+        Consultancy Projects
+        - Dr. Sibi Chakravathy – *GPU Accelerated Security Systems* | Funded by NVIDIA | 2018
+        - Dr. Rama Sreekanth P. S. – *FDM Based 3D Printing* | Funded by Additive Manufacturing Pvt. Ltd. | 2018
+        - Dr. Purnachand Nalluri, Dr. Sudha Ellison Mathe, Dr. D. John Pradeep – FPGA Development (Add-on Module with PCIe or USB)* | Funded by Efftronics Systems Pvt. Ltd. | 2022
+
+        Sponsored Research Projects
+        - Dr. P. S. Rama Sreekanth – *Fabrication and Characterization of Polymer Nanocomposite Sandwich Beams* | Funded by DST | 2017
+        - Dr. Y. V. Pavan Kumar – *Improving Transient Response of Microgrids using Virtual Inertia Mechanisms* | Funded by SERB | 2019
+        - Dr. Soumyakanta Prusty – *Self-assembled Metallo-cage Integrated Stimuli Responsive Soft Materials* | Funded by SERB | 2022
+
+        Fellowships / Travel / Conference Grants
+        - Dr. Selvakumar K – *Supramolecular Approach to Improve Efficiency of Enzyme Mimic Catalysis* | DST–INSPIRE Faculty Fellowship | 2019
+        - Mr. Rohini Baliram More (JRF) – *INSPIRE Fellowship under INSPIRE Program* | DST–INSPIRE Fellowship | 2020
+        - Dr. Umakanta Nanda – *AISP 23: 3rd International Conference on Artificial Intelligence and Signal Processing* | SERB | 2023
+
+        To know more about sanctioned consultancy, sponsored, and fellowship projects, please visit the vitap.ac.in
+
+  utter_national_sponsored_agencies:
+    - text: >-
+        Some of the National Sponsored Agencies supporting research at VIT-AP University are:
+
+        - DST Govt. of India on Nano Science Technology (NSTI)
+        - SERB-SUPRA (Scientific and Useful Profound Research Advancement)
+        - SERB-NPDF (National Postdoctoral Fellowship)
+        - SERB-POWER (Promoting Opportunities for Women in Exploratory Research)
+        - DST-Swarnajayanti Fellowship Cell Programme
+
+        For more information, please visit vitap.ac.in
+
+  utter_rgems_statistics:
+    - text: >-
+        Here is the school-wise summary of sanctioned RGEMS (Research Grant for Early Career Scholars) projects at VIT-AP University:
+
+        - SCOPE: 30 projects; 11,87,147 sanctioned
+        - SAS: 28 projects; 24,57,495 sanctioned
+        - SENSE: 7 projects; 19,84,838 sanctioned
+        - SMEC: 8 projects; 4,86,000 sanctioned
+        - VISH: 1 project; 2,46,331 sanctioned
+        - VSB: 1 project; 61,000 sanctioned
+
+        RGEMS is designed to support early career researchers and faculty members in conducting quality research. For more details about RGEMS projects, please visit the vitap.ac.in
+
+  utter_mh1_info:
+    - text: >-
+        Men's Hostel 1 (MH-1) at VIT-AP provides a secure and comfortable stay for students, truly a 'home away from home.'
+        - Only VITians and authorized personnel are permitted inside.
+        - Each room includes a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for assistance.
+        - Provision stores within the hostel offer daily essentials like mattresses, pillows, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. G D V Santosh Kumar – Chief Warden
+        - Dr. Abdul Raffie Naik – Warden, Sarojini Naidu Block (MH-1)
+        - Mr. Selvaraj – Hostel Supervisor
+        - Dr. Sunil Khosla – Warden, Discipline
+        - Dr. Siva G – Warden, Food
+        - Dr. Muneeswaran M – Warden, Events
+
+  utter_mh2_info:
+    - text: >-
+        Men's Hostel 2 (MH-2) at VIT-AP ensures a safe, well-guarded, and comfortable living environment, truly a 'home away from home.'
+        - Only VITians and authorized personnel are permitted inside.
+        - Each room is furnished with a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for assistance.
+        - Provision stores within the hostel provide essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. G D V Santosh Kumar – Chief Warden
+        - Dr. Ramasamy Kavikumar – Warden, Rabindranath Tagore Block (MH-2)
+        - Mr. Ragupathi Ramasamy – Hostel Supervisor
+        - Dr. Sunil Khosla – Warden, Discipline
+        - Dr. Siva G – Warden, Food
+        - Dr. Muneeswaran M – Warden, Events
+
+  utter_mh3_info:
+    - text: >-
+        Men's Hostel 3 (MH-3) at VIT-AP offers a secure and comfortable living environment, creating a true 'home away from home' for students.
+        - Entry permitted only to VITians and authorized personnel.
+        - Each room is furnished with a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for student assistance.
+        - Provision stores inside the hostel provide essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. G D V Santosh Kumar – Chief Warden
+        - Dr. Prakash S – Warden, Neelam Sanjiva Reddy Block (MH-3)
+        - Mr. K Sreenivasulu – Hostel Supervisor
+        - Dr. Sunil Khosla – Warden, Discipline
+        - Dr. Siva G – Warden, Food
+        - Dr. Muneeswaran M – Warden, Events
+
+  utter_mh4_info:
+    - text: >-
+        Men's Hostel 4 (MH-4) at VIT-AP provides a secure, well-guarded, and comfortable living space, creating a true 'home away from home.'
+        - Access is restricted to VITians and authorized personnel only.
+        - Each room includes a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 to assist students.
+        - Provision stores inside the hostel supply essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. G D V Santosh Kumar – Chief Warden
+        - Dr. Mo Faheem – Warden, MH-4
+        - Dr. Sunil Khosla – Warden, Discipline
+        - Dr. Siva G – Warden, Food
+        - Dr. Muneeswaran M – Warden, Events
+
+  utter_mh5_info:
+    - text: >-
+        Men's Hostel 5 (MH-5) at VIT-AP offers a secure and comfortable living environment, making it a true 'home away from home' for students.
+        - Only VITians and authorized personnel are permitted entry.
+        - Each room is equipped with a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for student assistance.
+        - Provision stores within the hostel provide essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. G D V Santosh Kumar – Chief Warden
+        - Dr. Satri Veera Kesalu – Warden, MH-5
+        - Dr. Sunil Khosla – Warden, Discipline
+        - Dr. Siva G – Warden, Food
+        - Dr. Muneeswaran M – Warden, Events
+
+  utter_mh6_info:
+    - text: >-
+        Men's Hostel 6 (MH-6) at VIT-AP provides a safe, comfortable, and well-maintained living environment, truly a 'home away from home.'
+        - Entry is restricted to VITians and authorized personnel only.
+        - Each room is furnished with a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for student support.
+        - Provision stores inside the hostel supply essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are offered on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. G D V Santosh Kumar – Chief Warden
+        - Dr. Sumesh E P – Warden, MH-6
+        - Dr. Sunil Khosla – Warden, Discipline
+        - Dr. Siva G – Warden, Food
+        - Dr. Muneeswaran M – Warden, Events
+
+  utter_lh1_info:
+    - text: >-
+        Ladies Hostel 1 (LH-1) at VIT-AP provides a safe, secure, and comfortable environment, making it a true 'home away from home' for students.
+        - Access is restricted to VITians and authorized personnel only.
+        - Each room includes a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 to assist students.
+        - Provision stores within the hostel provide essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. Malavika Ganta – Chief Warden, Ladies Hostel
+        - Dr. Renita R – Warden, LH-1 & LH-2
+        - Ms. Srilakshmi – Hostel Manager-1
+        - Dr. A Senthamizhselvi – Warden, Discipline
+        - Dr. Kirtika Sahu – Warden, Attendance
+        - Dr. Shalini Subramani – Warden, Food
+        - Dr. Karishma Bisht – Warden, Events
+
+  utter_lh2_info:
+    - text: >-
+        Ladies Hostel 2 (LH-2) at VIT-AP ensures a safe, well-guarded, and comfortable environment, offering students a true 'home away from home.'
+        - Entry is restricted to VITians and authorized personnel only.
+        - Each room is furnished with a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for student care and support.
+        - Provision stores within the hostel provide essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. Malavika Ganta – Chief Warden, Ladies Hostel
+        - Dr. Renita R – Warden, LH-1 & LH-2
+        - Ms. Srilakshmi – Hostel Manager-1
+        - Dr. A Senthamizhselvi – Warden, Discipline
+        - Dr. Kirtika Sahu – Warden, Attendance
+        - Dr. Shalini Subramani – Warden, Food
+        - Dr. Karishma Bisht – Warden, Events
+
+  utter_lh3_info:
+    - text: >-
+        Ladies Hostel 3 (LH-3) at VIT-AP provides a highly secure and comfortable living environment, truly a 'home away from home' for students.
+        - Access is restricted to VITians and authorized personnel only.
+        - Each room is furnished with a cot, chair, study table, and cupboard.
+        - Resident wardens are available 24×7 for assistance and supervision.
+        - Provision stores within the hostel offer essentials like mattresses, pillows, buckets, and stationery.
+        - Both AC and Non-AC rooms are available on a first-come, first-served basis after full fee payment.
+
+        Meet our Wardens:
+        - Dr. Malavika Ganta – Chief Warden, Ladies Hostel
+        - Ms. Srirupa Poddar – Warden, LH-3 & LH-4/4A
+        - Ms. Srilakshmi – Hostel Manager-1
+        - Dr. A Senthamizhselvi – Warden, Discipline
+        - Dr. Kirtika Sahu – Warden, Attendance
+        - Dr. Shalini Subramani – Warden, Food
+        - Dr. Karishma Bisht – Warden, Events
+
+  utter_ask_clarification:
+    - text: >-
+        Could you please specify which aspect you'd like to know more about? I
+        can provide information on admissions, programs, fees, facilities, or
+        any other university-related topic.
+
+  utter_iiec_overview:
+    - text: |
+        Innovation Incubation and Entrepreneurship Cell (IIEC)
+
+        VIT-AP University established IIEC to provide mentorship, training, and resources to students and faculty. This support system empowers them to turn innovative ideas into commercial products.
+
+        In 2023, VIT-AP established the VIT-AP Technology Business Incubation Foundation (VTBIF) as an incubation center, incorporated as a Section-8 Company under the Ministry of Corporate Affairs (MCA).
+
+        Main Branches:
+        - V-LAUNCH - Internal seed funding for faculty
+        - RGEMS - Research grants through SpoRIC
+        - IPR Cell - Intellectual Property Rights support
+        - VTBIF - Incubation center for startups
+
+  utter_vtbif_details:
+    - text: |
+        VIT-AP Technology Business Incubation Foundation (VTBIF)
+
+        Established: 2023
+        Legal Status: Section-8 Company under MCA
+
+        Vision:
+        A nurturing platform that supports new-age tech entrepreneurs in transforming innovative ideas into successful business ventures, improving the economic prospects of our nation.
+
+        Mission:
+        - Empowering students and faculty with training, mentoring, and funding
+        - Promoting societal impact through pioneering solutions and self-reliance
+        - Encouraging economic prosperity by cultivating job creators for sustainable growth
+
+        VTBIF assists faculty and students with technology-based and knowledge-driven startups.
+
+  utter_vlaunch_details:
+    - text: |
+        V-LAUNCH Program
+
+        V-LAUNCH is an internal seed-funding grant awarded by IIEC to faculty members.
+
+        Key Features:
+        - Maximum grant: Rs. 2,00,000 per project
+        - Faculty PIs can collaborate with research scholars and UG/PG students
+        - Develops product prototypes for commercialization
+        - Access to comprehensive on-campus resources including labs, makerspaces, workshops, and advanced machinery such as PCB printing, 3D printers, and CNC machines
+
+        Benefits:
+        - Product development and commercialization
+        - Journal or conference publications
+        - Patent filing opportunities
+        - Support from IIEC's network of professionals, venture capitalists, and business leaders
+
+        As of the data: 55 projects funded with budgets ranging from Rs. 25,107 to Rs. 4,62,200
+
+  utter_rgems_details:
+    - text: |
+        RGEMS (Research Grant in Engineering Management and Sciences)
+
+        RGEMS is an internal seed funding program offered by VIT-AP University's Sponsored Research and Industrial Consultancy (SpoRIC) to faculty members.
+
+        Grant Amount: Average Rs. 2,00,000 per project
+
+        Purpose:
+        - Initiate and advance faculty research
+        - Serve as a springboard for larger research projects
+        - Enable public-private industry funding collaborations
+        - Support industry consultancy projects
+
+        Focus Areas:
+        - Competitive research in emerging areas
+        - National and international significance
+        - Multidisciplinary and transdisciplinary research
+        - Engineering projects
+
+  utter_sporic_details:
+    - text: |
+        Sponsored Research and Industrial Consultancy (SpoRIC)
+
+        VIT-AP University is committed to providing a conducive atmosphere for research.
+
+        Key Elements:
+
+        1. Research Infrastructure
+        - Cutting-edge research facilities and infrastructure
+        - Continuous access to advanced tools
+        - Supportive research ecosystem
+
+        2. Financial Incentives
+        - Recognition and rewards for research efforts
+        - Encouragement for significant contributions
+
+        3. Research Expertise
+        - Diverse pool of research expertise
+        - Catalyst for bolstering research activities
+
+        SpoRIC manages the RGEMS program and facilitates industrial consultancy projects.
+
+  utter_ipr_cell_details:
+    - text: |
+        IPR Cell (Intellectual Property Rights Cell)
+
+        The IPR Cell protects intellectual property resulting from University-supported research, sponsored research, industrial consulting, and joint R&D work.
+
+        Protection Forms:
+        - Patents
+        - Industrial designs
+        - Trademarks
+        - Copyrights
+        - Confidential information and technical know-how
+
+        Key Benefits:
+        - All expenses covered by IPR Cell (statutory fees, attorney's fees, taxes)
+        - Inventors are mentioned in all applications
+        - Streamlined patent filing process
+        - Support for faculty, research scholars, and UG students
+
+        Result: Exponential rise in patent filings by faculty, research scholars, and students.
+
+  utter_vlaunch_projects_summary:
+    - text: |
+        V-LAUNCH Projects Summary
+
+        Total Projects (as per data): 55 projects
+
+        Project Categories:
+        - IoT and Smart Systems
+        - Agricultural Technology
+        - Healthcare Innovations
+        - Robotics and Automation
+        - AI and ML Applications
+        - Energy Solutions
+        - Environmental Sustainability
+
+        Status Distribution:
+        - Completed projects
+        - Ongoing projects
+
+        Schools Involved:
+        - SCOPE (School of Computer Science and Engineering)
+        - SENSE (School of Electronics Engineering)
+        - SMEC (School of Mechanical Engineering)
+        - SAS (School of Advanced Sciences)
+        - VISH (Vellore Institute of Sustainable Humanities)
+
+        Budget Range: Rs. 25,107 to Rs. 4,62,200
+
+        Notable projects include autonomous vehicles, healthcare monitoring systems, agricultural drones, smart devices, and sustainability solutions.
+
+  utter_iiec_resources:
+    - text: |
+        Resources Available through IIEC
+
+        Infrastructure:
+        - State-of-the-art makerspace with PCB printing machines, 3D printers, and CNC machines
+        - Labs and workshops
+        - Development and testing centers
+        - Computing facilities with Wi-Fi
+
+        Support Services:
+        - Comprehensive library with digital resources for technology, marketing, business, and finance
+        - Conference and meeting rooms
+        - Utilities such as electricity, water, and parking
+        - Dining facilities and stationery stores
+
+        Network Access:
+        - Distinguished professionals and academics
+        - Alumni network
+        - Bankers and venture capitalists
+        - Business leaders
+
+        All resources aim to support startup ventures and product development.
+        
+  utter_get_directions_to_cb:
+    - text: |
+        Head south for 160 m
+        Turn left at the park/flag pole
+        Turn right onto the CB road
+        Head straight
+
+  utter_get_directions_to_ab1:
+    - text: |
+        From CB:
+        Head east for 120 m
+        Turn left and continue for 110 m
+
+  utter_get_directions_to_ab2:
+    - text: |
+        Head west for 110 m
+        Turn right at Rock Plaza
+        Pass by Car Parking (on the left in 54 m)
+
+  utter_get_directions_to_sac:
+    - text: |
+        Head west
+        Turn left from Rock Plaza
+
+  utter_get_directions_to_guest_rooms:
+    - text: |
+        Head west
+        Turn right from Rock Plaza
+
+  utter_get_directions_to_sports_triangle:
+    - text: |
+        Head west for 170 m
+        Turn right at Student Activity Centre (SAC)
+        Pass by VIT Basketball Court (on the left in 53 m)
+
+  utter_get_directions_to_rock_plaza:
+    - text: |
+        Head south for 160 m
+        Turn right at the park
+        Continue 100 m
+        Turn right at AB2 road
+
+  utter_get_directions_to_food_street:
+    - text: |
+        Head west
+        Pass by Student Activity Centre (SAC) (on the right in 140 m)
+        Destination will be on the right
+
+  utter_get_directions_to_lh1:
+    - text: |
+        Head northwest for 43 m
+        Turn right and pass by Rock Plaza (on the right in 240 m)
+        Continue for 270 m
+        Turn left at Food Street
+        Continue for 200 m
+
+  utter_get_directions_to_lh2:
+    - text: |
+        Head west and pass by SAC (on the right in 140 m)
+        Continue 200 m
+        Turn right at Food Street
+        Pass by Restaurant (on the left in 31 m)
+        Continue 270 m
+        Turn left and pass by LH1 (on the right in 43 m)
+        Continue 110 m
+        Turn right at LH3
+
+  utter_get_directions_to_lh3:
+    - text: |
+        Head west and pass by SAC (on the right in 140 m)
+        Continue 200 m
+        Turn right at Food Street
+        Pass by Restaurant (on the left in 31 m)
+        Continue 270 m
+        Turn left
+        Pass by LH1 (on the right in 43 m)
+        Continue 110 m
+
+  utter_get_directions_to_mh1:
+    - text: |
+        Head east for 170 m
+        Turn left at the flag pole
+        Continue 43 m straight
+        Pass by Maggie Hotspot
+        Turn right at MH1 Petty Shop
+
+  utter_get_directions_to_mh2:
+    - text: |
+        Head east toward VIT-AP Mens Hostel Rd for 210 m
+        Turn left at the park onto VIT-AP Mens Hostel Rd
+        Pass by IAS Corridor (on the left)
+        Continue 150 m
+        Turn left
+
+  utter_get_directions_to_mh3:
+    - text: |
+        Head east toward VIT-AP Mens Hostel Rd for 210 m
+        Turn left at the park onto VIT-AP Mens Hostel Rd
+        Pass by IAS Corridor (on the left)
+
+  utter_get_directions_to_mh4:
+    - text: |
+        Head east toward VIT-AP Mens Hostel Rd for 210 m
+        Turn left at the park onto VIT-AP Mens Hostel Rd
+        Pass by IAS Corridor (on the left)
+
+  utter_get_directions_to_mh5:
+    - text: |
+        Head east for 170 m
+        After passing Maggie Hotspot, continue onto VIT-AP Rd
+        Destination will be on the right
+
+  utter_get_directions_to_mh6:
+    - text: |
+        Head east toward VIT-AP Mens Hostel Rd for 210 m
+        Turn left at the park onto VIT-AP Mens Hostel Rd
+        Pass by IAS Corridor (on the left)
+        MH6 will be opposite MH4
+        
+  utter_chancellor_info:
+    - text: |
+        Dr. G. Viswanathan
+        Founder & Chancellor, VIT
+        
+        Dr. G. Viswanathan is the Founder and Chancellor of VIT (Vellore Institute of Technology). He also serves as the Chairperson of the Governing Body of VIT-AP.
+        
+        Vision: "INDIA should lead the world. VIT should lead India"
+
+  utter_vice_chancellor_info:
+    - text: |
+        Dr. S. V. Kota Reddy
+        Vice-Chancellor, VIT-AP
+        
+        Dr. S. V. Kota Reddy is the Vice-Chancellor of VIT-AP University. He serves as the Chairperson for multiple key bodies including:
+        • Governing Body (Member)
+        • Board of Management
+        • Academic Council
+        • Finance Committee
+        • Planning and Monitoring Board
+        • Research Advisory Committee
+
+  utter_registrar_info:
+    - text: |
+        Dr. Jagadish Chandra Mudiganti
+        Registrar, VIT-AP
+        
+        Dr. Jagadish Chandra Mudiganti serves as the Registrar of VIT-AP University and acts as Member Secretary for several important committees including:
+        • Governing Body
+        • Board of Management
+        • Academic Council
+        • Finance Committee
+        • Planning and Monitoring Board
+        • Research Advisory Committee
+
+actions:
+  - action_faculty_info
+  - action_dean_info
+  - action_provide_school_details
+  - action_provide_program_details
+  - action_provide_contact_details
+  - action_provide_fee_details
+  - action_office_info
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+

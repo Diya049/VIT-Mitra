@@ -1,0 +1,34 @@
+version: "3.1"
+
+nlu:
+  - regex: email
+    examples: |
+      - \b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b
+
+  - regex: phone_number
+    examples: |
+      - \b(?:\+91[\-\s]?)?[6-9]\d{9}\b
+
+  - regex: time
+    examples: |
+     - \b(1[0-2]|0?[1-9])(:[0-5][0-9])?\s?(AM|PM|am|pm)\b
+
+  - regex: faculty_email
+    examples: |
+      - \b[A-Za-z0-9._%+-]+@vitap\.ac\.in\b
+
+  - regex: faculty_office
+    examples: |
+      - \b(CB|AB-1|AB-2)[\s;,:-]+[\dA-Z\-]+\b
+      
+  - regex: program_name_strict
+    examples: |
+      - \b(B\.?Tech|M\.?Tech|M\.?Sc|B\.?Com|BBA|BA LLB|BBA LLB|Ph\.?D)\b
+      - \bCSE\b
+      - \bECE\b
+      - \bMechanical Engineering\b
+      
+  - regex: school_name_strict
+    examples: |
+      - \b(SCOPE|SENSE|SMEC|SAS|VISH|VSL|VSB)\b
+      - \bSchool of (Computer Science|Electronics|Mechanical|Advanced Sciences|Business|Law|Social Sciences)\b

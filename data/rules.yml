@@ -1,0 +1,376 @@
+version: "3.1"
+
+rules:
+  # Greeting Rules
+  - rule: Respond to greeting
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # Goodbye Rules
+  - rule: Respond to goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Thank you Rules
+  - rule: Respond to thanks
+    steps:
+      - intent: thank
+      - action: utter_thank
+
+  # Affirmation Rules
+  - rule: Respond to affirmation
+    steps:
+      - intent: affirm
+      - action: utter_affirm
+
+  # Denial Rules
+  - rule: Respond to denial
+    steps:
+      - intent: deny
+      - action: utter_deny
+
+  # Mood Rules
+  - rule: Respond to great mood
+    steps:
+      - intent: mood_great
+      - action: utter_mood_great
+
+  - rule: Respond to unhappy mood
+    steps:
+      - intent: mood_unhappy
+      - action: utter_mood_unhappy
+
+  # Bot Challenge
+  - rule: Respond to bot challenge
+    steps:
+      - intent: bot_challenge
+      - action: utter_bot_challenge
+
+  # University Information Rules
+  - rule: Provide university information
+    steps:
+      - intent: ask_about_university
+      - action: utter_university_info
+
+  - rule: Provide programs information
+    steps:
+      - intent: ask_about_programs
+      - action: utter_programs_info
+
+  - rule: Provide admission process
+    steps:
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+
+  # Fee Information with Custom Action
+  - rule: Provide fee details
+    steps:
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+
+  - rule: Provide scholarships information
+    steps:
+      - intent: ask_about_scholarships
+      - action: utter_scholarships_info
+
+  # Program Specific Rules
+  - rule: Provide STARS program information
+    steps:
+      - intent: ask_about_stars_program
+      - action: utter_stars_program
+
+  - rule: Provide eligibility information
+    steps:
+      - intent: ask_about_eligibility
+      - action: utter_eligibility
+
+  - rule: Provide age limit information
+    steps:
+      - intent: ask_about_age_limit
+      - action: utter_age_limit_info
+
+  - rule: Provide documents required
+    steps:
+      - intent: ask_about_documents_required
+      - action: utter_documents_required
+
+  - rule: Provide application deadline
+    steps:
+      - intent: ask_about_application_deadline
+      - action: utter_application_deadline_info
+
+  - rule: Provide VITEEE information
+    steps:
+      - intent: ask_about_viteee
+      - action: utter_viteee_info
+
+  # School-specific Undergraduate Programs
+  - rule: Provide SCOPE undergraduate info
+    steps:
+      - intent: ask_about_scope_undergraduate
+      - action: utter_scope_undergraduate
+
+  - rule: Provide SENSE undergraduate info
+    steps:
+      - intent: ask_about_sense_undergraduate
+      - action: utter_sense_undergraduate
+
+  - rule: Provide SMEC undergraduate info
+    steps:
+      - intent: ask_about_smec_undergraduate
+      - action: utter_smec_undergraduate
+
+  - rule: Provide VSB undergraduate info
+    steps:
+      - intent: ask_about_vsb_undergraduate
+      - action: utter_vsb_undergraduate
+
+  - rule: Provide minors information
+    steps:
+      - intent: ask_about_minors
+      - action: utter_minors
+
+  - rule: Provide double majors information
+    steps:
+      - intent: ask_about_double_majors
+      - action: utter_double_majors
+
+  - rule: Provide DYOD information
+    steps:
+      - intent: ask_about_dyod
+      - action: utter_dyod
+
+  - rule: Provide program outcomes
+    steps:
+      - intent: ask_about_program_outcomes
+      - action: utter_program_outcomes
+
+  - rule: Provide career prospects
+    steps:
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+
+  # Faculty and Staff Information with Custom Actions
+  - rule: Provide faculty information
+    steps:
+      - intent: ask_faculty_info
+      - action: action_faculty_info
+
+  - rule: Provide dean information
+    steps:
+      - intent: ask_dean_info
+      - action: action_dean_info
+
+  # Contact Information with Custom Action
+  - rule: Provide contact information
+    steps:
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+
+  # Schools Information
+  - rule: Provide schools information
+    steps:
+      - intent: ask_about_schools
+      - action: utter_schools_info
+
+  # Specific School Information with Custom Action
+  - rule: Provide specific school details
+    steps:
+      - intent: ask_about_specific_school
+      - action: action_provide_school_details
+
+  # Specific Program Information with Custom Action
+  - rule: Provide specific program details
+    steps:
+      - intent: ask_about_specific_program
+      - action: action_provide_program_details
+
+  # Academic Facilities and Services
+  - rule: Provide library information
+    steps:
+      - intent: ask_about_library
+      - action: utter_library_info
+
+  - rule: Provide international relations info
+    steps:
+      - intent: ask_about_international_relations
+      - action: utter_international_relations
+
+  - rule: Provide COE information
+    steps:
+      - intent: ask_about_coe
+      - action: utter_coe_info
+
+  - rule: Provide FFCS information
+    steps:
+      - intent: ask_about_ffcs
+      - action: utter_ffcs
+
+  - rule: Provide VAC information
+    steps:
+      - intent: ask_about_vac
+      - action: utter_vac
+
+  - rule: Provide academic calendar
+    steps:
+      - intent: ask_about_academic_calendar
+      - action: utter_academic_calendar_info
+
+  # Research and Innovation
+  - rule: Provide SPORIC information
+    steps:
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+
+  - rule: Provide IPR cell information
+    steps:
+      - intent: ask_about_ipr_cell
+      - action: utter_ipr_info
+
+  - rule: Provide incubatees information
+    steps:
+      - intent: ask_about_incubatees
+      - action: utter_incubatees_info
+
+  - rule: Provide VTBIF information
+    steps:
+      - intent: ask_about_vtbif
+      - action: utter_vtbif
+
+  # Campus Life
+  - rule: Provide clubs and chapters info
+    steps:
+      - intent: ask_about_clubs_chapters
+      - action: utter_clubs_info
+
+  - rule: Provide celebrations information
+    steps:
+      - intent: ask_about_celebrations
+      - action: utter_celebrations_info
+
+  - rule: Provide cafeteria information
+    steps:
+      - intent: ask_about_cafeteria
+      - action: utter_cafeteria_info
+
+  - rule: Provide sports information
+    steps:
+      - intent: ask_about_sports
+      - action: utter_sports_info
+
+  - rule: Provide infrastructure information
+    steps:
+      - intent: ask_about_infrastructure
+      - action: utter_infrastructure_info
+
+  - rule: Provide hostels information
+    steps:
+      - intent: ask_about_hostels
+      - action: utter_hostels_info
+
+  - rule: Provide campus life information
+    steps:
+      - intent: ask_about_campus_life
+      - action: utter_campus_life_info
+
+  # Placements
+  - rule: Provide placements information
+    steps:
+      - intent: ask_about_placements
+      - action: utter_placements_info
+
+  # Out of Scope
+  - rule: Handle out of scope queries
+    steps:
+      - intent: ask_out_of_scope
+      - action: utter_out_of_scope
+
+  # Fallback Rules
+  - rule: Ask for clarification when uncertain
+    steps:
+      - intent: nlu_fallback
+      - action: utter_ask_clarification
+
+  # ECS General Information Rule
+  - rule: Provide engineering clinics information
+    steps:
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+
+  # ECS Facilities Rule
+  - rule: Provide ECS facilities information
+    steps:
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+
+  # Office Information Rule
+  - rule: Provide office information
+    steps:
+      - intent: ask_office_info
+      - action: action_office_info
+
+  # Sanctioned Projects
+  - rule: Provide sanctioned projects information
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+
+  # National Agencies
+  - rule: Provide national agencies information
+    steps:
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+
+  # RGEMS Rule
+  - rule: Provide RGEMS statistics
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+
+  # Hostel Rules
+  - rule: Respond to ask_mh1_info
+    steps:
+      - intent: ask_mh1_info
+      - action: utter_mh1_info
+
+  - rule: Respond to ask_mh2_info
+    steps:
+      - intent: ask_mh2_info
+      - action: utter_mh2_info
+
+  - rule: Respond to ask_mh3_info
+    steps:
+      - intent: ask_mh3_info
+      - action: utter_mh3_info
+
+  - rule: Respond to ask_mh4_info
+    steps:
+      - intent: ask_mh4_info
+      - action: utter_mh4_info
+
+  - rule: Respond to ask_mh5_info
+    steps:
+      - intent: ask_mh5_info
+      - action: utter_mh5_info
+
+  - rule: Respond to ask_mh6_info
+    steps:
+      - intent: ask_mh6_info
+      - action: utter_mh6_info
+
+  - rule: Respond to ask_lh1_info
+    steps:
+      - intent: ask_lh1_info
+      - action: utter_lh1_info
+
+  - rule: Respond to ask_lh2_info
+    steps:
+      - intent: ask_lh2_info
+      - action: utter_lh2_info
+
+  - rule: Respond to ask_lh3_info
+    steps:
+      - intent: ask_lh3_info
+      - action: utter_lh3_info

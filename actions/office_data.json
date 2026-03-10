@@ -1,0 +1,129 @@
+{
+  "Academics Office": {
+    "head": "Dean Academic",
+    "location": "Room G-36, Academic Block – 1",
+    "email": "acad.secretary@vitap.ac.in",
+    "phone": "0863-2370140",
+    "extension": "5157, 5586, 5140"
+  },
+  "Admissions Office": {
+    "head": "Deputy Director Admissions",
+    "location": "Room G30, Academic Block – 1",
+    "email": "admissions.secretary@vitap.ac.in",
+    "phone": "0863-2370444",
+    "extension": "5444"
+  },
+  "Centre for Technical Support": {
+    "head": "Deputy Director, CTS",
+    "location": "Room 421, Central Block",
+    "email": "itservices.team@vitap.ac.in",
+    "phone": "0863-2370002",
+    "extension": "5001, 5002",
+    "abbreviation": "CTS"
+  },
+  "Software Development Cell": {
+    "head": "Deputy Director, SDC",
+    "location": "Room G05, Academic Block-2",
+    "email": "sdc.team@vitap.ac.in",
+    "phone": "0863-2370121",
+    "extension": "5121",
+    "abbreviation": "SDC"
+  },
+  "Career Development Centre": {
+    "head": "Assistant Director, CDC",
+    "location": "Room 312, Central Block",
+    "email": "secretary.cdc@vitap.ac.in",
+    "phone": "0863-2370219",
+    "extension": "5129",
+    "abbreviation": "CDC"
+  },
+  "Student Records": {
+    "head": "Assistant Director",
+    "location": "Room 321, Academic Block-1",
+    "email": "student.services@vitap.ac.in",
+    "phone": "0863-2370321",
+    "extension": "5321, 5320"
+  },
+  "Student Welfare Office": {
+    "head": "Deputy Director, Student Welfare",
+    "location": "Room 304, Central Block",
+    "email": "sw.secretary@vitap.ac.in",
+    "phone": "0863-2370136",
+    "extension": "5136"
+  },
+  "Center of Examination": {
+    "head": "Controller of Examinations",
+    "location": "Room 229, Academic Block-2",
+    "email": "coe.secretary@vitap.ac.in",
+    "phone": "0863-2370957",
+    "extension": "5957",
+    "abbreviation": "CoE"
+  },
+  "Registrar Office": {
+    "head": "Registrar",
+    "location": "Room G-06, Central Block",
+    "email": "registrar.office@vitap.ac.in",
+    "phone": "0863-2370943",
+    "extension": "5922, 5921, 5943"
+  },
+  "Finance Office": {
+    "head": "Chief Finance Officer",
+    "location": "Room G-1, Central Block",
+    "email": "finance@vitap.ac.in",
+    "phone": "0863-2370937",
+    "extension": "5937, 5938, 5949"
+  },
+  "Purchase Office": {
+    "head": "Senior Purchase Officer",
+    "location": "Room 019, Central Block",
+    "email": "purchase.secretary@vitap.ac.in",
+    "phone": "0863-2370945",
+    "extension": "5945"
+  },
+  "HR Office": {
+    "head": "Assistant Director HR",
+    "location": "Room G19, Central Block",
+    "email": "hr.secretary@vitap.ac.in",
+    "phone": "0863-2370948",
+    "extension": "5948, 5035, 5940",
+    "abbreviation": "HR"
+  },
+  "Alumni Office": {
+    "head": "Assistant Director, Alumni Relations",
+    "location": "Room 140, Academic Block-1",
+    "email": "secretary.alumni@vitap.ac.in",
+    "phone": "0863-2370154",
+    "extension": "5154"
+  },
+  "Ranking and Accreditation Office": {
+    "head": "Director RAAC",
+    "location": "Room 403, Central Block",
+    "email": "raac.secretary@vitap.ac.in",
+    "phone": "0863-2370511",
+    "extension": "5511",
+    "abbreviation": "RAAC"
+  },
+  "Estates Office": {
+    "head": "Campus Engineer",
+    "location": "Room G-35, Academic Block-1",
+    "email": "estate.team@vitap.ac.in",
+    "phone": "0863-2370299",
+    "extension": "5299"
+  },
+  "International Relations": {
+    "head": "Deputy Director, International Relations",
+    "location": "Room 125 M, Academic Block-2",
+    "email": "deputydir.ir@vitap.ac.in",
+    "phone": "0863-2370702",
+    "extension": "5702",
+    "abbreviation": "IR"
+  },
+  "Public Relations Office": {
+    "head": "Chief Public Relation Officer",
+    "location": "Room 212, Central Block",
+    "email": "pr.secretary@vitap.ac.in",
+    "phone": "0863-2370953",
+    "extension": "5953",
+    "abbreviation": "PR"
+  }
+}

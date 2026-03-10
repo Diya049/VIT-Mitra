@@ -1,0 +1,283 @@
+version: "3.1"
+nlu:
+- lookup: faculty_name
+  examples: |
+    - Dr. Sudhakar Ilango
+    - Sudhakar Ilango
+    - Dr. Saroj Kumar Panigrahy
+    - Saroj Kumar Panigrahy
+    - Dr. Nagaraju Devarakonda
+    - Nagaraju Devarakonda
+    - Dr. Reeja S R
+    - Reeja S R
+    - Dr. G. Muneeswari
+    - G. Muneeswari
+    - Dr. Anil Vitthalrao Turukmane
+    - Anil Vitthalrao Turukmane
+    - Dr. Hari Seetha
+    - Hari Seetha
+    - Dr. Edara Sreenivasa Reddy
+    - Edara Sreenivasa Reddy
+    - Dr. Dasari Venkata Lakshmi
+    - Dasari Venkata Lakshmi
+    - Dr. R. Nandha Kumar
+    - R. Nandha Kumar
+    - Dr. Sibi Chakkaravarthy S
+    - Sibi Chakkaravarthy S
+    - Dr. Aravapalli Rama Satish
+    - Aravapalli Rama Satish
+    - Dr. Harikiran Jonnadula
+    - Harikiran Jonnadula
+    - Dr. Prabha Selvaraj
+    - Prabha Selvaraj
+    - Dr. P. Kuppusamy
+    - P. Kuppusamy
+    - Dr. Eswaraiah Rayachoti
+    - Eswaraiah Rayachoti
+    - Dr. Naga Jagadesh Bommagani
+    - Naga Jagadesh Bommagani
+    - Dr. Sachi Nandan Mohanty
+    - Sachi Nandan Mohanty
+    - Dr. Y Narasimha Rao
+    - Y Narasimha Rao
+    - Dr. Bharathi V C
+    - Bharathi V C
+    - Dr. Hemant Kumar Reddy
+    - Hemant Kumar Reddy
+    - Dr. Srinivasa Reddy Konda
+    - Srinivasa Reddy Konda
+    - Dr. Anupriya Elumalai
+    - Anupriya Elumalai
+    - Dr. Suresh Dara
+    - Suresh Dara
+    - Dr. Hussain Syed
+    - Hussain Syed
+    - Dr. Ganesh Reddy Karri
+    - Ganesh Reddy Karri
+    - Dr. Soubhagya Sankar Barpanda
+    - Soubhagya Sankar Barpanda
+    - Dr. E. Ajith Jubilson
+    - E. Ajith Jubilson
+    - Dr. Deepasikha Mishra
+    - Deepasikha Mishra
+    - Dr. Hari Kishan Kondaveeti
+    - Hari Kishan Kondaveeti
+    - Dr. S. Gopikrishnan
+    - S. Gopikrishnan
+    - Dr. Arindam Dey
+    - Arindam Dey
+    - Dr. Bolem Sai Chandana
+    - Bolem Sai Chandana
+    - Dr. M. Azees
+    - M. Azees
+    - Dr. Surendra Reddy Vinta
+    - Surendra Reddy Vinta
+    - Dr. D. Kothandaraman
+    - D. Kothandaraman
+    - Dr. Pamulapati Ashok Reddy
+    - Pamulapati Ashok Reddy
+    - Dr. Saroja Kumar Rout
+    - Saroja Kumar Rout
+    - Dr. Srikanth Busa
+    - Srikanth Busa
+    - Dr. Asish Kumar Dalai
+    - Asish Kumar Dalai
+    - Dr. Ravi Sankar Barpanda
+    - Ravi Sankar Barpanda
+    - Dr. Sandipan Maiti
+    - Sandipan Maiti
+    - Dr. Kumar Debasis
+    - Kumar Debasis
+    - Dr. Somya Ranjan Sahoo
+    - Somya Ranjan Sahoo
+    - Dr. Vikash Kumar Singh
+    - Vikash Kumar Singh
+    - Dr. Nagendra Panini Challa
+    - Nagendra Panini Challa
+    - Dr. Khasim Syed
+    - Khasim Syed
+    - Dr. Suma Kamalesh Gandhimathi
+    - Suma Kamalesh Gandhimathi
+    - Dr. S. Bharath Bhushan
+    - S. Bharath Bhushan
+    - Dr. Yallanti Sowjanya Kumari
+    - Yallanti Sowjanya Kumari
+    - Dr. Balusa Bhanu Chander
+    - Balusa Bhanu Chander
+    - Dr. N. Lakshmipathi Anantha
+    - N. Lakshmipathi Anantha
+    - Dr. Shaik Subhani
+    - Shaik Subhani
+    - Dr. Varunkumar Anantharaman
+    - Varunkumar Anantharaman
+    - Dr. Yelepi Usha Rani
+    - Yelepi Usha Rani
+    - Dr. Lalitha Kumari Pappala
+    - Lalitha Kumari Pappala
+    - Dr. Karthika Natarajan
+    - Karthika Natarajan
+    - Dr. Sheela Jayachandran
+    - Sheela Jayachandran
+    - Dr. Udit Narayana Kar
+    - Udit Narayana Kar
+    - Dr. Monali Bordoloi
+    - Monali Bordoloi
+    - Dr. Siddique Ibrahim Peer Mohamed
+    - Siddique Ibrahim Peer Mohamed
+    - Dr. Selva Kumar S
+    - Selva Kumar S
+    - Dr. Prashanth Rajam
+    - Prashanth Rajam
+    - Dr. Chirra Venkata Ramireddy
+    - Chirra Venkata Ramireddy
+    - Dr. M. M. Venkata Chalapathi
+    - M. M. Venkata Chalapathi
+    - Dr. Kareemulla Shaik
+    - Kareemulla Shaik
+    - Dr. Radha Mohan Pattanayak
+    - Radha Mohan Pattanayak
+    - Dr. Mohan Allam
+    - Mohan Allam
+    - Dr. Ravi Kumar Poluru
+    - Ravi Kumar Poluru
+    - Dr. Pujari Jeevana Jyothi
+    - Pujari Jeevana Jyothi
+    - Dr. Annapureddy V. N. Reddy
+    - Annapureddy V. N. Reddy
+    - Dr. Palacharla Ravi Kumar
+    - Palacharla Ravi Kumar
+    - Dr. Guruprakash Jayabalasamy
+    - Guruprakash Jayabalasamy
+    - Dr. Karrothu Aravind
+    - Karrothu Aravind
+    - Dr. Kommerla Siva Kumar
+    - Kommerla Siva Kumar
+    - Dr. Tata Gayathri
+    - Tata Gayathri
+    - Dr. Senthil Murugan
+    - Senthil Murugan
+    - Dr. Manomita Chakraborty
+    - Manomita Chakraborty
+    - Dr. Afzal Hussain Shahid
+    - Afzal Hussain Shahid
+    - Dr. Rajesh Duvvuru
+    - Rajesh Duvvuru
+    - Dr. Beebi Naseeba
+    - Beebi Naseeba
+    - Dr. Ramkumar D
+    - Ramkumar D
+    - Dr. Bommareddy Lokesh
+    - Bommareddy Lokesh
+    - Dr. Deepthi Godavarthi
+    - Deepthi Godavarthi
+    - Dr. Tauseef Khan
+    - Tauseef Khan
+    - Dr. Misha Chandar
+    - Misha Chandar
+    - Dr. Anurag De
+    - Anurag De
+    - Dr. Visalakshi Annepu
+    - Visalakshi Annepu
+    - Dr. B. V. Gokulnath
+    - B. V. Gokulnath
+    - Dr. Chintakindi Balaram Murthy
+    - Chintakindi Balaram Murthy
+    - Dr. Naresh Sammeta
+    - Naresh Sammeta
+    - Dr. D. Santha Devi
+    - D. Santha Devi
+    - Dr. Helen Sharmila A
+    - Helen Sharmila A
+    - Dr. Deepanramkumar P
+    - Deepanramkumar P
+    - Dr. Venkata Bhikshapathi Chenam
+    - Venkata Bhikshapathi Chenam
+    - Dr. Gokul Yenduri
+    - Gokul Yenduri
+    - Dr. Pokuri Srinivasa Rao
+    - Pokuri Srinivasa Rao
+    - Dr. Devulapalli Sudheer
+    - Devulapalli Sudheer
+    - Dr. Koduru Hajarathaiah
+    - Koduru Hajarathaiah
+    - Dr. V. Sri Lakshmi
+    - V. Sri Lakshmi
+    - Dr. Sunkara Kalyani
+    - Sunkara Kalyani
+    - Dr. Kailash Chandra Mishra
+    - Kailash Chandra Mishra
+    - Dr. Priyanka Singh
+    - Priyanka Singh
+    - Dr. Posham Uppamma
+    - Posham Uppamma
+    - Dr. T. Rama Thulasi
+    - T. Rama Thulasi
+    - Dr. Shalini Ramanathan
+    - Shalini Ramanathan
+    - Dr. Mohinder Singh B.
+    - Mohinder Singh B.
+    - Dr. Rajkumar Yesuraj
+    - Rajkumar Yesuraj
+    - Dr. D. Paul Joseph
+    - D. Paul Joseph
+    - Dr. Adla Padma
+    - Adla Padma
+    - Dr. Amgothu Shanthi
+    - Amgothu Shanthi
+    - Dr. Shalini Subramani
+    - Shalini Subramani
+    - Dr. K. Aravind
+    - K. Aravind
+    - Dr. Ngangbam Indrason
+    - Ngangbam Indrason
+    - Dr. Madala Guru Brahmam
+    - Madala Guru Brahmam
+    - Dr. Renita R
+    - Renita R
+    - Dr. Monalisa Sahu
+    - Monalisa Sahu
+    - Dr. Allapati Rajya Lakshmi
+    - Allapati Rajya Lakshmi
+    - Dr. Gayathri Dhara
+    - Gayathri Dhara
+    - Dr. Battula Venkata Satish Babu
+    - Battula Venkata Satish Babu
+    - Dr. Samuka Mohanty
+    - Samuka Mohanty
+    - Dr. Rajasekhar Boddu
+    - Rajasekhar Boddu
+    - Dr. Ganji Tejasree
+    - Ganji Tejasree
+    - Dr. Bileesh P. Babu
+    - Bileesh P. Babu
+    - Dr. Dasari Sandeep
+    - Dasari Sandeep
+    - Dr. Debasis Dwibedy
+    - Debasis Dwibedy
+    - Dr. Putta Durga
+    - Putta Durga
+    - Dr. Chattu Kannaiah
+    - Chattu Kannaiah
+    - Mr. Sanal Kumar T. S
+    - anal Kumar T. S
+    - Ms. Monika A
+    - Monika A
+    - Mr. Jayanta Pratihar
+    - Jayanta Pratihar
+    - Mr. Gundimeda Venugopal
+    - Gundimeda Venugopal
+    - Ms. Yarlagadda Siva Reshma
+    - Yarlagadda Siva Reshma
+    - Mr. Kandru Lakshmi Sai Praneeth
+    - Kandru Lakshmi Sai Praneeth
+    - Mr. Madugula Kiran Kumar
+    - Madugula Kiran Kumar
+    - Ms. Pechetti Mounika
+    - Pechetti Mounika
+    - Mr. Burla Nagaraju
+    - Burla Nagaraju
+    - Ms. Mannepuli Srujana
+    - Mannepuli Srujana
+    - Ms. Paidipogu Sowjanya
+    - Paidipogu Sowjanya
+

@@ -1,0 +1,44 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-faculty_name",
+      "2": "I-faculty_name",
+      "3": "L-faculty_name",
+      "4": "U-faculty_name",
+      "5": "B-office_name",
+      "6": "I-office_name",
+      "7": "L-office_name",
+      "8": "U-office_name",
+      "9": "B-program_name",
+      "10": "I-program_name",
+      "11": "L-program_name",
+      "12": "U-program_name",
+      "13": "B-school_name",
+      "14": "I-school_name",
+      "15": "L-school_name",
+      "16": "U-school_name",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-faculty_name": 1,
+      "I-faculty_name": 2,
+      "L-faculty_name": 3,
+      "U-faculty_name": 4,
+      "B-office_name": 5,
+      "I-office_name": 6,
+      "L-office_name": 7,
+      "U-office_name": 8,
+      "B-program_name": 9,
+      "I-program_name": 10,
+      "L-program_name": 11,
+      "U-program_name": 12,
+      "B-school_name": 13,
+      "I-school_name": 14,
+      "L-school_name": 15,
+      "U-school_name": 16,
+      "O": 0
+    },
+    "num_tags": 17
+  }
+]

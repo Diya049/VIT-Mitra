@@ -1,0 +1,1526 @@
+version: "3.1"
+
+stories:
+  # Test Story 1: First-time prospective student inquiry
+  - story: test_prospective_student_full_inquiry
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_university
+      - action: utter_university_info
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_scope_undergraduate
+      - action: utter_scope_undergraduate
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_about_viteee
+      - action: utter_viteee_info
+      - intent: ask_about_eligibility
+      - action: utter_eligibility
+      - intent: ask_about_age_limit
+      - action: utter_age_limit_info
+      - intent: ask_about_documents_required
+      - action: utter_documents_required
+      - intent: ask_about_application_deadline
+      - action: utter_application_deadline_info
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: ask_about_scholarships
+      - action: utter_scholarships_info
+      - intent: ask_about_stars_program
+      - action: utter_stars_program
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 2: Student exploring specific school and program
+  - story: test_school_and_program_exploration
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_schools
+      - action: utter_schools_info
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_about_specific_program
+        entities:
+          - program_name: "Computer Science"
+      - action: action_provide_program_details
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_placements
+      - action: utter_placements_info
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 3: Academic flexibility inquiry
+  - story: test_academic_flexibility_options
+    steps:
+      - intent: ask_about_minors
+      - action: utter_minors
+      - intent: ask_about_double_majors
+      - action: utter_double_majors
+      - intent: ask_about_dyod
+      - action: utter_dyod
+      - intent: ask_about_ffcs
+      - action: utter_ffcs
+      - intent: affirm
+      - action: utter_affirm
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 4: Faculty and dean information
+  - story: test_faculty_and_dean_inquiry
+    steps:
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SENSE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SENSE"
+      - intent: ask_dean_info
+        entities:
+          - school_name: "SENSE"
+      - action: action_dean_info
+      - slot_was_set:
+          - school_name: "SENSE"
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Kumar"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Kumar"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 5: Campus life comprehensive inquiry
+  - story: test_campus_life_exploration
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_campus_life
+      - action: utter_campus_life_info
+      - intent: ask_about_infrastructure
+      - action: utter_infrastructure_info
+      - intent: ask_about_hostels
+      - action: utter_hostels_info
+      - intent: ask_about_cafeteria
+      - action: utter_cafeteria_info
+      - intent: ask_about_clubs_chapters
+      - action: utter_clubs_info
+      - intent: ask_about_celebrations
+      - action: utter_celebrations_info
+      - intent: ask_about_sports
+      - action: utter_sports_info
+      - intent: mood_great
+      - action: utter_mood_great
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 6: Research and innovation focus
+  - story: test_research_innovation_inquiry
+    steps:
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+      - intent: ask_about_ipr_cell
+      - action: utter_ipr_info
+      - intent: ask_about_vtbif
+      - action: utter_vtbif
+      - intent: ask_about_incubatees
+      - action: utter_incubatees_info
+      - intent: ask_about_coe
+      - action: utter_coe_info
+      - intent: affirm
+      - action: utter_affirm
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 7: Multiple school comparison
+  - story: test_multiple_schools_comparison
+    steps:
+      - intent: ask_about_schools
+      - action: utter_schools_info
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_about_scope_undergraduate
+      - action: utter_scope_undergraduate
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SENSE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SENSE"
+      - intent: ask_about_sense_undergraduate
+      - action: utter_sense_undergraduate
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SMEC"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SMEC"
+      - intent: ask_about_smec_undergraduate
+      - action: utter_smec_undergraduate
+
+  # Test Story 8: Fee and financial aid deep dive
+  - story: test_financial_information_inquiry
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: ask_about_scholarships
+      - action: utter_scholarships_info
+      - intent: ask_about_stars_program
+      - action: utter_stars_program
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 9: Academic facilities and services
+  - story: test_academic_facilities_inquiry
+    steps:
+      - intent: ask_about_library
+      - action: utter_library_info
+      - intent: ask_about_international_relations
+      - action: utter_international_relations
+      - intent: ask_about_vac
+      - action: utter_vac
+      - intent: ask_about_academic_calendar
+      - action: utter_academic_calendar_info
+      - intent: ask_about_ffcs
+      - action: utter_ffcs
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 10: Career-focused inquiry
+  - story: test_career_and_placement_focus
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_placements
+      - action: utter_placements_info
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_program_outcomes
+      - action: utter_program_outcomes
+      - intent: ask_about_specific_program
+        entities:
+          - program_name: "ECE"
+      - action: action_provide_program_details
+      - slot_was_set:
+          - program_name: "ECE"
+      - intent: affirm
+      - action: utter_affirm
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 11: VSB and business program inquiry
+  - story: test_business_school_inquiry
+    steps:
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "VSB"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "VSB"
+      - intent: ask_about_vsb_undergraduate
+      - action: utter_vsb_undergraduate
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_placements
+      - action: utter_placements_info
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 12: Contact and support inquiry
+  - story: test_contact_and_support
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_about_application_deadline
+      - action: utter_application_deadline_info
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 13: Unhappy user to satisfied
+  - story: test_unhappy_to_satisfied_journey
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: mood_unhappy
+      - action: utter_mood_unhappy
+      - intent: ask_about_scholarships
+      - action: utter_scholarships_info
+      - intent: ask_about_stars_program
+      - action: utter_stars_program
+      - intent: affirm
+      - action: utter_affirm
+      - intent: mood_great
+      - action: utter_mood_great
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 14: Program outcomes and career path
+  - story: test_program_outcomes_career_path
+    steps:
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_specific_program
+        entities:
+          - program_name: "Mechanical Engineering"
+      - action: action_provide_program_details
+      - slot_was_set:
+          - program_name: "Mechanical Engineering"
+      - intent: ask_about_program_outcomes
+      - action: utter_program_outcomes
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_placements
+      - action: utter_placements_info
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story 15: Multiple faculty inquiries
+  - story: test_multiple_faculty_inquiries
+    steps:
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Sharma"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Sharma"
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Patel"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Patel"
+      - intent: ask_dean_info
+        entities:
+          - school_name: "SCOPE"
+      - action: action_dean_info
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 16: Out of scope handling
+  - story: test_out_of_scope_redirect
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_out_of_scope
+      - action: utter_out_of_scope
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_specific_program
+        entities:
+          - program_name: "CSE"
+      - action: action_provide_program_details
+      - slot_was_set:
+          - program_name: "CSE"
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 17: Affirmation and denial patterns
+  - story: test_affirmation_denial_flow
+    steps:
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: deny
+      - action: utter_deny
+      - intent: ask_about_scholarships
+      - action: utter_scholarships_info
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_stars_program
+      - action: utter_stars_program
+      - intent: affirm
+      - action: utter_affirm
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 18: Bot challenge and continuation
+  - story: test_bot_challenge_flow
+    steps:
+      - intent: bot_challenge
+      - action: utter_bot_challenge
+      - intent: ask_about_university
+      - action: utter_university_info
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 19: Complete admission with all details
+  - story: test_complete_admission_details
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_about_viteee
+      - action: utter_viteee_info
+      - intent: ask_about_eligibility
+      - action: utter_eligibility
+      - intent: ask_about_age_limit
+      - action: utter_age_limit_info
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_documents_required
+      - action: utter_documents_required
+      - intent: ask_about_application_deadline
+      - action: utter_application_deadline_info
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 20: Specializations and minors deep dive
+  - story: test_specializations_minors_detail
+    steps:
+      - intent: ask_about_scope_undergraduate
+      - action: utter_scope_undergraduate
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_minors
+      - action: utter_minors
+      - intent: ask_about_double_majors
+      - action: utter_double_majors
+      - intent: ask_about_dyod
+      - action: utter_dyod
+      - intent: ask_about_ffcs
+      - action: utter_ffcs
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 21: International student inquiry
+  - story: test_international_student_focus
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_international_relations
+      - action: utter_international_relations
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_about_eligibility
+      - action: utter_eligibility
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: ask_about_scholarships
+      - action: utter_scholarships_info
+      - intent: ask_about_hostels
+      - action: utter_hostels_info
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 22: Quick information retrieval
+  - story: test_quick_info_retrieval
+    steps:
+      - intent: ask_about_application_deadline
+      - action: utter_application_deadline_info
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 23: All schools overview
+  - story: test_all_schools_overview
+    steps:
+      - intent: ask_about_schools
+      - action: utter_schools_info
+      - intent: ask_about_scope_undergraduate
+      - action: utter_scope_undergraduate
+      - intent: ask_about_sense_undergraduate
+      - action: utter_sense_undergraduate
+      - intent: ask_about_smec_undergraduate
+      - action: utter_smec_undergraduate
+      - intent: ask_about_vsb_undergraduate
+      - action: utter_vsb_undergraduate
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 24: Faculty without entity then with entity
+  - story: test_faculty_info_flow
+    steps:
+      - intent: ask_faculty_info
+      - action: action_faculty_info
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Reddy"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Reddy"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 25: Complete student lifecycle inquiry
+  - story: test_student_lifecycle_inquiry
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_university
+      - action: utter_university_info
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_ffcs
+      - action: utter_ffcs
+      - intent: ask_about_campus_life
+      - action: utter_campus_life_info
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_placements
+      - action: utter_placements_info
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 26: Research-focused student inquiry
+  - story: test_research_focused_inquiry
+    steps:
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+      - intent: ask_about_vtbif
+      - action: utter_vtbif
+      - intent: ask_about_ipr_cell
+      - action: utter_ipr_info
+      - intent: ask_faculty_info
+      - action: action_faculty_info
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 27: Sports and extracurricular focus
+  - story: test_sports_extracurricular_focus
+    steps:
+      - intent: ask_about_campus_life
+      - action: utter_campus_life_info
+      - intent: ask_about_sports
+      - action: utter_sports_info
+      - intent: ask_about_clubs_chapters
+      - action: utter_clubs_info
+      - intent: ask_about_celebrations
+      - action: utter_celebrations_info
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_infrastructure
+      - action: utter_infrastructure_info
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 28: Program without entity then with entity
+  - story: test_program_info_flow
+    steps:
+      - intent: ask_about_specific_program
+      - action: action_provide_program_details
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_specific_program
+        entities:
+          - program_name: "Electronics"
+      - action: action_provide_program_details
+      - slot_was_set:
+          - program_name: "Electronics"
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+
+  # Test Story 29: Dean information flow
+  - story: test_dean_info_complete_flow
+    steps:
+      - intent: ask_about_schools
+      - action: utter_schools_info
+      - intent: ask_dean_info
+      - action: action_dean_info
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SMEC"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SMEC"
+      - intent: ask_dean_info
+        entities:
+          - school_name: "SMEC"
+      - action: action_dean_info
+      - slot_was_set:
+          - school_name: "SMEC"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 30: Complex multi-entity scenario
+  - story: test_complex_multi_entity_flow
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_dean_info
+        entities:
+          - school_name: "SCOPE"
+      - action: action_dean_info
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_about_specific_program
+        entities:
+          - program_name: "Computer Science"
+      - action: action_provide_program_details
+      - slot_was_set:
+          - program_name: "Computer Science"
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Singh"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Singh"
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 31: Inform intent - User provides school name directly
+  - story: test_inform_school_name_direct
+    steps:
+      - intent: inform
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 32: Inform intent - Clarification after missing entity
+  - story: test_inform_clarification_dean
+    steps:
+      - intent: ask_dean_info
+      - action: action_dean_info
+      - intent: inform
+        entities:
+          - school_name: "SENSE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SENSE"
+
+  # Test Story 33: Inform intent - Program clarification
+  - story: test_inform_program_clarification
+    steps:
+      - intent: ask_about_specific_program
+      - action: action_provide_program_details
+      - intent: inform
+        entities:
+          - program_name: "CSE"
+      - action: action_provide_program_details
+      - slot_was_set:
+          - program_name: "CSE"
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+
+  # Test Story 34: Inform intent - Multiple schools comparison via inform
+  - story: test_inform_multiple_schools
+    steps:
+      - intent: ask_about_schools
+      - action: utter_schools_info
+      - intent: inform
+        entities:
+          - school_name: "SMEC"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SMEC"
+      - intent: inform
+        entities:
+          - school_name: "VSB"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "VSB"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story 35: Inform intent - School then dean flow
+  - story: test_inform_school_then_dean
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: inform
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_dean_info
+      - action: action_dean_info
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story 36: Inform intent - Quick school lookup
+  - story: test_inform_quick_school_lookup
+    steps:
+      - intent: inform
+        entities:
+          - school_name: "SENSE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SENSE"
+      - intent: ask_about_sense_undergraduate
+      - action: utter_sense_undergraduate
+
+  # Test Story 37: Inform intent - Program then specializations
+  - story: test_inform_program_specializations
+    steps:
+      - intent: inform
+        entities:
+          - program_name: "Computer Science"
+      - action: action_provide_program_details
+      - intent: ask_about_minors
+      - action: utter_minors
+
+  # Test Story: ECS Basic Flow
+  - story: test_ecs_basic_inquiry
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: ECS Facilities Direct
+  - story: test_ecs_facilities_direct
+    steps:
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: ECS Complete Exploration
+  - story: test_ecs_complete_exploration
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Facilities to General ECS
+  - story: test_facilities_to_general_ecs
+    steps:
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Program to ECS Flow
+  - story: test_program_to_ecs_flow
+    steps:
+      - intent: ask_about_scope_undergraduate
+      - action: utter_scope_undergraduate
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: Campus Life to ECS
+  - story: test_campus_life_to_ecs
+    steps:
+      - intent: ask_about_campus_life
+      - action: utter_campus_life_info
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+
+  # Test Story: ECS with Contact Request
+  - story: test_ecs_with_contact
+    steps:
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Infrastructure to ECS Facilities
+  - story: test_infrastructure_to_ecs_facilities
+    steps:
+      - intent: ask_about_infrastructure
+      - action: utter_infrastructure_info
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Research to ECS Flow
+  - story: test_research_to_ecs_flow
+    steps:
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: affirm
+      - action: utter_affirm
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: ECS with Multiple Affirmations
+  - story: test_ecs_multiple_affirmations
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: affirm
+      - action: utter_affirm
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Career Prospects to ECS
+  - story: test_career_to_ecs
+    steps:
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: ECS in Student Lifecycle
+  - story: test_ecs_in_student_lifecycle
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_university
+      - action: utter_university_info
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: ask_about_placements
+      - action: utter_placements_info
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Quick ECS Facilities Lookup
+  - story: test_quick_ecs_facilities
+    steps:
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: ECS with Denial Pattern
+  - story: test_ecs_with_denial
+    steps:
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: deny
+      - action: utter_deny
+      - intent: ask_about_programs
+      - action: utter_programs_info
+
+  # Test Story: Multiple ECS Inquiries
+  - story: test_multiple_ecs_inquiries
+    steps:
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: ask_ecs_facilities
+      - action: utter_ecs_facilities
+      - intent: ask_about_engineering_clinics
+      - action: utter_engineering_clinics
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Basic office inquiry
+  - story: test_office_basic_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Admissions Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Admissions Office"
+
+  # Test Story: Office inquiry without entity
+  - story: test_office_no_entity
+    steps:
+      - intent: ask_office_info
+      - action: action_office_info
+
+  # Test Story: CDC office inquiry
+  - story: test_cdc_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "CDC"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "CDC"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: CTS office inquiry
+  - story: test_cts_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "CTS"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "CTS"
+
+  # Test Story: Multiple office inquiries
+  - story: test_multiple_office_inquiries
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_office_info
+        entities:
+          - office_name: "Student Welfare"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Student Welfare"
+      - intent: ask_office_info
+        entities:
+          - office_name: "Finance Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Finance Office"
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Admission to office contact
+  - story: test_admission_to_office
+    steps:
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_office_info
+        entities:
+          - office_name: "Admissions Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Admissions Office"
+
+  # Test Story: Career to CDC office
+  - story: test_career_to_cdc
+    steps:
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_office_info
+        entities:
+          - office_name: "Career Development Centre"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Career Development Centre"
+
+  # Test Story: International to IR office
+  - story: test_international_to_ir
+    steps:
+      - intent: ask_about_international_relations
+      - action: utter_international_relations
+      - intent: ask_office_info
+        entities:
+          - office_name: "IR"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "IR"
+
+  # Test Story: Exam to CoE office
+  - story: test_exam_to_coe
+    steps:
+      - intent: ask_about_coe
+      - action: utter_coe_info
+      - intent: ask_office_info
+        entities:
+          - office_name: "Center of Examination"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Center of Examination"
+
+  # Test Story: SDC office inquiry
+  - story: test_sdc_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Software Development Cell"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Software Development Cell"
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: Student records inquiry
+  - story: test_student_records_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Student Records"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Student Records"
+
+  # Test Story: Registrar office inquiry
+  - story: test_registrar_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Registrar Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Registrar Office"
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: HR office inquiry
+  - story: test_hr_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "HR"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "HR"
+
+  # Test Story: Alumni office inquiry
+  - story: test_alumni_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Alumni Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Alumni Office"
+
+  # Test Story: RAAC office inquiry
+  - story: test_raac_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "RAAC"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "RAAC"
+
+  # Test Story: Estates office inquiry
+  - story: test_estates_office_inquiry
+    steps:
+      - intent: ask_about_infrastructure
+      - action: utter_infrastructure_info
+      - intent: ask_office_info
+        entities:
+          - office_name: "Estates Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Estates Office"
+
+  # Test Story: PR office inquiry
+  - story: test_pr_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Public Relations"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Public Relations"
+
+  # Test Story: Complete office journey
+  - story: test_complete_office_journey
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_admission_process
+      - action: utter_admission_process
+      - intent: ask_office_info
+        entities:
+          - office_name: "Admissions"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Admissions"
+      - intent: ask_about_fees
+      - action: action_provide_fee_details
+      - intent: ask_office_info
+        entities:
+          - office_name: "Finance"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Finance"
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Academic office inquiry
+  - story: test_academic_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Academics Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Academics Office"
+
+  # Test Story: Purchase office inquiry
+  - story: test_purchase_office_inquiry
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Purchase Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Purchase Office"
+
+  # Test Story: Office inquiry with denial
+  - story: test_office_with_denial
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Finance Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Finance Office"
+      - intent: deny
+      - action: utter_deny
+
+  # Test Story: Contact to office flow
+  - story: test_contact_to_office_flow
+    steps:
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: ask_office_info
+        entities:
+          - office_name: "Registrar"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Registrar"
+
+  # Test Story: Quick office lookup
+  - story: test_quick_office_lookup
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "CoE"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "CoE"
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Office with affirmation
+  - story: test_office_with_affirmation
+    steps:
+      - intent: ask_office_info
+        entities:
+          - office_name: "Student Welfare Office"
+      - action: action_office_info
+      - slot_was_set:
+          - office_name: "Student Welfare Office"
+      - intent: affirm
+      - action: utter_affirm
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Sanctioned Projects Basic Inquiry
+  - story: test_sanctioned_projects_basic
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: National Agencies Basic Inquiry
+  - story: test_national_agencies_basic
+    steps:
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+
+  # Test Story: Complete Research Flow
+  - story: test_complete_research_flow
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: SPORIC to Projects
+  - story: test_sporic_to_projects
+    steps:
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: Projects to Agencies Flow
+  - story: test_projects_to_agencies
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Research Innovation Complete
+  - story: test_research_innovation_complete
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: ask_about_ipr_cell
+      - action: utter_ipr_info
+      - intent: ask_about_vtbif
+      - action: utter_vtbif
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Agencies to Faculty
+  - story: test_agencies_to_faculty
+    steps:
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Sibi Chakravathy"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Sibi Chakravathy"
+
+  # Test Story: Projects with Affirmation
+  - story: test_projects_with_affirmation
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: affirm
+      - action: utter_affirm
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: Campus Life to Research
+  - story: test_campus_to_research
+    steps:
+      - intent: ask_about_campus_life
+      - action: utter_campus_life_info
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+
+  # Test Story: Programs to Research Projects
+  - story: test_programs_to_research_projects
+    steps:
+      - intent: ask_about_programs
+      - action: utter_programs_info
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+
+  # Test Story: Quick Agencies Lookup
+  - story: test_quick_agencies_lookup
+    steps:
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: Research with Contact Request
+  - story: test_research_with_contact
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: RGEMS Basic Inquiry
+  - story: test_rgems_basic_inquiry
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: RGEMS Quick Lookup
+  - story: test_rgems_quick_lookup
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: SPORIC to RGEMS
+  - story: test_sporic_to_rgems
+    steps:
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: Sanctioned Projects to RGEMS
+  - story: test_sanctioned_to_rgems
+    steps:
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+
+  # Test Story: RGEMS to National Agencies
+  - story: test_rgems_to_agencies
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+
+  # Test Story: Complete Research Funding Flow
+  - story: test_complete_research_funding
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_sporic
+      - action: utter_sporic_info
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: ask_about_national_agencies
+      - action: utter_national_sponsored_agencies
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: School to RGEMS
+  - story: test_school_to_rgems
+    steps:
+      - intent: ask_about_specific_school
+        entities:
+          - school_name: "SCOPE"
+      - action: action_provide_school_details
+      - slot_was_set:
+          - school_name: "SCOPE"
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: RGEMS to VTBIF
+  - story: test_rgems_to_vtbif
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: ask_about_vtbif
+      - action: utter_vtbif
+
+  # Test Story: Faculty to RGEMS
+  - story: test_faculty_to_rgems
+    steps:
+      - intent: ask_faculty_info
+        entities:
+          - faculty_name: "Dr. Sharma"
+      - action: action_faculty_info
+      - slot_was_set:
+          - faculty_name: "Dr. Sharma"
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+
+  # Test Story: RGEMS with Contact
+  - story: test_rgems_with_contact
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: ask_about_contact_info
+      - action: action_provide_contact_details
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: RGEMS with Affirmation
+  - story: test_rgems_with_affirmation
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: affirm
+      - action: utter_affirm
+      - intent: thank
+      - action: utter_thank
+
+  # Test Story: Multiple Schools RGEMS Inquiry
+  - story: test_multiple_schools_rgems
+    steps:
+      - intent: ask_about_schools
+      - action: utter_schools_info
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: affirm
+      - action: utter_affirm
+
+  # Test Story: Career to RGEMS
+  - story: test_career_to_rgems
+    steps:
+      - intent: ask_about_career_prospects
+      - action: utter_career_prospects
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+
+  # Test Story: RGEMS Research Journey
+  - story: test_rgems_research_journey
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: ask_about_ipr_cell
+      - action: utter_ipr_info
+      - intent: ask_about_vtbif
+      - action: utter_vtbif
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Test Story: RGEMS Multiple Inquiries
+  - story: test_rgems_multiple_inquiries
+    steps:
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: ask_about_sanctioned_projects
+      - action: utter_sanctioned_projects
+      - intent: ask_about_rgems
+      - action: utter_rgems_statistics
+      - intent: thank
+      - action: utter_thank
+
+  # Multi-turn test: different hostels back-to-back
+  - story: test_mh_and_lh_sequence
+    test: true
+    steps:
+      - intent: ask_mh3_info
+      - action: utter_mh3_info
+      - intent: ask_lh2_info
+      - action: utter_lh2_info
+
+  - story: test_mh1_info
+    test: true
+    steps:
+      - intent: ask_mh1_info
+      - action: utter_mh1_info
+
+  - story: test_mh2_info
+    test: true
+    steps:
+      - intent: ask_mh2_info
+      - action: utter_mh2_info
+
+  - story: test_mh3_info
+    test: true
+    steps:
+      - intent: ask_mh3_info
+      - action: utter_mh3_info
+
+  - story: test_mh4_info
+    test: true
+    steps:
+      - intent: ask_mh4_info
+      - action: utter_mh4_info
+
+  - story: test_mh5_info
+    test: true
+    steps:
+      - intent: ask_mh5_info
+      - action: utter_mh5_info
+
+  - story: test_mh6_info
+    test: true
+    steps:
+      - intent: ask_mh6_info
+      - action: utter_mh6_info
+
+  - story: test_lh1_info
+    test: true
+    steps:
+      - intent: ask_lh1_info
+      - action: utter_lh1_info
+
+  - story: test_lh2_info
+    test: true
+    steps:
+      - intent: ask_lh2_info
+      - action: utter_lh2_info
+
+  - story: test_lh3_info
+    test: true
+    steps:
+      - intent: ask_lh3_info
+      - action: utter_lh3_info
+

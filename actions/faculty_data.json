@@ -1,0 +1,697 @@
+{
+  "Sudhakar Ilango": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Deep Learning, Operating Systems, Theory of Computation",
+    "email": "sudhakar.ilango@vitap.ac.in",
+    "office": "CB; 320-C"
+  },
+  "Saroj Kumar Panigrahy": {
+    "specialisation": "Wireless Body Area Networks, Wireless Sensor Networks, Internet of Vehicles, Cryptography, Network Security",
+    "email": "saroj.panigrahy@vitap.ac.in",
+    "office": "CB; 320-B"
+  },
+  "Nagaraju Devarakonda": {
+    "specialisation": "Data Mining, Machine Learning, Soft Computing",
+    "email": "nagaraju.devarakonda@vitap.ac.in",
+    "office": "CB; G05-G"
+  },
+  "Reeja S R": {
+    "specialisation": "High Performance Computing, Machine Learning, Artificial Intelligence, Computer Vision, Data Analytics",
+    "email": "reeja.sr@vitap.ac.in",
+    "office": "CB; G04-D"
+  },
+  "G.Muneeswari": {
+    "specialisation": "Distributed Systems, Artificial intelligence, Machine learning, parallel architecture, computer security",
+    "email": "muneeswari.g@vitap.ac.in",
+    "office": "CB; 205-E"
+  },
+  "Anil Vitthalrao Turukmane": {
+    "specialisation": "Network Security, Cyber Security, Machine Learning, Artificial Intelligence, Security",
+    "email": "anil.turukmane@vitap.ac.in",
+    "office": "CB: 229-E"
+  },
+  "Hari Seetha": {
+    "specialisation": "",
+    "email": "seetha.hari@vitap.ac.in",
+    "office": "CB; 222"
+  },
+  "Edara Sreenivasa Reddy": {
+    "specialisation": "Machine Learning, Deep Learning, Image processing, Pattern recognition",
+    "email": "sreenivasareddy.e@vitap.ac.in",
+    "office": "CB; G07-H"
+  },
+  "Dasari Venkata Lakshmi": {
+    "specialisation": "Computing Models , Artificial Intelligence, Machine Learning, Natural Language Processing, Data Analytics.",
+    "email": "venkatalakshmi.d@vitap.ac.in",
+    "office": "CB; G07-G"
+  },
+  "R. Nandha Kumar": {
+    "specialisation": "Mobile Ad Hoc Networks, Wireless Sensor Networks, Next Generation Networks, Internet of Things, Machine Intelligence",
+    "email": "nandha.r@vitap.ac.in",
+    "office": "CB; (CTS-421)"
+  },
+  "Sibi Chakkaravarthy S": {
+    "specialisation": "Cyber attacks and detection, Cyber Security, Consumer Electronics Security",
+    "email": "chakkaravarthy.sibi@vitap.ac.in",
+    "office": "CB; 222"
+  },
+  "Aravapalli Rama Satish": {
+    "specialisation": "Data Mining, Machine Learning, Big Data, Deep Learning",
+    "email": "rama.satish@vitap.ac.in",
+    "office": "CB; 408-H"
+  },
+  "Harikiran Jonnadula": {
+    "specialisation": "Image Processing",
+    "email": "harikiran.j@vitap.ac.in",
+    "office": "CB; 103-F"
+  },
+  "Prabha Selvaraj": {
+    "specialisation": "Machine Learning and DEEP Learning, Recommendation System, Image Processing, IoT, Security, Block Chain",
+    "email": "prabha.s@vitap.ac.in",
+    "office": "CB: 415-H"
+  },
+  "P. Kuppusamy": {
+    "specialisation": "Machine Learning, Deep Learning, IoT",
+    "email": "kuppusamy.p@vitap.ac.in",
+    "office": "CB;103-A"
+  },
+  "Eswaraiah Rayachoti": {
+    "specialisation": "Deep Learning, Data Science",
+    "email": "eswaraiah.rayachoti@vitap.ac.in",
+    "office": "CB; 201-H"
+  },
+  "Naga Jagadesh Bommagani": {
+    "specialisation": "Digital Image Processing, Medical Imaging, Machine Learning, Soft Computing, Data Analytics",
+    "email": "nagajagadesh.bommagani@vitap.ac.in",
+    "office": "CB; 201-F"
+  },
+  "Sachi Nandan Mohanty": {
+    "specialisation": "Fuzzy Decision making, Emotion, Cognition, Machine learning in Health care, Social Network analysis, MCDM, Brain Computer Interface",
+    "email": "sachinandan.m@vitap.ac.in",
+    "office": "CB: 205-G"
+  },
+  "Y Narasimha Rao": {
+    "specialisation": "IOT,ML,DL,Security,Communications",
+    "email": "y.narasimharao@vitap.ac.in",
+    "office": "CB: 415-A"
+  },
+  "Bharathi V C": {
+    "specialisation": "Image and video processing, Pattern recognition, Document handling, Document retrieval, and Machine learning",
+    "email": "bharathi.vc@vitap.ac.in",
+    "office": "CB: 415-B"
+  },
+  "Hemant Kumar Reddy": {
+    "specialisation": "Distributed System ( Cloud, Fog, IoT), Blockchain Technology",
+    "email": "hemanth.reddy@vitap.ac.in",
+    "office": "CB: 427-B"
+  },
+  "Srinivasa Reddy Konda": {
+    "specialisation": "Data Structures, Design and Analysis of Algorithms, Image Processing & Computer Vision, Machine Learning, Data Analytics",
+    "email": "srinivasareddy.k@vitap.ac.in",
+    "office": "CB: 312 (CDC)"
+  },
+  "Anupriya Elumalai": {
+    "specialisation": "Data Mining, Machine Learning, Information Retrieval",
+    "email": "anupriya.e@vitap.ac.in",
+    "office": "CB: 312 (CDC)"
+  },
+  "Suresh Dara": {
+    "specialisation": "AI, ML, Evolutionary Computation, Bioinformatics, Industrial IOT, NLP",
+    "email": "suresh.d@vitap.ac.in",
+    "office": "CB; 418-L"
+  },
+  "Hussain Syed": {
+    "specialisation": "Software Engineering,Human-Interaction Design, Software Project management,Data Analytics,Business Intelligence, Data warehousing & Data-Mining.",
+    "email": "hussain.syed@vitap.ac.in",
+    "office": "CB; 227-D"
+  },
+  "Ganesh Reddy Karri": {
+    "specialisation": "Wireless Security, Cyber Security, Cloud Computing, Computer Networks, Machine Learning",
+    "email": "ganesh.reddy@vitap.ac.in",
+    "office": "CB; 221"
+  },
+  "Soubhagya Sankar Barpanda": {
+    "specialisation": "Image Processing, Artificial Intelligence, Software Engineering",
+    "email": "soubhagya.barpanda@vitap.ac.in",
+    "office": "CB; 427-C"
+  },
+  "E. Ajith Jubilson": {
+    "specialisation": "Artificial Intelligence, Software agents, Web security, Software Engineering",
+    "email": "ajith.jubilson@vitap.ac.in",
+    "office": "CB; 407-A"
+  },
+  "Deepasikha Mishra": {
+    "specialisation": "Image Processing, Machine Learning, Pattern Recognition, Deep Learning, Knowledge Engineering, Data Analytics",
+    "email": "deepasikha.mishra@vitap.ac.in",
+    "office": "AB-1; 326-G"
+  },
+  "Hari Kishan Kondaveeti": {
+    "specialisation": "Image Processing, Machine Learning, Deep Learning, Data Analytics",
+    "email": "kishan.kondaveeti@vitap.ac.in",
+    "office": "CB; G05-B"
+  },
+  "S. Gopikrishnan": {
+    "specialisation": "Routing Protocol design for Wireless Networks, Wireless Sensor Networks, Internet of Things, Cryptography, Cyber Security, Blockchain, Machine Learning for IoT and Cyber-Physical Syste",
+    "email": "gopikrishnan.s@vitap.ac.in",
+    "office": "CB; G05-C"
+  },
+  "Arindam Dey": {
+    "specialisation": "Soft Computing, Graph Theory and Optimization Problem",
+    "email": "arindam.dey@vitap.ac.in",
+    "office": "CB; G07-F"
+  },
+  "Bolem Sai Chandana": {
+    "specialisation": "Image Processing, Hyperspectral Image Analysis",
+    "email": "saichandana.bolem@vitap.ac.in",
+    "office": "CB: G04-B"
+  },
+  "M Azees": {
+    "specialisation": "Information Security, Blockchain Technology, Security in VANETs, Machine Learning, Body Area Networks.",
+    "email": "azees.m@vitap.ac.in",
+    "office": "CB: 204-F"
+  },
+  "Surendra Reddy Vinta": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Deep Learning, Data Analytics, Healthcare, Data Structures",
+    "email": "surendrareddy.vinta@vitap.ac.in",
+    "office": "CB: 229-A"
+  },
+  "D. Kothandaraman": {
+    "specialisation": "ML, DL and Data Mining",
+    "email": "kothandaraman.d@vitap.ac.in",
+    "office": "CB; 418-K"
+  },
+  "Pamulapati Ashok Reddy": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Data Science and Software Engineering",
+    "email": "ashokreddy.p@vitap.ac.in",
+    "office": "CB; 431-L"
+  },
+  "Saroja Kumar Rout": {
+    "specialisation": "Wireless Sensor Network, Cloud Computing, Machine Learning & Deep Learning, Health Informatics",
+    "email": "sarojakumar.rout@vitap.ac.in",
+    "office": "CB; 430-K"
+  },
+  "Srikanth Busa": {
+    "specialisation": "Digital Image Processing, Machine Learning",
+    "email": "srikanth.busa@vitap.ac.in",
+    "office": "CB; 429-G"
+  },
+  "Asish Kumar Dalai": {
+    "specialisation": "Network Security, Device Authentication, Artificial Intelligence, Machine Learning, Deep Learning",
+    "email": "asish.d@vitap.ac.in",
+    "office": "CB; 327-K"
+  },
+  "Ravi Sankar Barpanda": {
+    "specialisation": "Optical Networks, Optimization, and Evolutionary Computing",
+    "email": "ravi.barpanda@vitap.ac.in",
+    "office": "CB; 115-A"
+  },
+  "Sandipan Maiti": {
+    "specialisation": "DBMS, Data Warehousing, Data Mining, Pattern Recognition, Big-data Analytics,Software Engineering.",
+    "email": "sandipan.maiti@vitap.ac.in",
+    "office": "AB-2; G-02-C (SDC)"
+  },
+  "Kumar Debasis": {
+    "specialisation": "Wireless Sensor Networks, Internet of Things, Computer Networks",
+    "email": "kumar.debasis@vitap.ac.in",
+    "office": "CB; 223"
+  },
+  "Somya Ranjan Sahoo": {
+    "specialisation": "Cyber Security, IOT Security, Artificial Intelligence, Machine Learning, Drone Application and Security",
+    "email": "somyaranjan.sahoo@vitap.ac.in",
+    "office": "CB; 407-H"
+  },
+  "Vikash Kumar Singh": {
+    "specialisation": "Mechanism Design, Game Theory, Crowdsourcing, Internet of Things, Healthcare",
+    "email": "vikash.singh@vitap.ac.in",
+    "office": "AB-1; G36"
+  },
+  "Nagendra Panini Challa": {
+    "specialisation": "Machine Learning, Deep Learning, Artificial Intelligence, Metadata and Ontologies",
+    "email": "nagendra.challa@vitap.ac.in",
+    "office": "CB; 415-L"
+  },
+  "Khasim Syed": {
+    "specialisation": "Deep Learning and Machine Learning, Image Processing, Internet of Things, Cryptography & Network Security, Big Data Analytics",
+    "email": "syed.khasim@vitap.ac.in",
+    "office": "CD: 103-B"
+  },
+  "Suma Kamalesh Gandhimathi": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Soft Computing, Medical Imaging",
+    "email": "sumakamalesh.g@vitap.ac.in",
+    "office": "CB; 203-G"
+  },
+  "S. Bharath Bhushan": {
+    "specialisation": "Cloud Computing, Virtualization & ITIL process, Networks, Databases and Software Engineering.",
+    "email": "bharathbhushan.s@vitap.ac.in",
+    "office": "CB; 415-F"
+  },
+  "Yallanti Sowjanya Kumari": {
+    "specialisation": "Image Processing",
+    "email": "sowjanyakumari.y@vitap.ac.in",
+    "office": "CB; 431-B"
+  },
+  " Balusa Bhanu Chander": {
+    "specialisation": "Multi Criteria Decision Making, Machine Learning",
+    "email": "bhanuchander.b@vitap.ac.in",
+    "office": "CB; 431-G"
+  },
+  "N Lakshmipathi Anantha": {
+    "specialisation": "Machine Learning, Deep learning, Computer Vision, Natural Language Processing, Artificial Intelligence and Large Language Models",
+    "email": "nlakshmipathi.anantha@vitap.ac.in",
+    "office": "CB; 431-K"
+  },
+  "Shaik Subhani": {
+    "specialisation": "Data Mining, Machine Learning, Artificial Intelligence, Data Science",
+    "email": "subhani.shaik@vitap.ac.in",
+    "office": "CB; 103-D"
+  },
+  "Varunkumar Anantharaman": {
+    "specialisation": "",
+    "email": "varunkumar.ka@vitap.ac.in",
+    "office": "AB-1; 424-J"
+  },
+  "Yelepi Usha Rani": {
+    "specialisation": "Machine Learning and Data Mining",
+    "email": "usharani.y@vitap.ac.in",
+    "office": "CB; 429-D"
+  },
+  "Lalitha Kumari Pappala": {
+    "specialisation": "Machine Learning",
+    "email": "lalitha.p@vitap.ac.in",
+    "office": "CB; 407-J"
+  },
+  "Karthika Natarajan": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Deep Learning, Information Retrieval and Extraction",
+    "email": "karthika.n@vitap.ac.in",
+    "office": "CB; 426-B"
+  },
+  "Sheela Jayachandran": {
+    "specialisation": "Text mining, NLP, Artificial Intelligence, Machine Learning, Deep Learning",
+    "email": "sheela.j@vitap.ac.in",
+    "office": "CB; 407-I"
+  },
+  "Udit Narayana Kar": {
+    "specialisation": "Computer Networks, Wireless Communication, 5G Cellular Networks and Beyond, Wireless Sensor Networks, Internet of Things",
+    "email": "Uditnarayana.k@vitap.ac.in",
+    "office": "CB; 426-E"
+  },
+  "Monali Bordoloi": {
+    "specialisation": "Artificial Intelligence, NLP, Machine Learning, Data Analysis, Information Retrieval",
+    "email": "monali.b@vitap.ac.in",
+    "office": "CB; 407-F"
+  },
+  "Siddique Ibrahim Peer Mohamed": {
+    "specialisation": "Data Analytics, Big Data Technologies, Data Mining, Artificial intelligence, Deep learning",
+    "email": "siddique.ibrahim@vitap.ac.in",
+    "office": "CB; 115-D"
+  },
+  "Selva Kumar S": {
+    "specialisation": "Elastic Optical Network (EON), Computer Vision and Image Processing, Optimization Techniques, Data Science and Operating Systems",
+    "email": "selvakumar.s@vitap.ac.in",
+    "office": "AB2; G05 (SDC)"
+  },
+  "Prashanth Rajam": {
+    "specialisation": "Internet of Things (IoT), Machine Learning, Embedded Systems, Wireless Sensor Network, Industrial Automation",
+    "email": "prashanth.rajam@vitap.ac.in",
+    "office": "CB; 201-E"
+  },
+  "Chirra Venkata Ramireddy": {
+    "specialisation": "Computer Vision, Image Processing, Machine Learning, Deep Learning, Data Analytics",
+    "email": "venkataramireddy.chirra@vitap.ac.in",
+    "office": "CB: 407-L"
+  },
+  "M M Venkata Chalapathi": {
+    "specialisation": "Artificial Intelligence, Ensemble Learning, Human Computer Interaction, Data Analytics, Operating Systems",
+    "email": "mmv.chalapthi@vitap.ac.in",
+    "office": "CB: 415-J"
+  },
+  "Kareemulla Shaik": {
+    "specialisation": "Computer Networks and Security",
+    "email": "Kareemulla.shaik@vitap.ac.in",
+    "office": "CB: 103-C"
+  },
+  "Radha Mohan Pattanayak": {
+    "specialisation": "Machine Learning",
+    "email": "radhamohan.pattanayak@vitap.ac.in",
+    "office": "CB: 203-E"
+  },
+  "Mohan Allam": {
+    "specialisation": "Soft Computing",
+    "email": "mohan.allam@vitap.ac.in",
+    "office": "CB; 418-G"
+  },
+  "Ravi Kumar Poluru": {
+    "specialisation": "Internet of Things, Wireless Sensor Networks, Machine Learning, Deep Learning, Optimization Techniques",
+    "email": "ravikumar.poluru@vitap.ac.in",
+    "office": "AB-2; G-02-F (SDC)"
+  },
+  "Pujari Jeevana Jyothi": {
+    "specialisation": "Machine Learning, Deep Learning, Soft Computing",
+    "email": "jeevanajyothi.pujari@vitap.ac.in",
+    "office": "CB; 203-F"
+  },
+  "Annapureddy V N Reddy": {
+    "specialisation": "Image Processing, Machine Learning, Deep Learning",
+    "email": "vnreddy.a@vitap.ac.in",
+    "office": "CB; 431-H"
+  },
+  "Palacharla Ravi Kumar": {
+    "specialisation": "Natural Language Processing",
+    "email": "ravikumar.p@vitap.ac.in",
+    "office": "CB; 415-E"
+  },
+  "Guruprakash Jayabalasamy": {
+    "specialisation": "Software Engineer & Blockchain",
+    "email": "guruprakash.j@vitap.ac.in",
+    "office": "AB1 - 111"
+  },
+  "Karrothu Aravind": {
+    "specialisation": "Information Security, Data Communication and Computer Networks",
+    "email": "aravind.karrothu@vitap.ac.in",
+    "office": "CB; 407-E"
+  },
+  "Kommerla Siva Kumar": {
+    "specialisation": "Computer Vision and Digital Image Processing, Machine Learning , Deep Learning.",
+    "email": "sivakumar.k@vitap.ac.in",
+    "office": "CB; 204-E"
+  },
+  "Tata Gayathri": {
+    "specialisation": "Big Data, Machine Learning, Artificial Intelligence, Neural Networks, Image Processing",
+    "email": "gayathri.t@vitap.ac.in",
+    "office": "CB, 432-C"
+  },
+  "Senthil Murugan": {
+    "specialisation": "",
+    "email": "senthil.murugan@vitap.ac.in",
+    "office": ""
+  },
+  "Manomita Chakraborty": {
+    "specialisation": "Artificial Intelligence, Data Mining, Machine Learning, Neural Network, Deep Learning",
+    "email": "manomita.c@vitap.ac.in",
+    "office": "CB; 407-G"
+  },
+  "Afzal Hussain Shahid": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Soft Computing, Deep Learning, Healthcare Analytics",
+    "email": "afzal.hussain@vitap.ac.in",
+    "office": "CB; 427-E"
+  },
+  "Rajesh Duvvuru": {
+    "specialisation": "Geospatial Intelligence, Deep Learning, IoT, Remote Sensing and Disaster Management",
+    "email": "rajesh.duvvuru@vitap.ac.in",
+    "office": "CB; 427-D"
+  },
+  "Beebi Naseeba": {
+    "specialisation": "Artificial Intelligence, Machine Learning, Deep Learning,Image Processing",
+    "email": "beebi.naseeba@vitap.ac.in",
+    "office": "CB; 415-I"
+  },
+  "Ramkumar D": {
+    "specialisation": "Internet of Things, Artificial Intelligence, VANET, Wireless Sensor Networks, Machine Learning",
+    "email": "ramkumar.d@vitap.ac.in",
+    "office": "CB: 229-F"
+  },
+  "Bommareddy Lokesh": {
+    "specialisation": "Software-defined Networking",
+    "email": "lokesh.bommareddy@vitap.ac.in",
+    "office": "CB: 227-E"
+  },
+  "Deepthi Godavarthi": {
+    "specialisation": "Natural Language Processing,Machine Learning,Deep Learning,Computer Vision,Block Chain Technology",
+    "email": "deepthi.g@vitap.ac.in",
+    "office": "CB: 327-C"
+  },
+  "Tauseef Khan": {
+    "specialisation": "Digital Image Processing, Machine Learning, Deep Learning, Pattern Recognition, Operating System",
+    "email": "tauseef.khan@vitap.ac.in",
+    "office": "CB: 327-G"
+  },
+  "Misha Chandar": {
+    "specialisation": "Deep Learning, Signal Processing, Underwater Acoustics, Audio AI, Underwater Wireless Sensor Networks",
+    "email": "mishachandar.b@vitap.ac.in",
+    "office": "CB: 128-H"
+  },
+  "Anurag De": {
+    "specialisation": "Activity recognition for ambient intelligence, Human fall detection, Cyber-physical Systems, Software Engineering, Microprocessors.",
+    "email": "anurag.de@vitap.ac.in",
+    "office": "CB; 418-A"
+  },
+  " Visalakshi Annepu": {
+    "specialisation": "Wireless Networks, Computer Networks, Machine Learning, Artificial Intelligence, Soft Computing Techniques",
+    "email": "visalakshi.a@vitap.ac.in",
+    "office": "CB; 415-K"
+  },
+  "B.V.Gokulnath": {
+    "specialisation": "DEEP LEARNING and IMAGE PROCESSING",
+    "email": "gokulnath.b@vitap.ac.in",
+    "office": "CB; 327-F"
+  },
+  "Chintakindi Balaram Murthy": {
+    "specialisation": "Computer Vision, Embedded Vision, Image & Video Processing, Internet of Things, Reinforcement Learning & Natural Language Processing",
+    "email": "balaram.ch@vitap.ac.in",
+    "office": "CB; 128-E"
+  },
+  "Naresh Sammeta": {
+    "specialisation": "Cloud Computing, Blockchain, Cryptography, Data Structures and Algorithms, Java Programming, Web Technologies.",
+    "email": "naresh.s@vitap.ac.in",
+    "office": "CB; 128-C"
+  },
+  "D.Santha Devi": {
+    "specialisation": "IoT- Edge Security (Netflow based Malware Detection and Classification)",
+    "email": "santhadevi.d@vitap.ac.in",
+    "office": "CB; 407-D"
+  },
+  "Helen Sharmila A": {
+    "specialisation": "Wireless Body Area Network, Internet of Things, Blockchain and AI",
+    "email": "helensharmila.a@vitap.ac.in",
+    "office": "CB; 408-D"
+  },
+  "Deepanramkumar P": {
+    "specialisation": "Internet of Vehicles, Cognitive Radio Network, Artificial Intelligence, IoT & 6G.",
+    "email": "deepanramkumar.p@vitap.ac.in",
+    "office": "CB; 408-E"
+  },
+  "Venkata Bhikshapathi Chenam": {
+    "specialisation": "Cryptography- Searchable Encryption",
+    "email": "venkatab.chenam@vitap.ac.in",
+    "office": "CB; 103-E"
+  },
+  "Gokul Yenduri": {
+    "specialisation": "Inclusive Education, Metaverse, Federated Learning, Blockchain, Explainable AI, Healthcare",
+    "email": "gokul.yenduri@vitap.ac.in",
+    "office": "CB; 426-C"
+  },
+  "Pokuri Srinivasa Rao": {
+    "specialisation": "Network Security",
+    "email": "pokuri.srinivasarao@vitap.ac.in",
+    "office": "CB; 227-A"
+  },
+  "Devulapalli Sudheer": {
+    "specialisation": "Computer Vision",
+    "email": "sudheer.d@vitap.ac.in",
+    "office": "CB; 205-C"
+  },
+  "Koduru Hajarathaiah": {
+    "specialisation": "Complex Networks, Social Networks",
+    "email": "hajarathaiah.k@vitap.ac.in",
+    "office": "CB; 418-F"
+  },
+  "V. Sri Lakshmi": {
+    "specialisation": "Image Processing",
+    "email": "srilakshmi.v@vitap.ac.in",
+    "office": "CB; 229-B"
+  },
+  "Sunkara Kalyani": {
+    "specialisation": "Data Analytics, Natural Language Processing, Anomaly Detection, Predictive Analytics. Data Visualization, Cryptography and Network Security",
+    "email": "kalyani.s@vitap.ac.in",
+    "office": "AB-2; G-02-G (SDC)"
+  },
+  "Kailash Chandra Mishra": {
+    "specialisation": "Cyber Security, Network Security, Cloud Computing, IoT, User Authentication",
+    "email": "kailashchandra.mishra@vitap.ac.in",
+    "office": "CB; 326-E"
+  },
+  "Priyanka Singh": {
+    "specialisation": "Computer Security, Artificial Intelligence, Machine learning, Deep Learning, Malware Detection,",
+    "email": "priyanka.singh@vitap.ac.in",
+    "office": "CB; 407-B"
+  },
+  "Posham Uppamma": {
+    "specialisation": "Machine Learning, Deep Learning, Blockchain",
+    "email": "uppamma.posham@vitap.ac.in",
+    "office": "CB; 116-C"
+  },
+  "T Rama Thulasi": {
+    "specialisation": "",
+    "email": "ramathulasi.t@vitap.ac.in",
+    "office": "CB; 116-A"
+  },
+  "Shalini Ramanathan": {
+    "specialisation": "Medical Imaging, Image Reconstruction",
+    "email": "shalini.ramanathan@vitap.ac.in",
+    "office": "CB; 227-G"
+  },
+  " Mohinder Singh. B": {
+    "specialisation": "Data Security, Cyber Security",
+    "email": "mohindersingh.b@vitap.ac.in",
+    "office": "CB; 407-C"
+  },
+  "Rajkumar Yesuraj": {
+    "specialisation": "Adhoc Networks, Deep Learning, Artificial Intelligence, Data Science",
+    "email": "rajkumar.y@vitap.ac.in",
+    "office": "CB; 227-B"
+  },
+  "D. Paul Joseph": {
+    "specialisation": "Cyber Security, Digital Forensics, NLP, Machine Learning, Information Extraction",
+    "email": "pauljoseph.d@vitap.ac.in",
+    "office": "CB; 327-A"
+  },
+  "Adla Padma": {
+    "specialisation": "Blockchain, IoT, Machine Learning",
+    "email": "padma.a@vitap.ac.in",
+    "office": "CB; 229-C"
+  },
+  "Amgothu Shanthi": {
+    "specialisation": "IoT, Artificial Intelligent, Deep learning, Soft Computing and Networking",
+    "email": "shanthi.a@vitap.ac.in",
+    "office": "CB; 427-A"
+  },
+  "Shalini Subramani": {
+    "specialisation": "",
+    "email": "shalini.subramani@vitap.ac.in",
+    "office": "CB; 204-D"
+  },
+  "K Aravind": {
+    "specialisation": "",
+    "email": "aravind.k@vitap.ac.in",
+    "office": "CB; 426-D"
+  },
+  "Ngangbam Indrason": {
+    "specialisation": "Blockchain, Internet of Things, Software-Defined Networking, Network Security",
+    "email": "indrason.n@vitap.ac.in",
+    "office": "CB; 418-D"
+  },
+  "Madala Guru Brahmam": {
+    "specialisation": "Cloud, ML, DL, AI, Quantum Computing, Blockchain, IoT",
+    "email": "gurubrahmam.m@vitap.ac.in",
+    "office": "CB; 426-A"
+  },
+  "Renita R": {
+    "specialisation": "Software Engineering, Artificial Intelligence",
+    "email": "renita.r@vitap.ac.in",
+    "office": "CB; 204-G"
+  },
+  "Monalisa Sahu": {
+    "specialisation": "Network Security, Steganography, Water marking, Image processing",
+    "email": "monalisa.sahu@vitap.ac.in",
+    "office": "CB; 408-G"
+  },
+  "Allapati Rajya Lakshmi": {
+    "specialisation": "Deep learning with IoT",
+    "email": "rajyalakshmi.a@vitap.ac.in",
+    "office": "CB; 415-C"
+  },
+  "Gayathri Dhara": {
+    "specialisation": "Visual Saliency, Computer Vision, Deep Learning",
+    "email": "gayathri.d@vitap.ac.in",
+    "office": "CB; 327-B"
+  },
+  "Battula Venkata Satish Babu": {
+    "specialisation": "Blockchain, Network and Data Security, Data Science, Digital Image processing, Cloud and Virtualization, IOT",
+    "email": "satishbabu.bv@vitap.ac.in",
+    "office": "CB; 418-H"
+  },
+  "Samuka Mohanty": {
+    "specialisation": "Machine Learning and Artificial Intelligence",
+    "email": "samuka.mohanty@vitap.ac.in",
+    "office": "CB; 418-I"
+  },
+  "Rajasekhar Boddu": {
+    "specialisation": "Machine Learning, Deep Learning, Image Processing",
+    "email": "rajasekhar.boddu@vitap.ac.in",
+    "office": "CB; 429-A"
+  },
+  "Ganji Tejasree": {
+    "specialisation": "Hyperspectral Imaging, Machine Learning, Deep Learning, Digital Image Processing",
+    "email": "tejasree.g@vitap.ac.in",
+    "office": "CB; 429-H"
+  },
+  "Bileesh P Babu": {
+    "specialisation": "Computer Vision, Machine Learning, Deep Learning",
+    "email": "bileeshbabu.p@vitap.ac.in",
+    "office": "CB; 430-D"
+  },
+  "Dasari Sandeep": {
+    "specialisation": "Federated Learning, Machine Learning, Cyber Security, Big Data",
+    "email": "dasari.sandeep@vitap.ac.in",
+    "office": "CB; 430-B"
+  },
+  "Debasis Dwibedy": {
+    "specialisation": "Theoretical Computer Science (Online and Semi-online Algorithms, Computational Complexity, Data Structures, Graph Theory), and Predictive Data Analytics",
+    "email": "d.dwibedy@vitap.ac.in",
+    "office": "CB; 431-I"
+  },
+  "Putta Durga": {
+    "specialisation": "Artificial Intelligence, Natural Language Processing, Deep Learning",
+    "email": "durga.putta@vitap.ac.in",
+    "office": "CB, 432-D"
+  },
+  "Chattu Kannaiah": {
+    "specialisation": "Natural Language Processing, Machine Learning, Deep Learning",
+    "email": "kannaiah.ch@vitap.ac.in",
+    "office": "CB, 432-G"
+  },
+  "Sanal Kumar T S": {
+    "specialisation": "ML in Education, Personalized Learning Models, Learning Classifier Syste",
+    "email": "",
+    "office": "CB; 415-G"
+  },
+  "Monika. A": {
+    "specialisation": "",
+    "email": "monika.a@vitap.ac.in",
+    "office": "CB; 128-F"
+  },
+  "Jayanta Pratihar": {
+    "specialisation": "",
+    "email": "jayanta.pratihar@vitap.ac.in",
+    "office": "AB-1; 424-B"
+  },
+  "Gundimeda Venugopal": {
+    "specialisation": "Natural Language Processing, Computer Vision, Machine Learning, Deep Learning",
+    "email": "venugopal.g@vitap.ac.in",
+    "office": "AB-1; 165"
+  },
+  "Yarlagadda Siva Reshma": {
+    "specialisation": "",
+    "email": "sivareshma.y@vitap.ac.in",
+    "office": "CB; 407-K"
+  },
+  "Kandru Lakshmi Sai Praneeth": {
+    "specialisation": "",
+    "email": "saipraneeth.kl@vitap.ac.in",
+    "office": "CB; 430-C"
+  },
+  "Madugula Kiran Kumar": {
+    "specialisation": "",
+    "email": "kirankumar.m@vitap.ac.in",
+    "office": "CB; 431-J"
+  },
+  "Pechetti Mounika": {
+    "specialisation": "",
+    "email": "mounika.p@vitap.ac.in",
+    "office": "CB; 431-D"
+  },
+  "Burla Nagaraju": {
+    "specialisation": "",
+    "email": "nagaraju.burla@vitap.ac.in",
+    "office": "CB; 415-D"
+  },
+  "Mannepuli Srujana": {
+    "specialisation": "",
+    "email": "srujana.m@vitap.ac.in",
+    "office": "CB; 431-C"
+  },
+  "Paidipogu Sowjanya": {
+    "specialisation": "",
+    "email": "sowjanya.paidipogu@vitap.ac.in",
+    "office": "CB; 128-I"
+  }
+}

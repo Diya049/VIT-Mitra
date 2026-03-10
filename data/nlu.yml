@@ -1,0 +1,2423 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hai
+    - hello there
+    - hi there
+    - good morning
+    - good evening
+    - good afternoon
+    - greetings
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - namaste
+    - namasthe
+    - hola
+    - wazzup
+    - what's up
+    - sup
+    - yo
+    - yo bro
+    - yo buddy
+    - yo dude
+
+- intent: goodbye
+  examples: |
+    - cu
+    - see you
+    - good by
+    - good bye
+    - cee you later
+    - see you later
+    - good night
+    - bye
+    - good bye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+    - catch you around
+    - catch you later
+    - see ya
+    - c ya
+    - exit
+    - quit
+    - that's all for now
+    - talk to you later
+    - later
+
+- intent: affirm
+  examples: |
+    - yes
+    - yeah
+    - yep
+    - absolutely
+    - true
+    - sure
+    - indeed
+    - of course
+
+- intent: deny
+  examples: |
+    - no
+    - nope
+    - nah
+    - not really
+    - definitely not
+    - absolutely not
+    - no way
+    - not at all
+    - incorrect
+    - wrong
+    - false
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    
+- intent: thank
+  examples: |
+    - thank you
+    - thanks
+    - thank you so much
+    - thanks a lot
+    - much appreciated
+    - appreciate it
+    - grateful
+    - thank you very much
+    - thanks for the help
+    - thanks for the information
+    - that's helpful
+    - perfect, thank you
+    - great, thanks
+    - awesome, thanks
+    - cool, thank you
+    - nice, thanks
+    - excellent, thank you
+
+- intent: mood_great
+  examples: |
+    - perfect
+    - great
+    - amazing
+    - feeling like a king
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I am amazing
+    - I am going to save the world
+    - super stoked
+    - extremely good
+    - so so perfect
+    - so good
+    - so perfect
+
+- intent: mood_unhappy
+  examples: |
+    - my day was horrible
+    - I am sad
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+    - who are you?
+
+- intent: ask_about_university
+  examples: |
+    - tell me about VIT-AP University
+    - what is VIT-AP University
+    - information about VIT-AP
+    - about the university
+    - university information
+    - tell me about this university
+    - what can you tell me about VIT-AP
+    - VIT-AP University details
+    - describe VIT-AP University
+    - university overview
+    - basic information about VIT-AP
+    - what is VIT AP
+    - about VITAP
+    - VITAP university information
+    - tell me about this college
+    - college information
+    - university description
+    - give me a brief about VIT-AP University
+    - can you describe VITAP University for me
+    - I want to know about VIT-AP
+    - tell me something about this institution
+    - what kind of university is VIT-AP
+    - is VIT-AP a private or public university
+    - I need details about VITAP campus
+    - can you share info about this college
+    - give me some info about VITAP
+    - how is VIT-AP University
+    - tell me the overview of VITAP
+    - what makes VIT-AP special
+    - can you tell me what VITAP stands for
+    - I'd like to know about VIT-AP's background
+    - who established VIT-AP University
+    - when was VIT-AP University founded
+    - explain about VITAP briefly
+    - general information about this university
+    - I'm curious to know about VIT-AP
+    - where is it located
+    - where is the VIT-AP university located
+    - what is the location of VIT-AP university
+    - what is the location of university
+    - where do the university located
+
+- intent: ask_about_programs
+  examples: |
+    - what programs do you offer
+    - what courses are available
+    - tell me about academic programs
+    - available programs
+    - what can I study here
+    - degree programs
+    - undergraduate programs
+    - postgraduate programs
+    - what majors do you have
+    - course offerings
+    - academic courses
+    - study programs
+    - what subjects can I study
+    - educational programs
+    - available degrees
+    - program options
+    - what streams are available
+    - branches available
+    - engineering programs
+    - computer science programs
+    - electrical and electronics programs
+    - electronics and communication programs
+    - business programs
+    - what are the programs offered by VIT-AP
+    - tell me about the different courses you provide
+    - I want to know what programs are taught here
+    - could you list the available degrees
+    - what fields of study can I choose from
+    - do you offer MBA or MTech programs
+    - which programs are available for undergraduates
+    - which courses are available for postgraduates
+    - do you have any integrated programs
+    - list all programs offered by the university
+    - what are the specializations available
+    - programs related to data science or AI
+    - do you have commerce or management programs
+    - any diploma or certification courses available
+    - tell me about [Mechanical Engineering](program_name)
+    - give me details about [CSE](program_name)
+    - can you tell me about [B.Tech](program_name) programs
+    - show me information on [ECE](program_name)
+
+- intent: ask_about_admission_process
+  examples: |
+    - how to apply for admission
+    - admission process
+    - how do I get admission
+    - application process
+    - how to join VIT-AP
+    - admission procedure
+    - steps for admission
+    - how to apply
+    - admission requirements
+    - how can I get admitted
+    - what is the admission process
+    - enrollment process
+    - how to get into VIT-AP
+    - application procedure
+    - admission steps
+    - how do I apply for BTech
+    - entrance exam details
+    - counseling process
+    - selection process
+    - what are the steps to join VIT-AP University
+    - can you explain the admission procedure
+    - how can I register for admission
+    - where do I apply for VIT-AP admission
+    - what is the procedure to get admission in this college
+    - how to apply for undergraduate programs
+    - how to apply for postgraduate programs
+    - what is the application fee
+    - is there any entrance test required for admission
+    - what documents are needed for admission
+    - how can I participate in counseling
+    - can I apply online for admission
+    - what is the selection criteria for VIT-AP
+    - how does the admission process work
+    - when does the admission process start
+    - explain the procedure to get into VIT-AP
+    - is there any direct admission option
+    - how do i apply
+    - i want to apply for btech
+    - admission procedure for engineering
+    - what's the process to join vitap
+    - steps to get admission
+    - how can i get into vit ap university
+    - tell me admission steps
+    - i want admission in cse
+    - how to join your college
+    - admission kaise milega
+    - apply kaise kare
+    - admission process details
+    - entrance exam for admission
+    - direct admission available?
+    - can i apply now
+    - when can i apply
+    - application form kaha milega
+    - online application process
+    - admission form download
+    - fees payment during admission
+    - documents needed for admission
+    - eligibility for admission
+    - nri admission process
+    - management quota admission
+    - counseling process
+    - seat allocation process
+    - how to book seat
+    - reservation policy
+    - admission helpline
+    - where to apply
+    - application link
+    - admission portal
+    - registration process
+    - how to fill application form
+    - application fee
+    - admission notification
+    - admission brochure
+    - step by step admission guide
+    - complete admission procedure
+    - from application to admission
+
+- intent: ask_about_fees
+  examples: |
+    - what is the fee structure
+    - how much does it cost
+    - tuition fees
+    - admission fees
+    - total fees
+    - fee details
+    - cost of study
+    - expenses for studying
+    - how much fee
+    - annual fees
+    - semester fees
+    - BTech fees
+    - engineering fees
+    - fee information
+    - costs involved
+    - financial requirements
+    - tuition cost
+    - study costs
+    - program fees
+    - course fees
+    - mess fees
+    - accommodation costs
+    - what is the fee structure for VIT-AP University
+    - how much is the tuition fee for BTech
+    - can you tell me the semester-wise fee
+    - what is the total cost for four years
+    - what are the hostel and mess charges
+    - give me details about fee payment
+    - is there any scholarship or fee waiver
+    - are there any additional charges apart from tuition
+    - what is the admission fee for new students
+    - how much is the registration fee
+    - what is the exam fee per semester
+    - can I pay fees in installments
+    - how much do international students have to pay
+    - are hostel fees included in the total amount
+    - how much do I need to pay at the time of admission
+
+- intent: ask_about_scholarships
+  examples: |
+    - are there any scholarships
+    - scholarship opportunities
+    - financial aid
+    - fee concessions
+    - merit scholarships
+    - need-based scholarships
+    - scholarship programs
+    - funding opportunities
+    - financial assistance
+    - fee waiver
+    - scholarship details
+    - how to get scholarship
+    - scholarship eligibility
+    - scholarship criteria
+    - financial support
+    - grants available
+    - scholarship schemes
+    - fee reduction
+    - merit-based aid
+    - scholarship information
+
+- intent: ask_about_stars_program
+  examples: |
+    - what is STARS program
+    - STARS scholarship
+    - Support the Advancement of Rural Students
+    - STARS eligibility
+    - rural student program
+    - STARS benefits
+    - free education program
+    - STARS details
+    - scholarship for rural students
+    - village students scholarship
+    - government school students program
+    - STARS criteria
+    - rural scholarship
+    - underprivileged students program
+    - STARS admission process
+
+- intent: ask_about_eligibility
+  examples: |
+    - eligibility criteria
+    - admission eligibility
+    - who can apply
+    - qualification required
+    - eligibility requirements
+    - minimum marks required
+    - academic requirements
+    - entrance requirements
+    - what marks do I need
+    - qualifying criteria
+    - admission criteria
+    - eligibility for BTech
+    - 12th marks requirement
+    - PCM marks required
+    - entrance exam eligibility
+    - nationality requirements
+    - board requirements
+    - minimum percentage
+    - what are the eligibility criteria for admission
+    - who is eligible to apply for VIT-AP
+    - what qualifications do I need to join
+    - am I eligible for BTech admission
+    - what are the requirements for undergraduate programs
+    - what are the requirements for postgraduate programs
+    - what marks should I have in 12th to apply
+    - is JEE required for admission
+    - can diploma students apply for admission
+    - are NRI students eligible for admission
+    - what are the subject requirements for engineering
+    - do I need to have PCM in 12th to apply
+    - what's the minimum score needed to qualify
+    - are there any age limits for admission
+    - what's the qualification needed to join VIT-AP University
+
+- intent: ask_about_age_limit
+  examples: |
+    - age limit for admission
+    - maximum age for BTech
+    - age criteria
+    - age requirements
+    - what is the age limit
+    - date of birth criteria
+    - age eligibility
+    - minimum age
+    - maximum age limit
+    - birth date requirements
+    - age restrictions
+    - am I too old to apply
+    - age cutoff
+    - birth year eligibility
+
+- intent: ask_about_documents_required
+  examples: |
+    - what documents are required
+    - required documents for admission
+    - documents needed
+    - what papers do I need
+    - admission documents
+    - document list
+    - certificates required
+    - what should I bring
+    - documentation requirements
+    - necessary documents
+    - papers required for admission
+    - document checklist
+    - required certificates
+    - admission paperwork
+    - what documents to submit
+    - original documents
+    - photocopies needed
+    - mark sheets required
+    - transfer certificate
+    - migration certificate
+    - what are the documents needed during admission
+    - can you tell me what documents I have to submit
+    - which certificates do I need for verification
+    - what documents are required for counseling
+    - what should I carry to the admission office
+    - what documents are needed for hostel admission
+    - do I need to bring original mark sheets
+    - is Aadhaar card required for admission
+    - what are the documents needed for BTech admission
+    - do I have to submit transfer certificate and migration certificate
+    - are photocopies accepted or only originals
+    - do I need passport size photos for admission
+    - what proofs are required for address and identity
+    - list all documents required for the admission process
+
+- intent: ask_about_application_deadline
+  examples: |
+    - when is the application deadline
+    - last date to apply
+    - application dates
+    - admission dates
+    - when can I apply
+    - application timeline
+    - deadline for application
+    - when does admission start
+    - application period
+    - registration dates
+    - when to submit application
+    - admission schedule
+    - important dates
+    - application window
+    - deadline information
+
+- intent: ask_about_viteee
+  examples: |
+    - what is VITEEE
+    - VITEEE exam
+    - entrance exam
+    - VIT Engineering Entrance Examination
+    - VITEEE pattern
+    - VITEEE syllabus
+    - when is VITEEE
+    - VITEEE registration
+    - entrance test
+    - VITEEE preparation
+    - VITEEE exam date
+    - VITEEE eligibility
+    - computer based test
+    - entrance examination details
+    - tell me about the VITEEE exam
+    - can you explain what VITEEE is
+    - how can I register for VITEEE
+    - when will VITEEE be conducted
+    - what is the mode of the VITEEE exam
+    - is VITEEE an online or offline test
+    - what is the exam pattern for VITEEE
+    - how many questions are there in VITEEE
+    - what subjects are included in VITEEE
+    - what is the duration of VITEEE
+    - when does the VITEEE application start
+    - what is the last date to apply for VITEEE
+    - where can I find the VITEEE syllabus
+    - how to prepare for VITEEE
+    - what is the exam fee for VITEEE
+    - what are the eligibility criteria for VITEEE
+    - is VITEEE mandatory for admission
+    - is VITEEE a computer-based test
+    - what is the difficulty level of VITEEE
+    - what is the exam pattern and marking scheme for VITEEE
+
+- intent: ask_about_scope_undergraduate
+  examples: |
+    - tell me about SCOPE for undergraduate students
+    - what is SCOPE
+    - what does SCOPE stand for
+    - details about SCOPE department
+    - information about the School of Computer Science and Engineering
+    - what courses are offered under SCOPE
+    - what is taught in computer science engineering
+    - BTech in Computer Science details
+    - Computer Science program
+    - CSE program information
+    - what are the subjects in CSE
+    - syllabus of computer science engineering
+    - what is covered in the CSE program
+    - what does SCOPE offer for undergraduates
+    - is there a BTech CSE course
+    - computer engineering course details
+    - SCOPE department overview
+    - what kind of labs or projects are in SCOPE
+    - programming courses under SCOPE
+    - what kind of specialization is available in CSE
+    - tell me about IT courses in SCOPE
+    - difference between CSE and IT
+    - what do computer science in VIT-AP offers
+    - what are the job opportunities after CSE
+    - scope for computer science graduates
+    - what are the core subjects in SCOPE
+    - what languages are taught in CSE
+    - software engineering program details
+    - does SCOPE include AI and Data Science courses
+    - undergraduate computer science curriculum
+    - what's included in the SCOPE syllabus
+    - what are the specializations under SCOPE
+    - is SCOPE only for computer science students
+    - what is the duration of computer science program
+    - what is the duration of the CSE undergraduate program
+    - can I do research under SCOPE as an undergraduate
+
+- intent: ask_about_sense_undergraduate
+  examples: |
+    - tell me about SENSE undergraduate programs
+    - what courses does SENSE offer
+    - what are the undergraduate programs in SENSE
+    - SENSE department programs
+    - School of Electronics Engineering details
+    - what does SENSE offer for undergraduates
+    - ECE undergraduate program details
+    - Electronics and Communication Engineering course
+    - ECE with embedded systems
+    - ECE with VLSI
+    - tell me about ECE specialization
+    - what are the specializations in ECE
+    - B.Tech in Electronics and Communication Engineering
+    - details about electronics school
+    - undergraduate courses in electronics engineering
+    - what is offered under SENSE
+    - what are the programs under SENSE
+    - SENSE program information
+    - undergraduate options in SENSE
+    - can you tell me about SENSE courses
+    - ECE program details
+    - what is SENSE in VIT-AP
+    - School of Electronics Engineering undergraduate info
+    - SENSE specializations offered
+    - VIT-AP electronics programs
+    - list of SENSE undergraduate courses
+    - what programs does School of Electronics and Communication offer
+    - ECE with VLSI design details
+    - what's taught under SENSE
+    - details about SENSE department at VIT-AP
+    - courses offered by School of Electronics Engineering
+    - SENSE undergraduate course information
+
+- intent: ask_about_smec_undergraduate
+  examples: |
+    - tell me about SMEC for undergraduate students
+    - what is SMEC
+    - details about the School of Mechanical Engineering
+    - what programs are offered under SMEC
+    - what courses are available in mechanical engineering
+    - information about the mechanical department
+    - BTech in Mechanical Engineering details
+    - mechanical core program information
+    - what are the subjects in mechanical engineering
+    - what does SMEC offer for undergraduates
+    - is there a BTech mechanical course
+    - tell me about mechanical with automotive design
+    - what is automotive design specialization
+    - mechanical with robotics specialization
+    - what is robotics specialization
+    - what are the specializations in mechanical engineering
+    - difference between core mechanical and automotive design
+    - difference between core mechanical and robotics
+    - what is taught in mechanical engineering
+    - topics covered in mechanical courses
+    - what are the labs available in mechanical engineering
+    - what tools or software are used in SMEC
+    - are there projects related to robotics
+    - are there internships for mechanical students
+    - what job opportunities are there for mechanical engineers
+    - what industries recruit from SMEC
+    - what are the research areas in mechanical engineering
+    - does SMEC offer robotics-based projects
+    - does SMEC focus on design and automation
+    - which specialization is better robotics or automotive design
+
+- intent: ask_about_vsb_undergraduate
+  examples: |
+    - tell me about VSB for undergraduate students
+    - what is VSB
+    - details about the School of Business
+    - what programs are offered under VSB
+    - what courses are available in business school
+    - information about the business department
+    - BBA honours program details
+    - B.Com finance honours program details
+    - what is the difference between BBA and B.Com
+    - what are the subjects in BBA
+    - what are the subjects in B.Com
+    - what is taught in the business school
+    - what can I study under VSB
+    - what does VSB offer for undergraduates
+    - what specializations are available in business
+    - details about the BBA (Honours) program
+    - details about the B.Com (Finance Honours) program
+    - what are the career options after BBA
+    - what are the career options after B.Com
+    - what internships are offered in the School of Business
+    - what are the placement opportunities in VSB
+    - what are the key subjects in finance honours
+    - what is the duration of BBA program
+    - what is the eligibility for B.Com finance honours
+    - does VSB offer international exposure
+    - are there entrepreneurship courses in BBA
+    - does VSB have collaboration with industries
+    - what are the projects done by BBA students
+    - what are the projects done by B.Com students
+    - who are the faculty members in VSB
+    
+- intent: ask_about_minors
+  examples: |
+    - what minors are available
+    - minor subjects
+    - minor options
+    - additional subjects
+    - secondary specialization
+    - minor programs
+    - what can I take as minor
+    - extra subjects
+    - elective subjects
+    - minor degree options
+    - additional qualifications
+    - secondary major
+    - complementary subjects
+
+- intent: ask_about_double_majors
+  examples: |
+    - double major options
+    - what double majors are available
+    - dual degree
+    - two majors
+    - double degree program
+    - combined degree
+    - dual specialization
+    - multiple majors
+    - second major
+    - additional major
+    - two subjects major
+    - double major programs
+    - joint degree
+
+- intent: ask_about_dyod
+  examples: |
+    - what is DYOD
+    - Design Your Own Degree
+    - customize degree
+    - flexible degree program
+    - design my degree
+    - personalized degree
+    - custom degree options
+    - flexible curriculum based on dyod
+    - degree customization
+    - DYOD program
+    - self-designed degree
+    - flexible study plan
+
+- intent: ask_about_program_outcomes
+  examples: |
+    - what are program outcomes
+    - learning outcomes
+    - what will I learn
+    - skills gained
+    - program objectives
+    - educational objectives
+    - course outcomes
+    - graduate attributes
+    - what skills will I develop
+    - program goals
+    - learning objectives
+    - competencies developed
+    - knowledge gained
+    - program benefits
+
+- intent: ask_about_career_prospects
+  examples: |
+    - what are the career opportunities after graduation
+    - what kind of jobs can I get after completing my course
+    - tell me about placement opportunities
+    - how are the placements at VIT-AP
+    - what companies visit the campus for placements
+    - what is the average package offered
+    - what is the highest package offered
+    - how will this course help in my career
+    - what are the career options after BTech
+    - what are the job prospects after completing this degree
+    - how is the job market for VIT-AP students
+    - what kind of roles do graduates get
+    - career scope after completing this program
+    - future prospects of this branch
+    - can I get a good job after studying here
+    - where do alumni work
+    - what companies hire from this university
+    - what kind of internships are offered
+    - are there placement opportunities for all students
+    - how are the campus recruitment drives
+    - is there career support from the university
+    - does the university provide career counseling
+    - can students get international job offers
+    - what is the placement rate
+    - what are the growth opportunities after graduation
+    - how will this course help me in the industry
+    - what kind of industries hire from this program
+    - are there research or higher education opportunities after graduation
+    - what are the employment options for this specialization
+    - how can I build my career through this university
+
+- intent: ask_about_contact_info
+  examples: |
+    - contact information
+    - how to contact
+    - phone number
+    - email address
+    - office address
+    - contact details
+    - how to reach
+    - admission contact
+    - university contact
+    - helpline number
+    - customer service
+    - support contact
+    - admissions office
+    - contact university
+    - get in touch
+    - reach out
+    - communication details
+
+- intent: inform
+  examples: |
+    - [SCOPE](school_name)
+    - [SENSE](school_name)
+    - [SMEC](school_name)
+    - [SAS](school_name)
+    - [VISH](school_name)
+    - [VSL](school_name)
+    - [VSB](school_name)
+    - It's [SCOPE](school_name)
+    - The school is [SENSE](school_name)
+    - I meant [SMEC](school_name)
+    - [SAS](school_name) please
+    
+- intent: ask_about_schools
+  examples: |
+    - what schools are there
+    - different schools
+    - academic schools
+    - schools in university
+    - departments available
+    - schools information
+    - list of schools
+    - various schools
+    - school details
+    - academic divisions
+    - faculties available
+    - schools and departments
+    - organizational structure
+    - academic units
+
+- intent: ask_faculty_info
+  examples: |
+    - Tell me about [Dr. Sudhakar Ilango](faculty_name)
+    - Where is [Dr. Rajesh Duvvuru](faculty_name)'s cabin?
+    - Who is [Dr. Saroj Kumar Panigrahy](faculty_name)?
+    - Give me details of [Dr. Nagaraju Devarakonda](faculty_name)
+    - What is the specialization of [Dr. Reeja S R](faculty_name)?
+    - Show me the profile of [Dr. G. Muneeswari](faculty_name)
+    - Can you provide information on [Dr. Rajesh Duvvuru](faculty_name)?
+    - I want to know about [Dr. Hari Seetha](faculty_name)
+    - Share details of [Dr. Edara Sreenivasa Reddy](faculty_name)
+    - What does [Dr. Dasari Venkata Lakshmi](faculty_name) work on?
+    - Where is [Dr. R. Nandha Kumar](faculty_name)'s office?
+    - Email of [Dr. Sibi Chakkaravarthy S](faculty_name)
+    - Office address of [Dr. Aravapalli Rama Satish](faculty_name)
+    - Cabin of [Rajesh Duvvuru](faculty_name)
+    - Contact details of [Dr. Harikiran Jonnadula](faculty_name)
+    - I need details about [Dr. Sudhakar Ilango](faculty_name)
+    - Who is [Sudhakar Ilango](faculty_name)?
+    - How can I reach [Sandipan Maiti](faculty_name)?
+    - Email of [Selva Kumar S](faculty_name)
+    - Please show info for [Dr. Saroj Kumar Panigrahy](faculty_name)
+    - Who teaches with [Dr. Rajesh Duvvuru](faculty_name)?
+    - Contact [Dr. Nagaraju Devarakonda](faculty_name)
+    - How can I reach [Dr. Nagaraju Devarakonda](faculty_name)?
+    - What is the office location of [Radha Mohan Patnayak](faculty_name)?
+    - Information on [Dr. Reeja S R](faculty_name)
+    - What department does [Dr. G. Muneeswari](faculty_name) belong to?
+    - Give me research interests of [Dr. Anil Vitthalrao Turukmane](faculty_name)
+    - Which subjects does [Dr. Rajesh Duvvuru](faculty_name) teach?
+    - Provide background details of [Dr. Edara Sreenivasa Reddy](faculty_name)
+    - I'd like to know the qualification of [Dr. Dasari Venkata Lakshmi](faculty_name)
+    - What department does [Chirra Venkata Ramireddy](faculty_name) belong to?
+    - Tell me the email and office of [Dr. R. Nandha Kumar](faculty_name)
+    - Who supervises projects under [Dr. Sibi Chakkaravarthy S](faculty_name)?
+    - Does [Dr. Aravapalli Rama Satish](faculty_name) handle any research labs?
+    - Give me academic info on [Dr. Harikiran Jonnadula](faculty_name)
+    - What are the publications of [Dr. Sudhakar Ilango](faculty_name)?
+    - What is [Dr. Saroj Kumar Panigrahy](faculty_name)'s designation?
+    - How to contact [Chirra Venkata Ramireddy](faculty_name) via mail?
+    - Where can I find the profile of [Dr. Rajesh Duvvuru](faculty_name)?
+    - I want to see professional details of [Dr. G. Muneeswari](faculty_name)
+    - Does [Dr. Anil Vitthalrao Turukmane](faculty_name) belong to SCOPE?
+    - What role does [Dr. Rajesh Duvvuru](faculty_name) hold in the department?
+    - [Prabha Selvaraj](faculty_name) madam cabin?
+    - [S. Gopikrishnan](faculty_name) sir office room
+    - [Naga Jagadesh Bommagani](faculty_name) sir email id
+    - Where is Rajesh sir cabin?
+
+- intent: ask_dean_info
+  examples: |
+    - Who is the dean of [SCOPE](school_name)?
+    - Who is the dean of [School of Computer Science and Engineering](school_name)?
+    - Who is the dean of [SENSE](school_name)?
+    - Who is the dean for [School of Electronics Engineering](school_name)?
+    - Tell me the dean of [SMEC](school_name)
+    - Dean of [SMEC](school_name)
+    - Who is the dean of [SAS](school_name)?
+    - Dean for [School of Advanced Sciences](school_name)
+    - Who leads [VISH](school_name)?
+    - Who is the dean of [VISH](school_name)?
+    - Who is the dean of [VSL](school_name)?
+    - Dean of [VSL](school_name)
+    - Who is the dean of [VSB](school_name)?
+    - Dean for [VIT-AP School of Business](school_name)
+    - Who is the dean of [School of Computer Science](school_name)?
+    - Who is the dean of SCOPE?
+    - I want dean info for SENSE
+    - Give dean details for [SCOPE](school_name)
+    - Who is the dean of the School of Computer Science and Engineering?
+    - Who is dean of the School of Electronics (SENSE)?
+    - dean of VSB
+    - Who is dean of [VSB](school_name)?
+    - dean of VIT-AP School of Business
+    - tell me the dean for SMEC
+    - who manages SAS
+    - Who's dean of the School of Advanced Sciences?
+    - dean info for VISH
+    - dean contact for [VSB](school_name)
+    - who is the head of [VSL](school_name)
+
+- intent: ask_about_library
+  examples: |
+    - Tell me about the library facilities
+    - What are the library timings?
+    - Give me information about the library
+    - What services does the library provide?
+    - Details about the digital library
+    - What kind of books are available in the library?
+    - Are there research journals in the library?
+    - Describe the library resources
+    - How can I access the library?
+    - Is there an online library portal?
+    - What are the library working hours?
+    - How many study spaces are there in the library?
+    - Does the library have e-books?
+    - Library information please
+    - What kind of resources are in the library?
+    - Can I use the library after class hours?
+    - What are the amenities available in the library?
+    - Does the library have Wi-Fi and computers?
+    - How can I borrow books from the library?
+    - Are there any reading rooms in the library?
+    - Does the library have a quiet study area?
+    - Tell me about the library collections
+    - Are research papers accessible through the library?
+    - What digital resources does the library offer?
+    - How do I become a library member?
+    - Can students access journals through the library?
+    - What kind of academic resources are available in the library?
+    - Is there a separate area for group study in the library?
+    - What are the library rules and regulations?
+    - Does the library have open access for students and staff?
+
+- intent: ask_about_international_relations
+  examples: |
+    - international programs
+    - study abroad opportunities
+    - international collaborations
+    - foreign partnerships
+    - exchange programs
+    - global opportunities
+    - international exposure
+    - study abroad
+    - foreign universities partnership
+    - international relations
+    - overseas programs
+    - global partnerships
+    - semester abroad
+    - international transfers
+    
+- intent: ask_about_coe
+  examples: |
+    - Centre of Examinations
+    - COE information
+    - examination center
+    - exam procedures
+    - grade certificates
+    - transcripts
+    - degree certificates
+    - examination services
+    - academic documents
+    - result services
+    - COE services
+    - examination office
+
+- intent: ask_about_ffcs
+  examples: |
+    - what is FFCS
+    - Fully Flexible Credit System
+    - flexible curriculum
+    - credit system
+    - course selection
+    - timetable flexibility
+    - FFCS details
+    - flexible scheduling
+    - customize timetable
+    - course flexibility
+    - academic flexibility
+    - flexible education system
+    - who are eligible for FFCS
+    - which branches are eligible for ECS
+    - tell me about FFCS
+    - give me information about FFCS
+
+- intent: ask_about_vac
+  examples: |
+    - Value Added Courses
+    - VAC information
+    - additional courses
+    - skill development courses
+    - extra courses
+    - value added programs
+    - supplementary courses
+    - skill enhancement
+    - VAC details
+    - additional training
+
+- intent: ask_about_academic_calendar
+  examples: |
+    - academic calendar
+    - semester dates
+    - important dates of academic year
+    - academic schedule
+    - exam dates
+    - holiday calendar
+    - academic year
+    - semester schedule
+    - class schedule
+    - university calendar
+    - academic timeline
+
+- intent: ask_about_sporic
+  examples: |
+    - SPORIC information
+    - Sponsored Research
+    - Industrial Consultancy
+    - research projects
+    - consultancy services
+    - research opportunities
+    - industry collaboration
+    - sponsored projects
+    - research funding
+    - SPORIC details
+
+- intent: ask_about_ipr_cell
+  examples: |
+    - IPR Cell
+    - Intellectual Property Rights
+    - patents
+    - innovation protection
+    - intellectual property
+    - patent filing
+    - IPR services
+    - invention protection
+    - copyright services
+    - trademark services
+
+- intent: ask_about_incubatees
+  examples: |
+    - startup incubation
+    - incubatees
+    - entrepreneurship programs
+    - startup support
+    - business incubation for new ideas ?
+    - startup ecosystem
+    - innovation support
+    - entrepreneur development
+    - startup services
+    - incubation programs
+
+- intent: ask_about_vtbif
+  examples: |
+    - what is VTBIF
+    - VIT-AP Technology Business Incubation Foundation
+    - business incubation
+    - technology incubation
+    - startup foundation
+    - VTBIF services
+    - entrepreneurship foundation
+    - innovation foundation
+    - startup support foundation
+
+- intent: ask_about_clubs_chapters
+  examples: |
+    - student clubs
+    - clubs and chapters
+    - extracurricular activities
+    - student organizations
+    - technical clubs
+    - non-technical clubs
+    - cultural clubs
+    - student activities in clubs & chapters
+    - club information
+    - student participation
+    - recreational activities
+    - hobby clubs
+    - special interest groups
+
+- intent: ask_about_celebrations
+  examples: |
+    - university events
+    - festivals
+    - celebrations
+    - cultural events
+    - annual events
+    - VITopia
+    - when is VITopia held
+    - what is VITopia
+    - tell me about VITopia
+    - VTAPP
+    - when is VTAPP held
+    - what is VTAPP
+    - tell me about VTAPP
+    - VITaura
+    - techno fest
+    - tell me about VITaura
+    - university day
+    - convocation
+    - special events
+    - campus events
+    - student events
+
+- intent: ask_about_cafeteria
+  examples: |
+    - cafeteria information
+    - food facilities
+    - dining options
+    - mess facilities
+    - food court
+    - restaurants on campus
+    - eating options
+    - food services
+    - canteen facilities
+    - meal options
+    - dining halls
+    - food areas
+    - food streat
+    - rock plaza
+
+- intent: ask_about_sports
+  examples: |
+    - sports facilities
+    - sports activities
+    - games and sports
+    - recreational sports
+    - sports infrastructure
+    - physical activities
+    - fitness facilities
+    - gymnasium
+    - sports complex
+    - outdoor sports
+    - indoor sports
+    - athletic facilities
+
+- intent: ask_about_infrastructure
+  examples: |
+    - campus infrastructure
+    - facilities available
+    - buildings
+    - academic blocks
+    - A B 1
+    - A B 2
+    - C B
+    - AB 1
+    - AB 2
+    - CB
+    - campus facilities
+    - infrastructure details
+    - physical facilities
+    - campus amenities
+    - university infrastructure
+    - building information
+    - facility information
+
+- intent: ask_about_hostels
+  examples: |
+    - hostel facilities
+    - accommodation
+    - residential facilities
+    - hostel information
+    - room details
+    - what are the hostel fees?
+    - hostel amenities
+    - boarding facilities
+    - student accommodation
+    - hostel services
+    - residential life in hostels
+    - hostel rooms
+    - dormitory facilities
+    - hostel details
+
+- intent: ask_about_specific_school
+  examples: |
+    - tell me about [SCOPE](school_name)
+    - what is [School of Computer Science and Engineering](school_name)
+    - give details about [SCOPE](school_name)
+    - I want information about [School of Computer Science and Engineering](school_name)
+    - [SENSE](school_name) details
+    - what programs does [SENSE](school_name) offer
+    - information about [School of Electronics Engineering](school_name)
+    - [SMEC](school_name) programs
+    - what is [School of Mechanical Engineering](school_name)
+    - tell me about [SMEC](school_name)
+    - [School of Mechanical Engineering](school_name) courses
+    - what does [VSB](school_name) stand for
+    - [VIT-AP School of Business](school_name) information
+    - tell me about [VIT-AP School of Business](school_name)
+    - [VSL](school_name) programs
+    - what courses are offered by [School of Law](school_name)
+    - [VSL](school_name) details
+    - [VISH](school_name) information
+    - give me details about [School of Social Sciences and Humanities](school_name)
+    - [School of Social Sciences and Humanities](school_name) programs
+    - [SAS](school_name) details
+    - tell me about [School of Advanced Sciences](school_name)
+    - [School of Advanced Sciences](school_name) information
+    - what departments are in [SAS](school_name)
+
+- intent: ask_about_specific_program
+  examples: |
+    - tell me about [B.Tech Computer Science](program_name)
+    - [M.Tech VLSI Design](program_name) details
+    - [M.Sc Data Science](program_name) information
+    - [BBA](program_name) program details
+    - [BA LLB](program_name) course information
+    - [B.Tech Mechanical Engineering](program_name) details
+    - [Integrated M.Tech](program_name) programs
+    - [Ph.D](program_name) opportunities
+    - [Dual Degree](program_name) programs
+    - [B.Com Finance](program_name) details
+    - what is [BTech CSE](program_name)
+    - [Masters in Computer Science](program_name) information
+    
+- intent: ask_about_campus_life
+  examples: |
+    - campus life
+    - student life
+    - life at VIT-AP
+    - campus experience
+    - student experience
+    - what is it like studying here
+    - campus culture
+    - student activities in campus
+    - campus atmosphere
+    - university life
+    - residential life
+    - student community
+    - campus environment
+    - social life
+    - extracurricular life
+
+- intent: ask_about_placements
+  examples: |
+    - placement opportunities
+    - job placements
+    - campus recruitment
+    - placement records
+    - placement statistics
+    - companies visiting
+    - recruitment process
+    - placement cell
+    - career opportunities through placement cell
+    - job assistance
+    - employment support
+    - placement support
+    - career services
+    - internship opportunities
+    - industry connections
+
+- intent: ask_out_of_scope
+  examples: |
+    - What is the weather today?
+    - Can you tell me the stock prices now?
+    - Give me some movie recommendations.
+    - Suggest a good restaurant nearby.
+    - Can you help me book a flight?
+    - Show me some online shopping deals.
+    - What’s happening in the news today?
+    - What are the latest sports scores?
+    - Tell me the political updates.
+    - Any celebrity gossip?
+    - I need some health advice.
+    - Can you give me legal advice?
+    - How do I manage my finances?
+    - I have personal problems, can you help?
+    - Do you have any dating tips?
+    - Give me a cooking recipe.
+    - My laptop is not working, can you fix it?
+    - Tell me about jobs I can apply for.
+    - What’s the capital of France?
+    - Who won the cricket match yesterday?
+    - Tell me a random fun fact.
+    - I want to learn about astrology.
+    - What’s your opinion on the latest iPhone?
+    - Can you translate this sentence?
+    - I want to buy a new car, any suggestions?
+    - What is the meaning of life?
+    - Tell me about world history.
+    - Do you know how to code in Python?
+    - What is 235 multiplied by 56?
+    - How do I fix my WiFi?
+    - What’s your favorite color?
+
+- intent: ask_about_engineering_clinics
+  examples: |
+    - what is engineering clinics
+    - what is ECS
+    - ECS program
+    - tell me about engineering clinics
+    - tell me about ECS
+    - engineering clinics information
+    - how does ECS work
+    - what are engineering clinics
+    - explain engineering clinics program
+    - ECS details
+    - project based learning
+    - engineering projects
+    - clinic program
+    - prototype development
+    - innovation projects
+    - engineering clinic details
+    - ECS information
+    - what are the stages of ECS
+    - what is engineering clinics program
+    - who can participate in ECS
+    - who are eligible for ECS
+    - which year students can participate in engineering clinics
+    - what is the eligibility criteria for ECS
+    - tell me about the engineering clinics course
+    - what do students do in ECS
+    - how are ECS projects evaluated
+    - engineering clinics expo
+    - benefits of engineering clinics
+    - why should I join ECS
+    - what will I learn in engineering clinics
+    - interdisciplinary projects
+    - team projects in ECS
+    - ECS expo details
+    - who evaluates ECS projects
+    - top projects in ECS
+
+- intent: ask_ecs_facilities
+  examples: |
+    - what facilities are available in ECS
+    - ECS facilities
+    - engineering clinics facilities
+    - what equipment does ECS have
+    - tell me about ECS lab facilities
+    - ECS lab equipment
+    - what tools are available in engineering clinics
+    - facilities in engineering clinics
+    - ECS workspace facilities
+    - what machines are available in ECS
+    - engineering clinics lab details
+    - ECS equipment list
+    - tell me about ECS infrastructure
+    - what facilities can I use in ECS
+    - ECS lab resources
+    - do you have soldering equipment in ECS
+    - is there a computer lab in ECS
+    - what kind of workstations are in ECS
+    - PCB machine in ECS
+    - microscope facilities in ECS
+    - ECS meeting rooms
+    - locker facilities in ECS
+    - where is the ECS lab
+    - engineering clinics workspace
+    - tools available in engineering clinics
+    - ECS prototype equipment
+    - what can I use to build my ECS project
+    - electronics equipment in ECS
+    - ECS lab area
+    - engineering clinics resources
+
+- intent: ask_office_info
+  examples: |
+    - tell me about [Admissions Office](office_name)
+    - where is [Academics Office](office_name)
+    - [Student Welfare Office](office_name) location
+    - [CDC](office_name) contact details
+    - how to contact [Career Development Centre](office_name)
+    - give me details of [CTS](office_name)
+    - [Centre for Technical Support](office_name) email
+    - [Software Development Cell](office_name) phone number
+    - where is [SDC](office_name)
+    - [Finance Office](office_name) location
+    - [HR Office](office_name) details
+    - contact [Student Records](office_name)
+    - [Registrar Office](office_name) information
+    - where is [Center of Examination](office_name)
+    - [CoE](office_name) contact
+    - [Purchase Office](office_name) phone
+    - [Alumni Office](office_name) email
+    - [Ranking and Accreditation Office](office_name) location
+    - [RAAC](office_name) details
+    - [Estates Office](office_name) contact
+    - [International Relations](office_name) office
+    - [IR](office_name) office details
+    - [Public Relations Office](office_name) contact
+    - [PR](office_name) office location
+    - I need to contact [admissions](office_name)
+    - where can I find [student welfare](office_name)
+    - career centre location
+    - career development centre contact
+    - technical support office
+    - IT services contact
+    - software cell location
+    - examination office details
+    - registrar contact
+    - finance department location
+    - HR department contact
+    - alumni relations office
+    - ranking office details
+    - campus engineer office
+    - international office contact
+    - PR office details
+    - where is admissions office
+    - how to contact CDC
+    - CTS office location
+    - SDC email address
+    - student records office
+    - welfare office contact
+    - examination centre location
+    - registrar office phone
+    - finance office email
+    - purchase department contact
+    - HR office location
+    - alumni office details
+    - accreditation office contact
+    - estates department location
+    - international relations email
+    - public relations phone
+    - tell me about the admissions office
+    - give me CDC contact details
+    - I want to know about CTS office
+    - show me SDC information
+    - student welfare office address
+    - where do I go for admissions
+    - career centre phone number
+    - technical support email
+    - software development cell location
+    - examination office phone
+    - registrar email address
+    - finance department phone
+    - HR office email
+    - alumni office phone number
+    - ranking office email
+    - estates office phone
+    - international office location
+    - PR department contact
+    - office of admissions
+    - office of student welfare
+    - office of career development
+    - office of technical support
+    - office of software development
+    - office of examinations
+    - office of registrar
+    - office of finance
+    - office of human resources
+    - office of alumni relations
+    - office of ranking and accreditation
+    - office of estates
+    - office of international relations
+    - office of public relations
+    
+- intent: ask_about_sanctioned_projects
+  examples: |
+    - tell me about sanctioned projects
+    - what are the sanctioned projects at VIT-AP
+    - research projects at the university
+    - consultancy projects
+    - sponsored research projects
+    - show me sanctioned projects
+    - what projects are funded
+    - tell me about research initiatives
+    - which projects are running
+    - consultancy work at VIT-AP
+    - sponsored projects information
+    - fellowship projects
+    - travel grant projects
+    - conference grant projects
+    - what research is being done
+    - ongoing research projects
+    - faculty research projects
+    - DST funded projects
+    - SERB funded projects
+    - NVIDIA funded projects
+    - research consultancy details
+    - tell me about research at VIT-AP
+    - what kind of research happens here
+    - industry sponsored projects
+    - government sponsored projects
+    - research funding at VIT-AP
+    
+- intent: ask_about_national_agencies
+  examples: |
+    - what are the national sponsored agencies
+    - tell me about funding national agencies
+    - which national agencies fund research
+    - national research agencies
+    - DST funding information
+    - SERB funding details
+    - government research agencies
+    - funding bodies for research
+    - research sponsorship agencies
+    - national funding organizations
+    - tell me about DST
+    - what is SERB
+    - research funding sources
+    - government funding agencies
+    - sponsored agency information
+    - who sponsors research at VIT-AP
+    - funding opportunities
+    - research grant agencies
+    - tell me about NPDF
+    - what is SUPRA
+    - DST Nano Science Technology
+    - SERB POWER program
+    - Swarnajayanti Fellowship
+    - national research bodies
+    
+- intent: ask_about_rgems
+  examples: |
+    - tell me about sanctioned projects
+    - what are the sanctioned projects
+    - show me project statistics
+    - research projects sanctioned
+    - school wise sanctioned projects
+    - sanctioned projects by school
+    - total sanctioned projects
+    - project funding details
+    - school wise project funding
+    - SCOPE projects
+    - SAS projects
+    - SENSE projects
+    - SMEC projects
+    - VISH projects
+    - VSB projects
+    - how many projects are sanctioned
+    - research projects summary
+    - sanctioned research data
+    - project wise funding
+    - funding allocation for projects
+    - department wise sanctioned projects
+    - sanctioned project statistics
+    - university research projects
+    - funding summary of projects
+    - research project summary
+    - project allocation information
+    - total number of sanctioned projects
+    - school project funding details
+
+
+- intent: ask_mh1_info
+  examples: |
+    - Tell me about Men's Hostel 1
+    - Give details of MH-1
+    - What are the facilities in Men’s Hostel 1?
+    - Information about MH1
+    - Who are the wardens of Men’s Hostel 1?
+
+- intent: ask_mh2_info
+  examples: |
+    - Tell me about Men's Hostel 2
+    - Give details of MH-2
+    - What are the facilities in Men’s Hostel 2?
+    - Information about MH2
+    - Who are the wardens of Men’s Hostel 2?
+
+- intent: ask_mh3_info
+  examples: |
+    - Tell me about Men's Hostel 3
+    - Give details of MH-3
+    - What are the facilities in Men’s Hostel 3?
+    - Information about MH3
+    - Who are the wardens of Men’s Hostel 3?
+
+- intent: ask_mh4_info
+  examples: |
+    - Tell me about Men's Hostel 4
+    - Give details of MH-4
+    - What are the facilities in Men’s Hostel 4?
+    - Information about MH4
+    - Who are the wardens of Men’s Hostel 4?
+
+- intent: ask_mh5_info
+  examples: |
+    - Tell me about Men's Hostel 5
+    - Give details of MH-5
+    - What are the facilities in Men’s Hostel 5?
+    - Information about MH5
+    - Who are the wardens of Men’s Hostel 5?
+
+- intent: ask_mh6_info
+  examples: |
+    - Tell me about Men's Hostel 6
+    - Give details of MH-6
+    - What are the facilities in Men’s Hostel 6?
+    - Information about MH6
+    - Who are the wardens of Men’s Hostel 6?
+
+- intent: ask_lh1_info
+  examples: |
+    - Tell me about Ladies Hostel 1
+    - Give details of LH-1
+    - What are the facilities in Ladies Hostel 1?
+    - Information about LH1
+    - Who are the wardens of Ladies Hostel 1?
+
+- intent: ask_lh2_info
+  examples: |
+    - Tell me about Ladies Hostel 2
+    - Give details of LH-2
+    - What are the facilities in Ladies Hostel 2?
+    - Information about LH2
+    - Who are the wardens of Ladies Hostel 2?
+
+- intent: ask_lh3_info
+  examples: |
+    - Tell me about Ladies Hostel 3
+    - Give details of LH-3
+    - What are the facilities in Ladies Hostel 3?
+    - Information about LH3
+    - Who are the wardens of Ladies Hostel 3?
+
+- intent: ask_about_iiec
+  examples: |
+    - What is IIEC?
+    - Tell me about IIEC
+    - What does IIEC do?
+    - Innovation Incubation Entrepreneurship Cell
+    - Explain IIEC at VIT-AP
+    - What is the purpose of IIEC?
+    - IIEC information
+    - About Innovation cell
+    - Can you explain IIEC?
+    - I want to know about IIEC
+    - Give me details about IIEC
+    - What's the Innovation cell?
+    - Tell me more about the Innovation Incubation Entrepreneurship Cell
+    - IIEC at VIT-AP
+    - How does IIEC work?
+    - What are the benefits of IIEC?
+    - IIEC overview
+    - Describe IIEC
+    - Information on Innovation cell
+    - What is the role of IIEC?
+    - IIEC functions
+    - Who can use IIEC services?
+    - IIEC objectives
+    - What does the Innovation cell offer?
+    - IIEC facilities
+    - Innovation Incubation cell details
+    - Tell me about VIT-AP innovation cell
+    - What support does IIEC provide?
+    - IIEC resources
+    - Entrepreneurship cell information
+    - What is the Innovation Incubation Entrepreneurship Cell at VIT-AP?
+    - IIEC mission
+    - IIEC vision
+    - About the entrepreneurship cell
+    - Innovation cell at VIT-AP
+    - What services does IIEC offer?
+    - IIEC programs
+    - Tell me everything about IIEC
+    - IIEC complete information
+      
+- intent: ask_about_vtbif
+  examples: |
+    - What is VTBIF?
+    - Tell me about VIT-AP Technology Business Incubation Foundation
+    - VTBIF information
+    - What does VTBIF do?
+    - About incubation center
+    - When was VTBIF established?
+    - Can you explain VTBIF?
+    - VTBIF details
+    - VIT-AP incubation foundation
+    - Tell me more about VTBIF
+    - What is the Technology Business Incubation Foundation?
+    - VTBIF at VIT-AP
+    - How does VTBIF work?
+    - VTBIF overview
+    - Describe VTBIF
+    - What are the benefits of VTBIF?
+    - VTBIF mission
+    - VTBIF vision
+    - Who established VTBIF?
+    - VTBIF objectives
+    - What support does VTBIF provide?
+    - VTBIF services
+    - Incubation center at VIT-AP
+    - VTBIF facilities
+    - What is the purpose of VTBIF?
+    - VTBIF for startups
+    - How to join VTBIF?
+    - VTBIF eligibility
+    - What does the incubation foundation offer?
+    - VTBIF programs
+    - Technology Business Incubation Foundation information
+    - VTBIF benefits for students
+    - VTBIF benefits for faculty
+    - Tell me everything about VTBIF
+    - About VIT-AP incubation center
+    - VTBIF complete details
+    - What is VTBIF's legal status?
+    - VTBIF guiding principles
+    - How does VTBIF help entrepreneurs?
+      
+- intent: ask_about_vlaunch
+  examples: |
+    - What is V-LAUNCH?
+    - Tell me about V-LAUNCH program
+    - V-LAUNCH funding details
+    - How much grant does V-LAUNCH provide?
+    - V-LAUNCH eligibility
+    - V-LAUNCH projects
+    - Seed funding for faculty
+    - Internal grant scheme
+    - Can you explain V-LAUNCH?
+    - V-LAUNCH information
+    - What does V-LAUNCH do?
+    - V-LAUNCH at VIT-AP
+    - How does V-LAUNCH work?
+    - V-LAUNCH overview
+    - Describe V-LAUNCH program
+    - What are the benefits of V-LAUNCH?
+    - V-LAUNCH application process
+    - How to apply for V-LAUNCH?
+    - V-LAUNCH grant amount
+    - Maximum V-LAUNCH funding
+    - Who can apply for V-LAUNCH?
+    - V-LAUNCH for faculty members
+    - V-LAUNCH objectives
+    - What is the purpose of V-LAUNCH?
+    - V-LAUNCH resources
+    - V-LAUNCH facilities
+    - Seed funding program at VIT-AP
+    - Internal funding scheme
+    - V-LAUNCH project examples
+    - Tell me more about V-LAUNCH
+    - V-LAUNCH complete details
+    - What support does V-LAUNCH provide?
+    - V-LAUNCH benefits
+    - How much money can I get from V-LAUNCH?
+    - V-LAUNCH grant criteria
+    - Can students participate in V-LAUNCH?
+    - V-LAUNCH collaboration opportunities
+    - What can V-LAUNCH funding be used for?
+    - V-LAUNCH prototype development
+    - V-LAUNCH commercialization support
+      
+- intent: ask_about_rgems
+  examples: |
+    - What is RGEMS?
+    - Tell me about RGEMS program
+    - Research Grant in Engineering Management & Sciences
+    - RGEMS funding
+    - Faculty research grants
+    - How much is RGEMS grant?
+    - Can you explain RGEMS?
+    - RGEMS information
+    - What does RGEMS do?
+    - RGEMS at VIT-AP
+    - How does RGEMS work?
+    - RGEMS overview
+    - Describe RGEMS program
+    - What are the benefits of RGEMS?
+    - RGEMS application process
+    - How to apply for RGEMS?
+    - RGEMS grant amount
+    - Maximum RGEMS funding
+    - Who can apply for RGEMS?
+    - RGEMS eligibility
+    - RGEMS objectives
+    - What is the purpose of RGEMS?
+    - Research grants for faculty
+    - RGEMS complete details
+    - Tell me more about RGEMS
+    - What support does RGEMS provide?
+    - RGEMS benefits
+    - Internal research funding
+    - Faculty research support at VIT-AP
+    - RGEMS criteria
+    - Research Grant in Engineering Management and Sciences details
+    - What is RGEMS used for?
+    - RGEMS project areas
+    - Multidisciplinary research grants
+    - RGEMS and SpoRIC
+    - How much money can I get from RGEMS?
+    - RGEMS for emerging research areas
+    - National research grants VIT-AP
+    - International research funding RGEMS
+    - Transdisciplinary research support
+      
+- intent: ask_about_sporic
+  examples: |
+    - What is SpoRIC?
+    - Tell me about Sponsored Research and Industrial Consultancy
+    - SpoRIC details
+    - Research infrastructure at VIT-AP
+    - Industrial consultancy services
+    - Can you explain SpoRIC?
+    - SpoRIC information
+    - What does SpoRIC do?
+    - SpoRIC at VIT-AP
+    - How does SpoRIC work?
+    - SpoRIC overview
+    - Describe SpoRIC
+    - What are the benefits of SpoRIC?
+    - Sponsored Research at VIT-AP
+    - Industrial Consultancy at VIT-AP
+    - SpoRIC objectives
+    - What is the purpose of SpoRIC?
+    - SpoRIC resources
+    - SpoRIC facilities
+    - Tell me more about SpoRIC
+    - SpoRIC complete details
+    - What support does SpoRIC provide?
+    - SpoRIC services
+    - Research infrastructure details
+    - SpoRIC for faculty
+    - How to collaborate with SpoRIC?
+    - Industry collaboration through SpoRIC
+    - SpoRIC consultancy projects
+    - What is Sponsored Research and Industrial Consultancy?
+    - SpoRIC research ecosystem
+    - Financial incentives through SpoRIC
+    - SpoRIC expertise
+    - Research support at VIT-AP
+    - SpoRIC and RGEMS connection
+    - Cutting-edge research facilities
+    - Industrial consultancy opportunities
+    - How does SpoRIC support research?
+    - SpoRIC rewards and recognition
+    - Collaborative research through SpoRIC
+    
+- intent: ask_about_ipr_cell
+  examples: |
+    - What is IPR Cell?
+    - Tell me about Intellectual Property Rights
+    - How to file patents at VIT-AP?
+    - IPR protection
+    - Patent filing process
+    - Intellectual property at VIT-AP
+    - Can you explain IPR Cell?
+    - IPR Cell information
+    - What does IPR Cell do?
+    - IPR Cell at VIT-AP
+    - How does IPR Cell work?
+    - IPR Cell overview
+    - Describe IPR Cell
+    - What are the benefits of IPR Cell?
+    - Patent application process
+    - How to protect my invention?
+    - IPR Cell services
+    - Intellectual Property support
+    - IPR Cell objectives
+    - What is the purpose of IPR Cell?
+    - IPR Cell facilities
+    - Tell me more about IPR Cell
+    - IPR Cell complete details
+    - What support does IPR Cell provide?
+    - Patent filing help
+    - Trademark registration at VIT-AP
+    - Copyright protection VIT-AP
+    - IPR Cell for students
+    - IPR Cell for faculty
+    - Who pays for patent filing?
+    - IPR Cell expenses coverage
+    - How to file a patent at VIT-AP?
+    - Industrial design protection
+    - Intellectual Property protection forms
+    - IPR Cell benefits
+    - Patent attorney support
+    - IPR application process
+    - Inventors rights at VIT-AP
+    - IPR Cell and innovation
+    - How many patents filed at VIT-AP?
+    - IPR success stories
+
+- intent: list_vlaunch_projects
+  examples: |
+    - Show me V-LAUNCH projects
+    - List of V-LAUNCH projects
+    - What projects are under V-LAUNCH?
+    - Completed V-LAUNCH projects
+    - Ongoing V-LAUNCH projects
+    - V-LAUNCH project examples
+    - Can you list V-LAUNCH projects?
+    - V-LAUNCH projects information
+    - Tell me about V-LAUNCH projects
+    - What kind of projects does V-LAUNCH support?
+    - V-LAUNCH project details
+    - All V-LAUNCH projects
+    - V-LAUNCH successful projects
+    - Show V-LAUNCH project list
+    - V-LAUNCH project categories
+    - What are some V-LAUNCH projects?
+    - V-LAUNCH project names
+    - Recent V-LAUNCH projects
+    - Past V-LAUNCH projects
+    - Current V-LAUNCH projects
+    - V-LAUNCH projects by school
+    - SCOPE V-LAUNCH projects
+    - SENSE V-LAUNCH projects
+    - V-LAUNCH robotics projects
+    - V-LAUNCH AI projects
+    - V-LAUNCH IoT projects
+    - V-LAUNCH healthcare projects
+    - V-LAUNCH agriculture projects
+    - How many V-LAUNCH projects?
+    - V-LAUNCH project budgets
+    - Highest funded V-LAUNCH project
+    - V-LAUNCH project status
+    - Examples of V-LAUNCH innovations
+    - V-LAUNCH 2021 projects
+    - V-LAUNCH 2022 projects
+    - V-LAUNCH 2023 projects
+    - Latest V-LAUNCH projects
+    - V-LAUNCH project descriptions
+    - Tell me about specific V-LAUNCH projects
+    - V-LAUNCH project outcomes
+
+- intent: get_directions_to_cb
+  examples: |
+      - directions to CB
+      - how do I reach CB
+      - route to CB
+      - way to CB
+      - how to get to CB
+      - show me the way to CB
+      - take me to CB
+      - where is CB
+      - CB location
+      - path to CB
+      - guide me to CB
+      - how can I go to CB
+      - CB directions
+      - navigate to CB
+      - CB route
+      
+- intent: get_directions_to_ab1
+  examples: |
+      - directions to AB1
+      - how can I go to AB1
+      - route from CB to AB1
+      - path to Academic Block 1
+      - how do I reach AB1
+      - way to AB1
+      - show me the way to AB1
+      - take me to AB1
+      - where is AB1
+      - AB1 location
+      - guide me to AB1
+      - AB1 directions
+      - navigate to AB1
+      - how to get to Academic Block 1
+      - route to AB1
+      
+- intent: get_directions_to_ab2
+  examples: |
+      - directions to AB2
+      - how do I go to AB2
+      - route to Academic Block 2
+      - how do I reach AB2
+      - way to AB2
+      - path to AB2
+      - show me the way to AB2
+      - take me to AB2
+      - where is AB2
+      - AB2 location
+      - guide me to AB2
+      - AB2 directions
+      - navigate to AB2
+      - how to get to Academic Block 2
+      - route to AB2
+      
+- intent: get_directions_to_sac
+  examples: |
+      - directions to SAC
+      - way to Student Activity Centre
+      - route to SAC
+      - how do I reach SAC
+      - path to SAC
+      - show me the way to SAC
+      - take me to SAC
+      - where is SAC
+      - SAC location
+      - guide me to SAC
+      - SAC directions
+      - navigate to SAC
+      - how to get to Student Activity Centre
+      - Student Activity Centre directions
+      - route to Student Activity Centre
+      
+- intent: get_directions_to_guest_rooms
+  examples: |
+      - directions to guest rooms
+      - way to guest rooms
+      - route to guest accommodation
+      - how do I reach guest rooms
+      - path to guest rooms
+      - show me the way to guest rooms
+      - take me to guest rooms
+      - where are guest rooms
+      - guest rooms location
+      - guide me to guest rooms
+      - guest accommodation directions
+      - navigate to guest rooms
+      - how to get to guest accommodation
+      - guest house directions
+      - route to guest house
+      
+- intent: get_directions_to_sports_triangle
+  examples: |
+      - directions to sports triangle
+      - route to sports area
+      - how do I go to sports triangle
+      - how do I reach sports triangle
+      - way to sports triangle
+      - path to sports triangle
+      - show me the way to sports triangle
+      - take me to sports triangle
+      - where is sports triangle
+      - sports triangle location
+      - guide me to sports triangle
+      - navigate to sports area
+      - sports area directions
+      - how to get to sports triangle
+      - route to sports triangle
+      
+- intent: get_directions_to_rock_plaza
+  examples: |
+      - directions to rock plaza
+      - route to rock plaza
+      - how do I reach rock plaza
+      - how do I go to rock plaza
+      - way to rock plaza
+      - path to rock plaza
+      - show me the way to rock plaza
+      - take me to rock plaza
+      - where is rock plaza
+      - rock plaza location
+      - guide me to rock plaza
+      - navigate to rock plaza
+      - rock plaza directions
+      - how to get to rock plaza
+      - rock plaza route
+      
+- intent: get_directions_to_food_street
+  examples: |
+      - directions to food street
+      - route to food street
+      - way to food court area
+      - how do I reach food street
+      - how do I go to food street
+      - path to food street
+      - show me the way to food street
+      - take me to food street
+      - where is food street
+      - food street location
+      - guide me to food street
+      - navigate to food street
+      - food court directions
+      - how to get to food street
+      - route to food court
+      
+- intent: get_directions_to_lh1
+  examples: |
+      - directions to LH1
+      - route to LH1
+      - how to reach LH1
+      - how do I go to LH1
+      - way to LH1
+      - path to LH1
+      - show me the way to LH1
+      - take me to LH1
+      - where is LH1
+      - LH1 location
+      - guide me to LH1
+      - navigate to LH1
+      - LH1 directions
+      - how to get to LH1
+      - LH1 hostel route
+      
+- intent: get_directions_to_lh2
+  examples: |
+      - directions to LH2
+      - route to LH2
+      - how do I get to LH2
+      - how do I reach LH2
+      - way to LH2
+      - path to LH2
+      - show me the way to LH2
+      - take me to LH2
+      - where is LH2
+      - LH2 location
+      - guide me to LH2
+      - navigate to LH2
+      - LH2 directions
+      - how to get to LH2
+      - LH2 hostel route
+      
+- intent: get_directions_to_lh3
+  examples: |
+      - directions to LH3
+      - route to LH3
+      - path to LH3
+      - how do I reach LH3
+      - how do I go to LH3
+      - way to LH3
+      - show me the way to LH3
+      - take me to LH3
+      - where is LH3
+      - LH3 location
+      - guide me to LH3
+      - navigate to LH3
+      - LH3 directions
+      - how to get to LH3
+      - LH3 hostel route
+      
+- intent: get_directions_to_mh1
+  examples: |
+      - directions to MH1
+      - route to MH1
+      - how do I reach MH1 hostel
+      - how do I go to MH1
+      - way to MH1
+      - path to MH1
+      - show me the way to MH1
+      - take me to MH1
+      - where is MH1
+      - MH1 location
+      - guide me to MH1
+      - navigate to MH1
+      - MH1 directions
+      - how to get to MH1
+      - MH1 hostel route
+      
+- intent: get_directions_to_mh2
+  examples: |
+      - directions to MH2
+      - route to MH2 hostel
+      - how to go to MH2
+      - how do I reach MH2
+      - way to MH2
+      - path to MH2
+      - show me the way to MH2
+      - take me to MH2
+      - where is MH2
+      - MH2 location
+      - guide me to MH2
+      - navigate to MH2
+      - MH2 directions
+      - how to get to MH2
+      - MH2 hostel route
+      
+- intent: get_directions_to_mh3
+  examples: |
+      - directions to MH3
+      - route to MH3 hostel
+      - way to MH3
+      - how do I reach MH3
+      - how do I go to MH3
+      - path to MH3
+      - show me the way to MH3
+      - take me to MH3
+      - where is MH3
+      - MH3 location
+      - guide me to MH3
+      - navigate to MH3
+      - MH3 directions
+      - how to get to MH3
+      - MH3 hostel route
+      
+- intent: get_directions_to_mh4
+  examples: |
+      - directions to MH4
+      - route to MH4
+      - how to reach MH4
+      - how do I reach MH4
+      - way to MH4
+      - path to MH4
+      - show me the way to MH4
+      - take me to MH4
+      - where is MH4
+      - MH4 location
+      - guide me to MH4
+      - navigate to MH4
+      - MH4 directions
+      - how to get to MH4
+      - MH4 hostel route
+      
+- intent: get_directions_to_mh5
+  examples: |
+      - directions to MH5
+      - route to MH5
+      - how to reach MH5
+      - how do I reach MH5
+      - way to MH5
+      - path to MH5
+      - show me the way to MH5
+      - take me to MH5
+      - where is MH5
+      - MH5 location
+      - guide me to MH5
+      - navigate to MH5
+      - MH5 directions
+      - how to get to MH5
+      - MH5 hostel route
+      
+- intent: get_directions_to_mh6
+  examples: |
+      - directions to MH6
+      - route to MH6
+      - how to reach MH6
+      - how do I reach MH6
+      - way to MH6
+      - path to MH6
+      - show me the way to MH6
+      - take me to MH6
+      - where is MH6
+      - MH6 location
+      - guide me to MH6
+      - navigate to MH6
+      - MH6 directions
+      - how to get to MH6
+      - MH6 hostel route
+      
+- intent: ask_about_chancellor
+  examples: |
+      - Who is the Chancellor?
+      - Who is the Chancellor of VIT?
+      - Tell me about the Chancellor
+      - Chancellor of VIT
+      - Who is Dr. G. Viswanathan?
+      - Chancellor information
+      - Who founded VIT?
+      - Founder of VIT
+      - Who is the Founder and Chancellor?
+      - Chancellor name
+      - VIT Chancellor
+      - Tell me about VIT founder
+      - G. Viswanathan
+      - Who is the head of VIT?
+      
+- intent: ask_about_vice_chancellor
+  examples: |
+      - Who is the Vice Chancellor?
+      - Who is the Vice Chancellor of VIT-AP?
+      - Tell me about the Vice Chancellor
+      - Vice Chancellor of VIT-AP
+      - Who is Dr. S. V. Kota Reddy?
+      - Vice Chancellor information
+      - VC of VIT-AP
+      - VIT-AP Vice Chancellor
+      - Who heads VIT-AP?
+      - S. V. Kota Reddy
+      - Vice Chancellor name
+      - Tell me about VC
+      - Who is the VC?
+      - VIT-AP VC
+      
+- intent: ask_about_registrar
+  examples: |
+      - Who is the Registrar?
+      - Who is the Registrar of VIT-AP?
+      - Tell me about the Registrar
+      - Registrar of VIT-AP
+      - Who is Dr. Jagadish Chandra Mudiganti?
+      - Registrar information
+      - VIT-AP Registrar
+      - Registrar name
+      - Who is Jagadish Chandra Mudiganti?
+      - Tell me about Registrar
+      - Contact Registrar
+      - Registrar details
+      - Who handles registration?
+      - VIT-AP registration office head
+
+- lookup: school_name
+  examples: |
+    - SCOPE
+    - School of Computer Science and Engineering
+    - School of Computer Science
+    - scope school
+    - SENSE
+    - School of Electronics Engineering
+    - School of Electronics and Communication
+    - SMEC
+    - School of Mechanical Engineering
+    - SAS
+    - School of Advanced Sciences
+    - Advanced Sciences
+    - VISH
+    - School of Social Sciences and Humanities
+    - VSL
+    - School of Law
+    - VSB
+    - VIT-AP School of Business
+    - School of Business
+    - School of Business VIT-AP
+    - Business School
+
+- lookup: program_name
+  examples: |
+    - B.Tech Computer Science and Engineering
+    - B.Tech CSE
+    - BTech Computer Science
+    - B.Tech Electronics and Communication
+    - B.Tech ECE
+    - B.Tech Mechanical Engineering
+    - B.Tech Mechanical
+    - BA LLB
+    - BBA LLB
+    - BBA
+    - B.Com Finance
+    - M.Tech VLSI Design
+    - M Tech
+    - M.Sc Data Science
+    - M.Sc
+    - PhD
+    - Integrated M.Tech
+    - Dual Degree
+    - Data Science
+    - Public Services
+    - General Management
+    - Business Analytics
+    - Fintech
+    - Digital Marketing
+    - BA LLB
+    - BBA LLB
+    - Integrated M.Tech
+    - Dual Degree
+    - M.Tech in VLSI Design
+    - M.Tech in Embedded Systems
+    - M.Tech in Artificial Intelligence
+    - M.Sc in Applied Mathematics
+    - M.Sc in Data Science
+    - M.Sc in Chemistry
+    - M.Sc in Physics
+
+- lookup: specialization
+  examples: |
+    - Artificial Intelligence and Machine Learning
+    - AI and ML
+    - Data Analytics
+    - Cyber Security
+    - Edge Computing
+    - Software Engineering
+    - Geo Informatics
+    - Blockchain
+    - Machine Learning
+    - Artificial Intelligence
+    - Data Science
+
+- lookup: fee_category
+  examples: |
+    - Category 1
+    - Category 2
+    - Category 3
+    - Category 4
+    - Category 5
+
+- lookup: scholarship_type
+  examples: |
+    - GV Merit Scholarship
+    - Tmt. Rajeswari Ammal Merit Scholarship
+    - G.V. PG Merit Scholarship
+    - Rajeswari PG Merit Scholarship
+    - M.Sc Data Science Scholarship
+    - STARS Program
+
+- lookup: facility_name
+  examples: |
+    - Library
+    - Hostel
+    - Cafeteria
+    - Sports Complex
+    - Gymnasium
+    - Laboratory
+    - Auditorium
+    - Medical Center
+    - ATM
+    - Bank
+
+- lookup: office_name
+  examples: |
+    - Academics Office
+    - Academic Office
+    - Admissions Office
+    - Admission Office
+    - Centre for Technical Support
+    - CTS
+    - Technical Support
+    - IT Services
+    - Software Development Cell
+    - SDC
+    - Career Development Centre
+    - CDC
+    - Career Centre
+    - Student Records
+    - Student Records Office
+    - Student Welfare Office
+    - Student Welfare
+    - Welfare Office
+    - Center of Examination
+    - CoE
+    - Examination Office
+    - Exam Office
+    - Registrar Office
+    - Registrar
+    - Finance Office
+    - Finance Department
+    - Purchase Office
+    - Purchase Department
+    - HR Office
+    - Human Resources
+    - HR Department
+    - Alumni Office
+    - Alumni Relations
+    - Ranking and Accreditation Office
+    - RAAC
+    - Accreditation Office
+    - Estates Office
+    - Estates Department
+    - Campus Engineer
+    - International Relations
+    - IR Office
+    - International Office
+    - Public Relations Office
+    - PR Office
+    - Public Relations
