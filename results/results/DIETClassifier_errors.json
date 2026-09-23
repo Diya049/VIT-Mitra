@@ -1,0 +1,29 @@
+[
+  {
+    "text": "Who is the dean of SCOPE?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 19,
+        "end": 24,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "school_name",
+        "start": 19,
+        "end": 24,
+        "confidence_entity": 0.6317442059516907,
+        "value": "SCOPE",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "faculty_name": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 147,
+    "confused_with": {}
+  },
+  "program_name": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 28,
+    "confused_with": {}
+  },
+  "school_name": {
+    "precision": 0.991304347826087,
+    "recall": 1.0,
+    "f1-score": 0.9956331877729258,
+    "support": 114,
+    "confused_with": {}
+  },
+  "micro avg": {
+    "precision": 0.996551724137931,
+    "recall": 1.0,
+    "f1-score": 0.9982728842832469,
+    "support": 289
+  },
+  "macro avg": {
+    "precision": 0.9971014492753624,
+    "recall": 1.0,
+    "f1-score": 0.9985443959243087,
+    "support": 289
+  },
+  "weighted avg": {
+    "precision": 0.9965698811493907,
+    "recall": 1.0,
+    "f1-score": 0.9982774512322268,
+    "support": 289
+  },
+  "accuracy": 0.9997899159663866
+}

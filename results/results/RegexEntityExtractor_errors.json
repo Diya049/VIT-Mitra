@@ -1,0 +1,2869 @@
+[
+  {
+    "text": "tell me about VIT-AP University",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about this university",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what can you tell me about VIT-AP",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 18,
+        "end": 20,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about this college",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "give me a brief about VIT-AP University",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "can you describe VITAP University for me",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 38,
+        "end": 40,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me something about this institution",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "give me some info about VITAP",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me the overview of VITAP",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "can you tell me what VITAP stands for",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about academic programs",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about the different courses you provide",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "do you offer MBA or MTech programs",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 20,
+        "end": 25,
+        "value": "MTech",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "programs related to data science or AI",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 20,
+        "end": 32,
+        "value": "data science",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me admission steps",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "can you tell me the semester-wise fee",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "give me details about fee payment",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "can you tell me what documents I have to submit",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about the VITEEE exam",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about SCOPE for undergraduate students",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 19,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what is SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 13,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what does SCOPE stand for",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 10,
+        "end": 15,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "details about SCOPE department",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 19,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "information about the School of Computer Science and Engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 22,
+        "end": 64,
+        "value": "School of Computer Science and Engineering",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what courses are offered under SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 31,
+        "end": 36,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what is taught in computer science engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 18,
+        "end": 46,
+        "value": "computer science engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "syllabus of computer science engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 12,
+        "end": 40,
+        "value": "computer science engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what does SCOPE offer for undergraduates",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 10,
+        "end": 15,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SCOPE department overview",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 5,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what kind of labs or projects are in SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 37,
+        "end": 42,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "programming courses under SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 26,
+        "end": 31,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about IT courses in SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 28,
+        "end": 33,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "scope for computer science graduates",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 5,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the core subjects in SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 30,
+        "end": 35,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "does SCOPE include AI and Data Science courses",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 5,
+        "end": 10,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 26,
+        "end": 38,
+        "value": "Data Science",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what's included in the SCOPE syllabus",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 23,
+        "end": 28,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the specializations under SCOPE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 35,
+        "end": 40,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "is SCOPE only for computer science students",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 3,
+        "end": 8,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "can I do research under SCOPE as an undergraduate",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 24,
+        "end": 29,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about SENSE undergraduate programs",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 19,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what courses does SENSE offer",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 18,
+        "end": 23,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the undergraduate programs in SENSE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 39,
+        "end": 44,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SENSE department programs",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 5,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "School of Electronics Engineering details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 33,
+        "value": "School of Electronics Engineering",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what does SENSE offer for undergraduates",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 10,
+        "end": 15,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "ECE undergraduate program details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 3,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Electronics and Communication Engineering course",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 41,
+        "value": "Electronics and Communication Engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "ECE with embedded systems",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 3,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "ECE with VLSI",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 3,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about ECE specialization",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "program_name",
+        "start": 14,
+        "end": 17,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what are the specializations in ECE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 32,
+        "end": 35,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "B.Tech in Electronics and Communication Engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 6,
+        "value": "B.Tech",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "program_name",
+        "start": 10,
+        "end": 51,
+        "value": "Electronics and Communication Engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what is offered under SENSE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 22,
+        "end": 27,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the programs under SENSE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 28,
+        "end": 33,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SENSE program information",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 5,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "undergraduate options in SENSE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 25,
+        "end": 30,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "can you tell me about SENSE courses",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 22,
+        "end": 27,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "ECE program details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 3,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what is SENSE in VIT-AP",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 13,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "School of Electronics Engineering undergraduate info",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 33,
+        "value": "School of Electronics Engineering",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SENSE specializations offered",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 5,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "list of SENSE undergraduate courses",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 13,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what programs does School of Electronics and Communication offer",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 19,
+        "end": 58,
+        "value": "School of Electronics and Communication",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "ECE with VLSI design details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 3,
+        "value": "ECE",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what's taught under SENSE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 20,
+        "end": 25,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "details about SENSE department at VIT-AP",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 19,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "courses offered by School of Electronics Engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 19,
+        "end": 52,
+        "value": "School of Electronics Engineering",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "SENSE undergraduate course information",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 0,
+        "end": 5,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about SMEC for undergraduate students",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 18,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what is SMEC",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 12,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "details about the School of Mechanical Engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 18,
+        "end": 50,
+        "value": "School of Mechanical Engineering",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 28,
+        "end": 50,
+        "value": "Mechanical Engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what programs are offered under SMEC",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 32,
+        "end": 36,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what courses are available in mechanical engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 30,
+        "end": 52,
+        "value": "mechanical engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "BTech in Mechanical Engineering details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 9,
+        "end": 31,
+        "value": "Mechanical Engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what are the subjects in mechanical engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 25,
+        "end": 47,
+        "value": "mechanical engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what does SMEC offer for undergraduates",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 10,
+        "end": 14,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about mechanical with automotive design",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what are the specializations in mechanical engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 32,
+        "end": 54,
+        "value": "mechanical engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what is taught in mechanical engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 18,
+        "end": 40,
+        "value": "mechanical engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what are the labs available in mechanical engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 31,
+        "end": 53,
+        "value": "mechanical engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what tools or software are used in SMEC",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 35,
+        "end": 39,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what industries recruit from SMEC",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 29,
+        "end": 33,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the research areas in mechanical engineering",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 31,
+        "end": 53,
+        "value": "mechanical engineering",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "does SMEC offer robotics-based projects",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 5,
+        "end": 9,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "does SMEC focus on design and automation",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 5,
+        "end": 9,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about VSB for undergraduate students",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 17,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what is VSB",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 11,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "details about the School of Business",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 18,
+        "end": 36,
+        "value": "School of Business",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what programs are offered under VSB",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 32,
+        "end": 35,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what courses are available in business school",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 30,
+        "end": 45,
+        "value": "business school",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "BBA honours program details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 3,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "B.Com finance honours program details",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 13,
+        "value": "B.Com Finance",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what is the difference between BBA and B.Com",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 31,
+        "end": 34,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the subjects in BBA",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 25,
+        "end": 28,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what is taught in the business school",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 22,
+        "end": 37,
+        "value": "business school",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what can I study under VSB",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 23,
+        "end": 26,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what does VSB offer for undergraduates",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 10,
+        "end": 13,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "details about the BBA (Honours) program",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 18,
+        "end": 21,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the career options after BBA",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 34,
+        "end": 37,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what internships are offered in the School of Business",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 36,
+        "end": 54,
+        "value": "School of Business",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "what are the placement opportunities in VSB",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 40,
+        "end": 43,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what is the duration of BBA program",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 24,
+        "end": 27,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what is the eligibility for B.Com finance honours",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 28,
+        "end": 41,
+        "value": "B.Com Finance",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "does VSB offer international exposure",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 5,
+        "end": 8,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "are there entrepreneurship courses in BBA",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 38,
+        "end": 41,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "does VSB have collaboration with industries",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 5,
+        "end": 8,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what are the projects done by BBA students",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 30,
+        "end": 33,
+        "value": "BBA",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "who are the faculty members in VSB",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 31,
+        "end": 34,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "specialization in data science",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 18,
+        "end": 30,
+        "value": "data science",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about IoT specialization",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "dual degree",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 0,
+        "end": 11,
+        "value": "Dual Degree",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about placement opportunities",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "career scope after completing this program",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 7,
+        "end": 12,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "how will this course help me in the industry",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 26,
+        "end": 28,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Tell me about Dr. Sudhakar Ilango",
+    "entities": [
+      {
+        "start": 14,
+        "end": 33,
+        "value": "Dr. Sudhakar Ilango",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 14,
+        "end": 33,
+        "value": "Dr. Sudhakar Ilango",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 14,
+        "end": 16,
+        "confidence_entity": 0.9994250535964966,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 18,
+        "end": 33,
+        "confidence_entity": 0.9995275139808655,
+        "value": "Sudhakar Ilango",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Give me details of Dr. Nagaraju Devarakonda",
+    "entities": [
+      {
+        "start": 19,
+        "end": 43,
+        "value": "Dr. Nagaraju Devarakonda",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 19,
+        "end": 43,
+        "value": "Dr. Nagaraju Devarakonda",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 19,
+        "end": 21,
+        "confidence_entity": 0.9991709589958191,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 23,
+        "end": 43,
+        "confidence_entity": 0.9997087121009827,
+        "value": "Nagaraju Devarakonda",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "Show me the profile of Dr. G. Muneeswari",
+    "entities": [
+      {
+        "start": 23,
+        "end": 40,
+        "value": "Dr. G. Muneeswari",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 23,
+        "end": 40,
+        "value": "Dr. G. Muneeswari",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 23,
+        "end": 25,
+        "confidence_entity": 0.9993894696235657,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 27,
+        "end": 28,
+        "confidence_entity": 0.9997897148132324,
+        "value": "G",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 30,
+        "end": 40,
+        "confidence_entity": 0.9994840621948242,
+        "value": "Muneeswari",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "What is the office location of Radha Mohan Patnayak?",
+    "entities": [
+      {
+        "start": 31,
+        "end": 51,
+        "value": "Radha Mohan Patnayak",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 31,
+        "end": 51,
+        "confidence_entity": 0.9992489814758301,
+        "value": "Radha Mohan Patnayak",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Give me research interests of Dr. Anil Vitthalrao Turukmane",
+    "entities": [
+      {
+        "start": 30,
+        "end": 59,
+        "value": "Dr. Anil Vitthalrao Turukmane",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 30,
+        "end": 59,
+        "value": "Dr. Anil Vitthalrao Turukmane",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 30,
+        "end": 32,
+        "confidence_entity": 0.9994188547134399,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 34,
+        "end": 59,
+        "confidence_entity": 0.998449444770813,
+        "value": "Anil Vitthalrao Turukmane",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "Tell me the email and office of Dr. R. Nandha Kumar",
+    "entities": [
+      {
+        "start": 32,
+        "end": 51,
+        "value": "Dr. R. Nandha Kumar",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 32,
+        "end": 51,
+        "value": "Dr. R. Nandha Kumar",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 32,
+        "end": 34,
+        "confidence_entity": 0.9992978572845459,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 36,
+        "end": 37,
+        "confidence_entity": 0.999538242816925,
+        "value": "R",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 39,
+        "end": 51,
+        "confidence_entity": 0.9971511960029602,
+        "value": "Nandha Kumar",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "Give me academic info on Dr. Harikiran Jonnadula",
+    "entities": [
+      {
+        "start": 25,
+        "end": 48,
+        "value": "Dr. Harikiran Jonnadula",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 25,
+        "end": 48,
+        "value": "Dr. Harikiran Jonnadula",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 25,
+        "end": 27,
+        "confidence_entity": 0.9993309378623962,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 29,
+        "end": 48,
+        "confidence_entity": 0.9995002746582031,
+        "value": "Harikiran Jonnadula",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "Does Dr. Anil Vitthalrao Turukmane belong to SCOPE?",
+    "entities": [
+      {
+        "start": 5,
+        "end": 34,
+        "value": "Dr. Anil Vitthalrao Turukmane",
+        "entity": "faculty_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "faculty_name",
+        "start": 5,
+        "end": 34,
+        "value": "Dr. Anil Vitthalrao Turukmane",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "school_name",
+        "start": 45,
+        "end": 50,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "faculty_name",
+        "start": 5,
+        "end": 7,
+        "confidence_entity": 0.9991649985313416,
+        "value": "Dr",
+        "extractor": "DIETClassifier"
+      },
+      {
+        "entity": "faculty_name",
+        "start": 9,
+        "end": 34,
+        "confidence_entity": 0.9984153509140015,
+        "value": "Anil Vitthalrao Turukmane",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "Tell me the dean of SMEC",
+    "entities": [
+      {
+        "start": 20,
+        "end": 24,
+        "value": "SMEC",
+        "entity": "school_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 20,
+        "end": 24,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "school_name",
+        "start": 20,
+        "end": 24,
+        "confidence_entity": 0.9960993528366089,
+        "value": "SMEC",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Who is the dean of SCOPE?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 19,
+        "end": 24,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "school_name",
+        "start": 19,
+        "end": 24,
+        "confidence_entity": 0.6317442059516907,
+        "value": "SCOPE",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "I want dean info for SENSE",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 21,
+        "end": 26,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Who is the dean of the School of Computer Science and Engineering?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 23,
+        "end": 65,
+        "value": "School of Computer Science and Engineering",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Who is dean of the School of Electronics (SENSE)?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 42,
+        "end": 47,
+        "value": "SENSE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "dean of VSB",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 11,
+        "value": "VSB",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "dean of VIT-AP School of Business",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 8,
+        "end": 33,
+        "value": "VIT-AP School of Business",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me the dean for SMEC",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 21,
+        "end": 25,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "who manages SAS",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 12,
+        "end": 15,
+        "value": "SAS",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Who's dean of the School of Advanced Sciences?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 18,
+        "end": 45,
+        "value": "School of Advanced Sciences",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "dean info for VISH",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 18,
+        "value": "VISH",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Tell me about the library facilities",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Give me information about the library",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Tell me about the library collections",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about engineering clinics",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about ECS",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about FFCS",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "give me information about FFCS",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about VITopia",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about VTAPP",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about VITaura",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "tell me about SCOPE",
+    "entities": [
+      {
+        "start": 14,
+        "end": 19,
+        "value": "SCOPE",
+        "entity": "school_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 19,
+        "value": "SCOPE",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 19,
+        "confidence_entity": 0.9983099699020386,
+        "value": "SCOPE",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about SMEC",
+    "entities": [
+      {
+        "start": 14,
+        "end": 18,
+        "value": "SMEC",
+        "entity": "school_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 18,
+        "value": "SMEC",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 18,
+        "confidence_entity": 0.9989922642707825,
+        "value": "SMEC",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about VIT-AP School of Business",
+    "entities": [
+      {
+        "start": 14,
+        "end": 39,
+        "value": "VIT-AP School of Business",
+        "entity": "school_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 39,
+        "value": "VIT-AP School of Business",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 39,
+        "confidence_entity": 0.9929720163345337,
+        "value": "VIT-AP School of Business",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "give me details about School of Social Sciences and Humanities",
+    "entities": [
+      {
+        "start": 22,
+        "end": 62,
+        "value": "School of Social Sciences and Humanities",
+        "entity": "school_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 22,
+        "end": 62,
+        "value": "School of Social Sciences and Humanities",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "school_name",
+        "start": 22,
+        "end": 62,
+        "confidence_entity": 0.9896054863929749,
+        "value": "School of Social Sciences and Humanities",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about School of Advanced Sciences",
+    "entities": [
+      {
+        "start": 14,
+        "end": 41,
+        "value": "School of Advanced Sciences",
+        "entity": "school_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 41,
+        "value": "School of Advanced Sciences",
+        "extractor": "RegexEntityExtractor",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      },
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "school_name",
+        "start": 14,
+        "end": 41,
+        "confidence_entity": 0.9913443326950073,
+        "value": "School of Advanced Sciences",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "tell me about B.Tech Computer Science",
+    "entities": [
+      {
+        "start": 14,
+        "end": 37,
+        "value": "B.Tech Computer Science",
+        "entity": "program_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "program_name",
+        "start": 14,
+        "end": 20,
+        "value": "B.Tech",
+        "extractor": "RegexEntityExtractor"
+      },
+      {
+        "entity": "program_name",
+        "start": 14,
+        "end": 37,
+        "confidence_entity": 0.9823682308197021,
+        "value": "B.Tech Computer Science",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "what is BTech CSE",
+    "entities": [
+      {
+        "start": 8,
+        "end": 17,
+        "value": "BTech CSE",
+        "entity": "program_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 8,
+        "end": 17,
+        "confidence_entity": 0.9942277073860168,
+        "value": "BTech CSE",
+        "extractor": "DIETClassifier",
+        "processors": [
+          "EntitySynonymMapper"
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Can you tell me the stock prices now?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Give me some movie recommendations.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Can you help me book a flight?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Show me some online shopping deals.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Tell me the political updates.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Can you give me legal advice?",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 13,
+        "end": 15,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Give me a cooking recipe.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Tell me about jobs I can apply for.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Tell me a random fun fact.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  },
+  {
+    "text": "Tell me about world history.",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "program_name",
+        "start": 5,
+        "end": 7,
+        "value": "me",
+        "extractor": "RegexEntityExtractor"
+      }
+    ]
+  }
+]
